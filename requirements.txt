@@ -1,0 +1,7 @@
+finance-datareader>=0.9.90
+pandas>=2.0
+jinja2>=3.1
+pyyaml>=6.0
+requests>=2.31
+feedparser>=6.0
+anthropic>=0.40

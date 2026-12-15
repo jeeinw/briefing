@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>BRIEF HIST</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%23000'/><rect x='3' y='3' width='10' height='10' fill='%23FFA028'/></svg>">
+{% include "_style.html.j2" %}
+</head>
+<body>
+<div class="cmd">
+  <div class="field">BRIEF HIST<span class="caret" aria-hidden="true"></span></div>
+  <div class="go">GO</div>
+  <div class="clock"><a class="amber" href="index.html">최신 브리핑</a></div>
+</div>
+<main class="screen">
+  <section class="panel span-12 arch">
+    <header><span class="fn">HIST</span>지난 브리핑<small>{{ entries|length }}건</small></header>
+    <div class="body">
+      {% if not entries %}<p class="off">아직 생성된 브리핑이 없습니다. Actions 탭에서 워크플로를 한 번 실행하세요.</p>{% endif %}
+      {% for month, group in months %}
+      <h4 class="amber" style="margin:12px 0 2px;font-weight:500">{{ month }}</h4>
+      <ol>
+        {% for e in group %}
+        <li>
+          <a class="amber" href="briefs/{{ e.date }}.html">{{ e.date }} ({{ e.weekday }})</a>
+          <span class="h">
+            {% if e.ai_headline %}<span style="color:var(--white)">{{ e.ai_headline }}</span><br>{% endif %}
+            <span class="num" style="font-family:var(--mono);font-size:12px">{% for h in e.headline %}<span class="grey">{{ h.name }}</span> <span class="{{ h.dir }}">{{ h.chg_text }}</span>{% if not loop.last %}&nbsp;&nbsp;{% endif %}{% endfor %}</span>
+          </span>
+        </li>
+        {% endfor %}
+      </ol>
+      {% endfor %}
+    </div>
+  </section>
+</main>
+</body>
+</html>

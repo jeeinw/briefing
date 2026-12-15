@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>BRIEF {{ run_date }}</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%23000'/><rect x='3' y='3' width='10' height='10' fill='%23FFA028'/></svg>">
+{% include "_style.html.j2" %}
+</head>
+<body class="{{ 'kr' if up_color == 'kr' else '' }}">
+
+<div class="cmd">
+  <div class="field">BRIEF {{ run_date|replace('-', '') }}<span class="caret" aria-hidden="true"></span></div>
+  <div class="go">GO</div>
+  <nav aria-label="패널 이동">
+    <a href="#wrap"><b>1</b>BRIEF</a>
+    <a href="#mkt"><b>2</b>MKT</a>
+    <a href="#news"><b>3</b>NEWS</a>
+    {% if movers and not movers.error %}<a href="#kr"><b>4</b>KR MOVERS</a>{% endif %}
+    <a href="{{ root }}archive.html"><b>5</b>HIST</a>
+  </nav>
+  <div class="clock"><span class="hide-sm">SEOUL</span><b id="clock">--:--:--</b><a class="hide-sm amber" href="{{ root }}archive.html">HIST</a></div>
+</div>
+
+<div class="tape" aria-label="주요 지표">
+  <div class="track">
+    {% for _ in range(2) %}{% for q in headline %}<span><i>{{ q.name }}</i><b class="num">{{ q.close|num(q.decimals) }}</b> <b class="num {{ q.chg|dir }}">{{ q.chg|chg(q.kind) }}</b></span>{% endfor %}{% endfor %}
+  </div>
+</div>
+
+<main class="screen">
+
+  <section class="panel span-12 hero">
+    <div class="date">{{ run_date }} ({{ weekday }}) 전일 시장 요약</div>
+    <h1>{% if ai and ai.headline %}{{ ai.headline }}{% else %}{{ title_date }}{% endif %}</h1>
+    <div class="src">MKT FinanceDataReader · NEWS Bloomberg, Financial Times, The Economist 공개 피드 {{ article_count }}건{% if ai %} · 요약 Claude{% endif %}</div>
+  </section>
+
+  <section class="panel span-7 wrap" id="wrap">
+    <header><span class="fn">BRIEF</span>오늘 알아야 할 것<small>{% if ai %}항목을 누르면 관련 기사 표시{% else %}AI 요약 꺼짐{% endif %}</small></header>
+    <div class="body">
+      {% if wrap %}
+      <ol>
+        {% for w in wrap %}
+        <li tabindex="0" role="button" aria-pressed="false" data-ids="{{ w.article_ids|join(' ') }}">
+          <b>{{ w.title }}</b><p>{{ w.body }}</p>
+          {% if w.article_ids %}<span class="refs">관련 기사 {{ w.article_ids|length }}건</span>{% endif %}
+        </li>
+        {% endfor %}
+      </ol>
+      {% if ai.watch %}
+      <div class="watch"><b>WATCH</b><ul>{% for x in ai.watch %}<li>{{ x }}</li>{% endfor %}</ul></div>
+      {% endif %}
+      {% else %}
+      <p class="off">저장소 Secrets에 <code>ANTHROPIC_API_KEY</code>를 등록하면 지표와 기사를 엮은 한국어 브리핑과 기사별 요약이 이 자리에 생성됩니다. 지금은 원문 제목과 리드 문장만 표시합니다.</p>
+      {% endif %}
+    </div>
+  </section>
+
+  <section class="panel span-5">
+    <header><span class="fn">MON</span>전일 대비 등락<small>{{ strip|length }}개 지표</small></header>
+    <div class="body">
+      <div class="mon" role="list">
+        {% for q in strip %}<div role="listitem" class="{{ q.chg|dir }}" style="--h: {{ q|heat }}%"><span>{{ q.name }}</span><b class="num">{{ q.chg|chg(q.kind) }}</b></div>{% endfor %}
+      </div>
+    </div>
+  </section>
+
+  {% for panel, secs in panels %}
+  <section class="panel span-6" {% if loop.first %}id="mkt"{% endif %}>
+    <header><span class="fn">{{ ['WEI', 'WIR', 'CMD'][loop.index0] if loop.index0 < 3 else 'MKT' }}</span>{{ panel }}</header>
+    <div class="body tbl-scroll">
+      <table>
+        <thead><tr><th scope="col">NAME</th><th scope="col">LAST</th><th scope="col">1D</th><th scope="col" class="hide-sm">1M</th><th scope="col">YTD</th><th scope="col" class="hide-sm"></th></tr></thead>
+        <tbody>
+        {% for sec in secs %}
+          <tr class="sec"><td colspan="6">{{ sec.title }}</td></tr>
+          {% for q in sec.quotes %}
+          {% if q.error %}
+          <tr><td class="n">{{ q.name }}</td><td colspan="5" class="na">N/A</td></tr>
+          {% else %}
+          <tr>
+            <td class="n">{{ q.name }}<small class="{{ 'st' if q.stale else '' }}">{{ q.base_date[5:].replace('-', '/') }}</small></td>
+            <td class="num last">{{ q.close|num(q.decimals) }}</td>
+            <td class="num {{ q.chg|dir }}">{{ q.chg|chg(q.kind) }}</td>
+            <td class="num hide-sm {{ q.m1|dir }}">{{ q.m1|chg(q.kind) }}</td>
+            <td class="num {{ q.ytd|dir }}">{{ q.ytd|chg(q.kind) }}</td>
+            <td class="sp hide-sm {{ q.m1|dir }}">{{ sparkline(q.spark, 70, 18)|safe }}</td>
+          </tr>
+          {% endif %}
+          {% endfor %}
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+  {% endfor %}
+
+  {% if movers and not movers.error %}
+  <section class="panel span-6" id="kr">
+    <header><span class="fn">MOV</span>국내 대형주 등락 상위<small>시총 상위 {{ movers.universe }}개, {{ movers.base_date }} KRX 종가</small></header>
+    <div class="body">
+      <div class="breadth">
+        {% for mkt, b in movers.breadth.items() %}{% set t = (b.up + b.down + b.flat) or 1 %}
+        <span class="amber ko">{{ mkt }}</span>
+        <div class="bar" aria-hidden="true"><i style="width:{{ 100*b.up/t }}%;background:var(--up)"></i><i style="width:{{ 100*b.flat/t }}%;background:var(--grey-2)"></i><i style="width:{{ 100*b.down/t }}%;background:var(--down)"></i></div>
+        <span class="num"><span class="up">▲{{ b.up }}</span> <span class="grey">-{{ b.flat }}</span> <span class="down">▼{{ b.down }}</span></span>
+        {% endfor %}
+      </div>
+      <div class="movers">
+        {% for label, rows in [('상승 상위', movers.gainers), ('하락 상위', movers.losers)] %}
+        <div>
+          <h4 class="ko">{{ label }}</h4>
+          <table><tbody>
+          {% for r in rows %}
+          <tr><td class="n">{{ r.name }}<small>{{ '%.1f'|format(r.marcap_tn) }}조</small></td><td class="num last">{{ '{:,.0f}'.format(r.close) }}</td><td class="num {{ r.chg|dir }}">{{ r.chg|chg }}</td></tr>
+          {% endfor %}
+          </tbody></table>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
+  <section class="panel span-12" id="news">
+    <header><span class="fn">TOP</span>뉴스<small>{% if ai %}매체별 중요도 상위, 한국어 요약{% else %}매체별 최신순{% endif %}</small></header>
+    {% if tags %}
+    <div class="filters" role="toolbar" aria-label="주제 필터">
+      <button type="button" aria-pressed="true" data-tag="">전체</button>
+      {% for t in tags %}<button type="button" aria-pressed="false" data-tag="{{ t }}">{{ t }}</button>{% endfor %}
+    </div>
+    {% endif %}
+    <div class="news">
+      {% for src in news.sources %}
+      <section>
+        <h3><i class="src-{{ src.code }}">{{ src.code }}</i>{{ src.name }}<small>{{ src.articles|length }}건</small></h3>
+        <ol>
+          {% for a in src.articles %}
+          <li id="{{ a.id }}" data-tags="{{ a.tags|join('|') }}">
+            <div class="meta"><span class="t">{{ a.date_kst }} {{ a.time_kst }}</span><span>{{ a.section }}</span>{% if a.importance %}<span class="imp" title="중요도 {{ a.importance }}/3">{{ '■' * a.importance }}{{ '□' * (3 - a.importance) }}</span>{% endif %}</div>
+            {% if a.ko_title %}
+            <a class="kt" href="{{ a.url }}" target="_blank" rel="noopener">{{ a.ko_title }}</a>
+            <span class="et">{{ a.title }}</span>
+            <p class="sum">{{ a.summary }}</p>
+            {% else %}
+            <a class="kt" href="{{ a.url }}" target="_blank" rel="noopener">{{ a.title }}</a>
+            {% if a.deck %}<p class="sum">{{ a.deck }}</p>{% endif %}
+            {% endif %}
+            {% if a.tags %}<div class="tg">{% for t in a.tags %}<span>{{ t }}</span>{% endfor %}</div>{% endif %}
+          </li>
+          {% else %}
+          <li class="grey">수집된 기사가 없습니다</li>
+          {% endfor %}
+        </ol>
+      </section>
+      {% endfor %}
+    </div>
+  </section>
+
+
+  <footer class="status">
+    {% if base_date_range %}<span>기준 거래일 {{ base_date_range[0] }}{% if base_date_range[0] != base_date_range[1] %} ~ {{ base_date_range[1] }}{% endif %}</span>{% endif %}
+    {% if requested_date %}<span>수동 실행일 {{ requested_date }}</span>{% endif %}
+    {% if stale %}<span class="warn">지연: {{ stale|map(attribute='name')|join(', ') }}</span>{% endif %}
+    {% if failed %}<span class="warn">수집 실패: {{ failed|map(attribute='name')|join(', ') }}</span>{% endif %}
+    {% if news.errors %}<span class="warn">피드 오류: {{ news.errors|join(', ') }}</span>{% endif %}
+    {% if movers and movers.error %}<span class="warn">대형주 데이터 오류</span>{% endif %}
+    <span>생성 {{ generated_at }} KST</span>
+    <span>기사 저작권은 각 매체에 있으며, 제목·리드는 공개 RSS 기준이고 원문은 링크에서 확인</span>
+  </footer>
+</main>
+
+<script>
+(() => {
+  const clock = document.getElementById('clock');
+  const fmt = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Seoul', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false });
+  const tick = () => { clock.textContent = fmt.format(new Date()); };
+  tick(); setInterval(tick, 1000);
+
+  const items = [...document.querySelectorAll('.news li[id]')];
+  const filterBtns = [...document.querySelectorAll('.filters button')];
+  const wrapItems = [...document.querySelectorAll('.wrap li[data-ids]')];
+
+  const clearWrap = () => { wrapItems.forEach(w => w.setAttribute('aria-pressed', 'false')); items.forEach(i => i.classList.remove('hl')); };
+
+  filterBtns.forEach(btn => btn.addEventListener('click', () => {
+    clearWrap();
+    filterBtns.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+    const tag = btn.dataset.tag;
+    items.forEach(li => { li.hidden = !!tag && !li.dataset.tags.split('|').includes(tag); });
+  }));
+
+  const pickWrap = (w) => {
+    const on = w.getAttribute('aria-pressed') !== 'true';
+    clearWrap();
+    filterBtns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.tag === '')));
+    items.forEach(li => { li.hidden = false; });
+    if (!on) return;
+    w.setAttribute('aria-pressed', 'true');
+    const ids = w.dataset.ids.split(' ').filter(Boolean);
+    const hits = ids.map(id => document.getElementById(id)).filter(Boolean);
+    hits.forEach(li => li.classList.add('hl'));
+    if (hits[0]) hits[0].scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+  };
+  wrapItems.forEach(w => {
+    w.addEventListener('click', () => pickWrap(w));
+    w.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pickWrap(w); } });
+  });
+})();
+</script>
+</body>
+</html>

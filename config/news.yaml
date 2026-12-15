@@ -1,0 +1,42 @@
+# 뉴스 피드 설정 (공개 RSS: 제목 + 리드 문장만 제공. 본문은 각 매체 구독 필요)
+# - lookback_hours: 이 시간 안에 게시된 기사만 사용
+# - pool_items: AI가 중요도를 매길 후보 수 / max_items: 화면에 표시할 기사 수
+#   (AI 요약이 켜져 있으면 중요도순, 꺼져 있으면 최신순으로 선택)
+
+sources:
+  - code: BBG
+    name: Bloomberg
+    lookback_hours: 30
+    pool_items: 30
+    max_items: 10
+    feeds:
+      - { section: Markets,    url: "https://feeds.bloomberg.com/markets/news.rss" }
+      - { section: Economics,  url: "https://feeds.bloomberg.com/economics/news.rss" }
+      - { section: Technology, url: "https://feeds.bloomberg.com/technology/news.rss" }
+      - { section: Politics,   url: "https://feeds.bloomberg.com/politics/news.rss" }
+
+  - code: FT
+    name: Financial Times
+    lookback_hours: 30
+    pool_items: 25
+    max_items: 8
+    feeds:
+      - { section: Markets,   url: "https://www.ft.com/markets?format=rss" }
+      - { section: Companies, url: "https://www.ft.com/companies?format=rss" }
+      - { section: World,     url: "https://www.ft.com/world?format=rss" }
+
+  - code: ECO
+    name: The Economist
+    lookback_hours: 192   # 주간지라 8일
+    pool_items: 20
+    max_items: 6
+    feeds:
+      - { section: Finance & economics, url: "https://www.economist.com/finance-and-economics/rss.xml" }
+      - { section: Leaders,             url: "https://www.economist.com/leaders/rss.xml" }
+      - { section: Business,            url: "https://www.economist.com/business/rss.xml" }
+      - { section: Briefing,            url: "https://www.economist.com/briefing/rss.xml" }
+
+ai:
+  # GitHub Secrets에 ANTHROPIC_API_KEY가 있으면 한국어 요약 생성, 없으면 원문 제목/리드만 표시
+  model: claude-sonnet-5-5
+  max_tokens: 8000

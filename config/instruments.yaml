@@ -1,0 +1,64 @@
+# 브리핑에 들어갈 종목 설정
+# - symbols: FinanceDataReader 심볼 후보. 전부 조회해서 기준일이 가장 최신인 소스를 사용 (같으면 앞 순서)
+# - kind: index | fx | rate | commodity | crypto  (rate는 등락을 bp로 표시)
+# - multiplier: 표시값에 곱할 배수 (예: 원/엔 100엔 기준)
+# - panel: 화면에서 묶일 패널 이름
+# - headline: true면 상단 한 줄 요약과 텔레그램 메시지에 포함
+
+sections:
+  - title: 국내 주식
+    panel: EQUITY
+    items:
+      - { name: 코스피,   symbols: ["^KS11", "KS11"], kind: index, decimals: 2, headline: true }
+      - { name: 코스닥,   symbols: ["^KQ11", "KQ11"], kind: index, decimals: 2, headline: true }
+      - { name: 코스피200, symbols: ["KS200"],        kind: index, decimals: 2 }
+
+  - title: 해외 주식
+    panel: EQUITY
+    items:
+      - { name: S&P 500,       symbols: ["US500", "^GSPC"], kind: index, decimals: 2, headline: true }
+      - { name: 나스닥 종합,    symbols: ["IXIC", "^IXIC"],  kind: index, decimals: 2, headline: true }
+      - { name: 다우 산업,      symbols: ["DJI", "^DJI"],    kind: index, decimals: 2 }
+      - { name: 필라델피아 반도체, symbols: ["^SOX"],        kind: index, decimals: 2 }
+      - { name: 니케이225,      symbols: ["N225", "^N225"],  kind: index, decimals: 2 }
+      - { name: 상해 종합,      symbols: ["SSEC"],           kind: index, decimals: 2 }
+      - { name: 항셍,          symbols: ["HSI", "^HSI"],     kind: index, decimals: 2 }
+
+  - title: 금리와 변동성
+    panel: RATES & FX
+    items:
+      - { name: 미국 10년물,  symbols: ["^TNX", "FRED:DGS10"], kind: rate,  decimals: 3, unit: "%", headline: true }
+      - { name: 미국 2년물,   symbols: ["FRED:DGS2"],          kind: rate,  decimals: 3, unit: "%" }
+      - { name: VIX,        symbols: ["^VIX"],               kind: index, decimals: 2 }
+
+  - title: 환율
+    panel: RATES & FX
+    items:
+      - { name: 원/달러,       symbols: ["USD/KRW"],  kind: fx, decimals: 2, headline: true }
+      - { name: 원/엔(100엔),  symbols: ["JPY/KRW"],  kind: fx, decimals: 2, multiplier: 100 }
+      - { name: 원/유로,       symbols: ["EUR/KRW"],  kind: fx, decimals: 2 }
+      - { name: 위안/달러,     symbols: ["USD/CNY"],  kind: fx, decimals: 4 }
+      - { name: 달러 인덱스,    symbols: ["DX-Y.NYB"], kind: fx, decimals: 2 }
+
+  - title: 원자재
+    panel: COMMODITIES & CRYPTO
+    items:
+      - { name: WTI,  symbols: ["CL=F"], kind: commodity, decimals: 2, headline: true }
+      - { name: 금,   symbols: ["GC=F"], kind: commodity, decimals: 1, headline: true }
+      - { name: 은,   symbols: ["SI=F"], kind: commodity, decimals: 2 }
+      - { name: 구리, symbols: ["HG=F"], kind: commodity, decimals: 3 }
+
+  - title: 가상자산
+    panel: COMMODITIES & CRYPTO
+    items:
+      - { name: 비트코인(원),   symbols: ["BTC/KRW"], kind: crypto, decimals: 0, headline: true }
+      - { name: 이더리움(원),   symbols: ["ETH/KRW"], kind: crypto, decimals: 0 }
+      - { name: 비트코인(달러), symbols: ["BTC/USD"], kind: crypto, decimals: 0 }
+
+display:
+  colors: terminal   # terminal = 상승 초록/하락 빨강, kr = 상승 빨강/하락 파랑
+
+movers:
+  enabled: true
+  universe: 200   # 코스피+코스닥 시가총액 상위 N개 안에서 등락 상위 추출
+  top: 5
