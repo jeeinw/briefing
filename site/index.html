@@ -88,6 +88,9 @@
   .wrap .watch b { color: var(--amber); font-weight: 500; }
   .wrap .watch ul { margin: 4px 0 0; padding-left: 18px; font: 13px/1.6 var(--sans); }
   .off { color: var(--grey); font: 13px/1.6 var(--sans); }
+  .warn-t { color: var(--key); font-weight: 600; }
+  .errs { margin: 6px 0 0; padding-left: 18px; font-size: 12.5px; color: var(--key); }
+  .errs code { color: var(--key); white-space: pre-wrap; word-break: break-all; }
   .off code { color: var(--key); font-family: var(--mono); }
 
   /* 모니터 히트맵 */
@@ -280,7 +283,10 @@
     <header><span class="fn">BRIEF</span>오늘 알아야 할 것<small>AI 요약 꺼짐</small></header>
     <div class="body">
       
-      <p class="off">저장소 Secrets에 <code>ANTHROPIC_API_KEY</code>를 등록하면 지표와 기사를 엮은 한국어 브리핑과 기사별 요약이 이 자리에 생성됩니다. 지금은 원문 제목과 리드 문장만 표시합니다.</p>
+      
+      <p class="off"><b class="warn-t">AI 요약 실패</b> — Anthropic API가 요청을 거절했습니다.</p>
+      <ul class="errs"><li><code>BadRequestError 400: 400 tool_choice: type &#34;tool&#34; and &#34;any&#34; are not supported for this model. (request_id: req_011Ci5CJcVz9ido87jXMDZKe, path: /v1/messages, type: invalid_request_er</code></li><li><code>더벨 분류 BadRequestError 400: 400 tool_choice: type &#34;tool&#34; and &#34;any&#34; are not supported for this model. (request_id: req_011Ci5CLsmZSRvfG7JyDfWda, path: /v1/messages, type: invalid_request_er</code></li></ul>
+      
       
     </div>
   </section>
@@ -893,92 +899,92 @@
         <h3><i class="src-BBG">BBG</i>Bloomberg<small>10건</small></h3>
         <ol>
           
-          <li id="BBG-b04c65" data-tags="">
-            <div class="meta"><span class="t">12/16 17:08</span><span>Technology</span></div>
+          <li id="BBG-95faea" data-tags="">
+            <div class="meta"><span class="t">12/16 18:37</span><span>Politics</span></div>
             
-            <a class="kt" href="https://www.bloomberg.com/news/videos/2026-12-16/horizons-middle-east-africa-12-16-2026-video" target="_blank" rel="noopener">Horizons Middle East &amp; Africa 12/16/2026 (Video)</a>
-            
-            
-            
-          </li>
-          
-          <li id="BBG-71b766" data-tags="">
-            <div class="meta"><span class="t">12/16 17:00</span><span>Markets</span></div>
-            
-            <a class="kt" href="https://www.bloomberg.com/news/videos/2026-12-16/pimco-bonds-signal-confidence-in-fed-s-inflation-fight-video" target="_blank" rel="noopener">Pimco Says Bonds Signal Confidence in Fed’s Inflation Fight</a>
-            <p class="sum">Pimco President Christian Stracke discusses the outlook for bond yields and Federal Reserve policy. &#34;What&#39;s happening with the shape of the curve, what&#39;s happening with breakeven inflation rates, all speaks to the market believing that the Fed has credibility, will succeed in pulling inflation down,&#34; Stracke tells Bloomberg Television. (Source: Bloomberg)</p>
+            <a class="kt" href="https://www.bloomberg.com/news/videos/2026-12-16/france-germany-business-activity-data-disappoint-video" target="_blank" rel="noopener">France, Germany Business Activity Data Disappoint</a>
+            <p class="sum">French business activity shrank at the fastest pace since May due to uncertainty over the outcome of spring’s presidential election. Meanwhile, German business activity grew less than anticipated this month, though the economy’s revival looks to be intact. Bloomberg&#39;s Jana Randow reports. (Source: Bloomberg)</p>
             
             
           </li>
           
-          <li id="BBG-7497c2" data-tags="">
-            <div class="meta"><span class="t">12/16 16:56</span><span>Markets</span></div>
+          <li id="BBG-59f7ff" data-tags="">
+            <div class="meta"><span class="t">12/16 18:35</span><span>Technology</span></div>
             
-            <a class="kt" href="https://www.bloomberg.com/news/newsletters/2026-12-16/pound-falls-after-uk-inflation-comes-in-cooler-than-forecast" target="_blank" rel="noopener">Pound Falls After UK Inflation Comes in Cooler Than Forecast</a>
-            <p class="sum">Plus, Imperial Brands is reported to have rejected a takeover bid from rivals</p>
-            
-            
-          </li>
-          
-          <li id="BBG-32fd99" data-tags="">
-            <div class="meta"><span class="t">12/16 16:54</span><span>Politics</span></div>
-            
-            <a class="kt" href="https://www.bloomberg.com/news/videos/2026-12-16/daybreak-europe-12-16-2026-video" target="_blank" rel="noopener">Nvidia Shares Plunge 50% From High Over Jensen Huang Scandals</a>
-            <p class="sum">Bloomberg Daybreak Europe is your essential morning viewing to stay ahead. Live from Brussels, we set the agenda for your day, catching you up with overnight markets news from the US and Asia. And we&#39;ll tell you what matters for investors in Europe, giving you insight before trading begins. US futures climbed and Asian stocks recovered from an eight-month low, bolstered by a rally in heavyweight t</p>
+            <a class="kt" href="https://www.bloomberg.com/news/videos/2026-12-16/dnb-ceo-cyber-precautions-create-new-risks-video" target="_blank" rel="noopener">DNB CEO: Cyber Precautions Create New Risks</a>
+            <p class="sum">Kjerstin Braathen, chief executive officer of Norway&#39;s largest bank DNB, says that faster cyber attacks are driving the bank to patch tech vulnerabilities more quickly, introducing new risks. &#34;There is less time to check quality and ensure that patches are of the quality they need to be,&#34; she tells Bloomberg&#39;s Anna Edwards, Tom Mackenzie, and Valerie Tytel on &#34;The Opening Trade.&#34; &#34;It increases som</p>
             
             
           </li>
           
-          <li id="BBG-c2f75b" data-tags="">
-            <div class="meta"><span class="t">12/16 16:37</span><span>Markets</span></div>
+          <li id="BBG-9d45e7" data-tags="">
+            <div class="meta"><span class="t">12/16 18:30</span><span>Economics</span></div>
             
-            <a class="kt" href="https://www.bloomberg.com/news/articles/2026-12-16/mark-walter-s-insurance-firms-no-longer-subject-of-doj-probe" target="_blank" rel="noopener">Mark Walter’s Insurance Firms No Longer Subject of DOJ Probe</a>
-            <p class="sum">The insurance companies controlled by Mark Walter were notified that they are no longer the subject of an investigation by US prosecutors, who had been probing their failure to disclose billions of dollars of inter-company loans.</p>
-            
-            
-          </li>
-          
-          <li id="BBG-ef497e" data-tags="">
-            <div class="meta"><span class="t">12/16 16:32</span><span>Technology</span></div>
-            
-            <a class="kt" href="https://www.bloomberg.com/news/articles/2026-12-16/saudi-firm-backed-by-peter-thiel-fund-draws-new-money-during-war" target="_blank" rel="noopener">Saudi Firm Backed by Peter Thiel Fund Draws New Money During War</a>
-            <p class="sum">Saudi startup Mnzil — backed by Peter Thiel’s Founders Fund — raised $61.4 million in a new round led by the Gulf’s BECO Capital with participation from US-based General Catalyst and Saudi Aramco’s Wa’ed Ventures, helping the worker housing company’s push to expand across the kingdom.</p>
+            <a class="kt" href="https://www.bloomberg.com/news/articles/2026-12-16/uk-businesses-expand-at-weakest-pace-in-six-months-pmi-shows" target="_blank" rel="noopener">UK Firms Expand at Weakest Pace in Six Months, PMI Shows</a>
+            <p class="sum">Britain’s private sector growth has lost momentum in December, according to a survey that lays bare the impact of high energy and borrowing costs.</p>
             
             
           </li>
           
-          <li id="BBG-66e1c1" data-tags="">
-            <div class="meta"><span class="t">12/16 16:19</span><span>Economics</span></div>
+          <li id="BBG-4eeb89" data-tags="">
+            <div class="meta"><span class="t">12/16 18:26</span><span>Politics</span></div>
             
-            <a class="kt" href="https://www.bloomberg.com/news/articles/2026-12-16/indonesia-hikes-key-rate-to-6-25-after-rupiah-tests-record-lows" target="_blank" rel="noopener">Indonesia Raises Key Rate, Signals More Hikes to Boost Rupiah</a>
-            <p class="sum">Indonesia’s central bank raised its benchmark interest rate for a second straight month and signaled it was ready to hike further as a more hawkish Federal Reserve adds to persistent rupiah weakness.</p>
-            
-            
-          </li>
-          
-          <li id="BBG-392c73" data-tags="">
-            <div class="meta"><span class="t">12/16 16:06</span><span>Technology</span></div>
-            
-            <a class="kt" href="https://www.bloomberg.com/news/videos/2026-12-16/trump-calls-huang-unique-and-a-genius-with-a-chip-video" target="_blank" rel="noopener">Trump Calls Huang &#39;Unique&#39; and a &#39;Genius With a Chip&#39;</a>
-            <p class="sum">President Donald Trump says Nvidia CEO Jensen Huang is a “genius with a chip,” but maybe not &#34;with other things.&#34; He made the comments following a question from Bloomberg’s Annmarie Hordern at the G20 summit in Florida. (Source: Bloomberg)</p>
+            <a class="kt" href="https://www.bloomberg.com/news/articles/2026-12-16/le-pen-plays-for-time-in-top-court-fight-to-topple-conviction" target="_blank" rel="noopener">Le Pen Plays for Time in Top Court Fight to Topple Conviction</a>
+            <p class="sum">Far right leader Marine Le Pen will find out later on Wednesday whether she can push a final decision in her embezzlement case until after the French presidential election.</p>
             
             
           </li>
           
-          <li id="BBG-b995ef" data-tags="">
-            <div class="meta"><span class="t">12/16 16:04</span><span>Economics</span></div>
+          <li id="BBG-387c32" data-tags="">
+            <div class="meta"><span class="t">12/16 18:20</span><span>Markets</span></div>
             
-            <a class="kt" href="https://www.bloomberg.com/news/articles/2026-12-16/uk-inflation-stands-still-for-the-first-time-in-six-months" target="_blank" rel="noopener">UK Inflation Unexpectedly Holds Steady, Clouding BOE Path</a>
-            <p class="sum">UK inflation unexpectedly held steady in November, complicating the case for back-to-back interest-rate hikes on the eve of the Bank of England’s decision.</p>
+            <a class="kt" href="https://www.bloomberg.com/news/articles/2026-12-16/us-talks-to-gulf-oil-states-on-ways-to-unlock-sanctioned-tankers" target="_blank" rel="noopener">US and Mideast Oil States Discuss Unlocking Sanctioned Tankers</a>
+            <p class="sum">The US government has held talks with companies including major Middle East oil producers about ways to overcome legal hurdles to the sale of sanctioned tankers, nearly two months after it outlined plans to boost crude flows through the Strait of Hormuz by returning blacklisted vessels to legitimate trade.</p>
             
             
           </li>
           
-          <li id="BBG-9c8de2" data-tags="">
-            <div class="meta"><span class="t">12/16 16:00</span><span>Markets</span></div>
+          <li id="BBG-60aa39" data-tags="">
+            <div class="meta"><span class="t">12/16 18:03</span><span>Politics</span></div>
             
-            <a class="kt" href="https://www.bloomberg.com/news/articles/2026-12-16/french-stocks-bonds-tempt-bargain-hunters-looking-for-a-bounce" target="_blank" rel="noopener">French Stocks, Bonds Tempt Bargain Hunters Looking for a Bounce</a>
-            <p class="sum">France’s beaten-down stocks and bonds are staging an end-of-year rally on speculation the country might be able to avert some of the scenarios that investors fear the most.</p>
+            <a class="kt" href="https://www.bloomberg.com/news/articles/2026-12-16/us-envoys-arrive-in-belarus-for-ukraine-russia-prisoner-swap" target="_blank" rel="noopener">US Envoys Arrive in Belarus for Ukraine-Russia Prisoner Swap</a>
+            <p class="sum">US envoys Steve Witkoff and Jared Kushner on Wednesday arrived in Belarus to oversee the ongoing transfer of prisoners between Ukraine and Russia ahead of a series of short-term ceasefires, while more durable peace remains elusive.</p>
+            
+            
+          </li>
+          
+          <li id="BBG-1616a2" data-tags="">
+            <div class="meta"><span class="t">12/16 18:00</span><span>Economics</span></div>
+            
+            <a class="kt" href="https://www.bloomberg.com/news/articles/2026-12-16/eurozone-business-activity-slows-as-top-economies-disappoint" target="_blank" rel="noopener">Eurozone Business Activity Slows as Top Economies Disappoint</a>
+            <p class="sum">Business activity in the euro area unexpectedly eased as Germany’s recovery lost a little steam and France’s slump worsened.</p>
+            
+            
+          </li>
+          
+          <li id="BBG-316826" data-tags="">
+            <div class="meta"><span class="t">12/16 17:43</span><span>Economics</span></div>
+            
+            <a class="kt" href="https://www.bloomberg.com/news/articles/2026-12-16/turkey-seeking-made-in-europe-inclusion-to-defend-auto-exports" target="_blank" rel="noopener">Turkey Seeking ‘Made in Europe’ Inclusion to Defend Auto Exports</a>
+            <p class="sum">Ankara is stepping up last-ditch efforts to secure Turkish automotive manufacturers’ inclusion in proposed European Union legislation that would largely prioritize member-state production and endanger billions of dollars of annual Turkish exports.</p>
+            
+            
+          </li>
+          
+          <li id="BBG-17edcc" data-tags="">
+            <div class="meta"><span class="t">12/16 17:36</span><span>Markets</span></div>
+            
+            <a class="kt" href="https://www.bloomberg.com/news/videos/2026-12-16/new-blocs-ai-and-ukraine-g20-highlights-video" target="_blank" rel="noopener">New Blocs, AI and Ukraine: G20 Highlights</a>
+            <p class="sum">The G20 summit in Florida was meant to showcase President Donald Trump’s central role in global affairs. Instead, the US was often absent as world leaders met, struck deals and forged policy. Christina Ruffini explains the key takeaways from the two-day event. (Source: Bloomberg)</p>
+            
+            
+          </li>
+          
+          <li id="BBG-e71376" data-tags="">
+            <div class="meta"><span class="t">12/16 17:30</span><span>Economics</span></div>
+            
+            <a class="kt" href="https://www.bloomberg.com/news/articles/2026-12-16/german-business-activity-grows-less-than-expected-in-december" target="_blank" rel="noopener">German Business Activity Grows Less Than Expected in December</a>
+            <p class="sum">German business activity grew less than anticipated this month, though the economy’s revival looks to be intact as optimism prevails among both industrial and services firms.</p>
             
             
           </li>
@@ -990,53 +996,26 @@
         <h3><i class="src-FT">FT</i>Financial Times<small>8건</small></h3>
         <ol>
           
-          <li id="FT-0b4db5" data-tags="">
-            <div class="meta"><span class="t">12/16 16:53</span><span>Companies</span></div>
+          <li id="FT-494d17" data-tags="">
+            <div class="meta"><span class="t">12/16 18:30</span><span>World</span></div>
             
-            <a class="kt" href="https://www.ft.com/content/bf4fa491-4847-4cec-ae28-11639b5f7e8a" target="_blank" rel="noopener">Heathrow gets go-ahead to raise passenger charges for £6.6bn upgrades</a>
-            <p class="sum">Civil Aviation Authority agrees to an average of £29.32 per passenger after the airport originally sought £33.26</p>
-            
-            
-          </li>
-          
-          <li id="FT-e10335" data-tags="">
-            <div class="meta"><span class="t">12/16 16:33</span><span>World</span></div>
-            
-            <a class="kt" href="https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e" target="_blank" rel="noopener">Inflation unexpectedly held steady at 3.6% in November</a>
-            <p class="sum">Figure comes ahead of Bank of England interest rate decision this week</p>
+            <a class="kt" href="https://www.ft.com/content/cda8b251-f888-48fc-b445-189fae851d06" target="_blank" rel="noopener">The challenge for the political centre</a>
+            <p class="sum">Voters tend to have a realistic sense of where the middle ground is, but recognise that the UK electoral system often squeezes it out of contention</p>
             
             
           </li>
           
-          <li id="FT-d5736a" data-tags="">
-            <div class="meta"><span class="t">12/16 16:21</span><span>World</span></div>
+          <li id="FT-fcbb88" data-tags="">
+            <div class="meta"><span class="t">12/16 18:16</span><span>Markets</span></div>
             
-            <a class="kt" href="https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2" target="_blank" rel="noopener">Global inflation and interest rates tracker</a>
-            <p class="sum">Explore the latest data on consumer price inflation (CPI) and central bank policy rates across major economies</p>
-            
-            
-          </li>
-          
-          <li id="FT-0f8a2d" data-tags="">
-            <div class="meta"><span class="t">12/16 16:12</span><span>World</span></div>
-            
-            <a class="kt" href="https://www.ft.com/content/4dde5305-3c91-4275-b672-f2de32cfc536" target="_blank" rel="noopener">China says Trump and Xi agreed to ‘co-operate’ on chips</a>
-            <p class="sum">US president offered to export more semiconductors despite scrutiny over Nvidia scandal, Chinese state media says</p>
-            
-            
-          </li>
-          
-          <li id="FT-1dcb74" data-tags="">
-            <div class="meta"><span class="t">12/16 15:30</span><span>Markets</span></div>
-            
-            <a class="kt" href="https://www.ft.com/content/23b80ef5-7937-4d0b-bc19-03f0ff35d9ab" target="_blank" rel="noopener">A little Christmas cheer for stocks</a>
-            <p class="sum">Plus, betting on sports in prediction markets</p>
+            <a class="kt" href="https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867" target="_blank" rel="noopener">Nvidia stock halves from October’s record high</a>
+            <p class="sum">Chip designer loses about $2.9tn of market value amid rising concern about AI hardware trade and US-China competition</p>
             
             
           </li>
           
           <li id="FT-81d4ec" data-tags="">
-            <div class="meta"><span class="t">12/16 15:03</span><span>World</span></div>
+            <div class="meta"><span class="t">12/16 18:16</span><span>World</span></div>
             
             <a class="kt" href="https://www.ft.com/content/269c762d-e1bb-415d-a677-e065a96e9872" target="_blank" rel="noopener">AI-assisted cyber attack could block cash withdrawals, Burnham warns</a>
             <p class="sum">UK prime minister says government is doing ‘everything we can do to prevent that happening’</p>
@@ -1044,20 +1023,47 @@
             
           </li>
           
-          <li id="FT-a1bb78" data-tags="">
-            <div class="meta"><span class="t">12/16 15:01</span><span>World</span></div>
+          <li id="FT-265cb9" data-tags="">
+            <div class="meta"><span class="t">12/16 17:59</span><span>Companies</span></div>
             
-            <a class="kt" href="https://www.ft.com/content/a2b10ee3-216f-4b1c-b70b-356039893890" target="_blank" rel="noopener">Burnham ‘can’t say for certain’ that he still wants to rejoin EU</a>
-            <p class="sum">Prime minister points to impending French election and other points of unpredictability in ‘changing’ Europe</p>
+            <a class="kt" href="https://www.ft.com/content/29b1a4a5-e0ce-4978-ac46-d9e2cce3b45c" target="_blank" rel="noopener">Turmoil at Japan’s Nidec deepens after PwC refuses to sign off accounts again</a>
+            <p class="sum">Audit firm declines to give opinion for fourth time since accounting scandal erupted</p>
             
             
           </li>
           
           <li id="FT-f479a3" data-tags="">
-            <div class="meta"><span class="t">12/16 15:00</span><span>Companies</span></div>
+            <div class="meta"><span class="t">12/16 17:29</span><span>Companies</span></div>
             
             <a class="kt" href="https://www.ft.com/content/93285e9e-72e3-44ca-87a7-adbd441e958f" target="_blank" rel="noopener">Every UK household to pay £150 levy to fund the BBC</a>
-            <p class="sum">Andy Burnham’s plan for broadcaster leaves him open to charge that he is raising costs for some struggling with the cost of living</p>
+            <p class="sum">Andy Burnham’s plan for broadcaster leaves him open to the charge that he is raising costs for some struggling with cost of living</p>
+            
+            
+          </li>
+          
+          <li id="FT-afd7f2" data-tags="">
+            <div class="meta"><span class="t">12/16 17:00</span><span>Companies</span></div>
+            
+            <a class="kt" href="https://www.ft.com/content/d2d27758-3688-4c4c-9d67-0a57a54b78b0" target="_blank" rel="noopener">Crest Nicholson appoints new chair as housebuilder battles to stay afloat</a>
+            <p class="sum">Paul Lester from UK retirement home company McCarthy &amp; Stone will take on the role in March</p>
+            
+            
+          </li>
+          
+          <li id="FT-d4fe2a" data-tags="">
+            <div class="meta"><span class="t">12/16 16:59</span><span>World</span></div>
+            
+            <a class="kt" href="https://www.ft.com/content/4da0c881-6ed3-4acf-b3ff-7eb116f6f193" target="_blank" rel="noopener">November inflation data adds to case for a BoE December hold</a>
+            <p class="sum">Petrol and diesel monthly price declines contribute to a softer-than-expected reading, with few signs of underlying inflation</p>
+            
+            
+          </li>
+          
+          <li id="FT-0b4db5" data-tags="">
+            <div class="meta"><span class="t">12/16 16:53</span><span>Companies</span></div>
+            
+            <a class="kt" href="https://www.ft.com/content/bf4fa491-4847-4cec-ae28-11639b5f7e8a" target="_blank" rel="noopener">Heathrow gets go-ahead to raise passenger charges for £6.6bn upgrades</a>
+            <p class="sum">Civil Aviation Authority agrees to an average of £29.32 per passenger after the airport originally sought £33.26</p>
             
             
           </li>
@@ -1132,7 +1138,7 @@
 
   
   <section class="panel span-12" id="bell">
-    <header><span class="fn">TB</span>더벨 최근 3일 헤드라인<small>201건 · 구글 뉴스 색인 기준 · 유료 기사는 제목만</small></header>
+    <header><span class="fn">TB</span>더벨 최근 3일 헤드라인<small>212건 · 구글 뉴스 색인 기준 · 유료 기사는 제목만</small></header>
     <div class="filters bfilters" role="toolbar" aria-label="더벨 분류 필터">
       <button type="button" aria-pressed="true" data-cat="">전체</button>
       <button type="button" aria-pressed="false" data-cat="__deal">딜만</button>
@@ -1141,8 +1147,52 @@
     <div class="bell">
       
       <section>
-        <h3>12/16 (수)<small>41건</small></h3>
+        <h3>12/16 (수)<small>51건</small></h3>
         <ol>
+          
+          <li data-cat="신주발행" data-deal="1">
+            <span class="t num">16:39</span>
+            <span class="cat">신주발행</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZW5mWU5JcW9TOHFaZ2lqZUJVMGhaT2xTS3gxRk53UmJsZjdTMGNRRllRT3A1THp3LVdtQ3BJMC1MMGRXNjJlNXhDUkFSaTBTbWljSTlDOENLYkVHeW5MVEdfUVdHUHdXQkk5OGZPMF9DZ1dLTlM2dTdCZThqOS1OVlZTWHZxcW5GR3lj?oc=5" target="_blank" rel="noopener">라인게임즈 증자, 라인야후·앵커PE 항소심 새 변수로</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">16:34</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ0VZOFpFaGtSbTlyY2o1NE1ZSEdacG1jcEtmeThLb3JsZHdSLVc4ampveG51TEZTbDNzb1lodW1GUkNSUlZsOEgyZC12aVgzbV9QaklyTGVNQlZZN0JETXhzb2tLVUJVZ3F6XzdPeG45dWYwSHVhV3hWMzZIT3M4YUxsU0V4NHVLNzNV?oc=5" target="_blank" rel="noopener">[자본시장 패러다임 대전환] 민간에 맡긴 자본시장 개혁…이해충돌 사각지대</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">16:26</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTVVLdXpKNmpSQndqcWNaLVFUcEU3cVJfSXpCTGZZWjhqZG1hMFdLRE96UU1YbnF3U3B1MnNYWFRXeGloS3puSWp6bGsySnNfSVE4UnN0dDJoUXI4OUx4ZkdkZEhKMVE5QnNLYlVsNWlrel9SanA4RUtUTm83V2NyLW9pZi0zcTRnTE1n?oc=5" target="_blank" rel="noopener">삼성전자, AI 글라스 35만대 목표…메타 독주에 도전</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="M&amp;A" data-deal="1">
+            <span class="t num">16:23</span>
+            <span class="cat">M&amp;A</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ1gtMVlnZmpSWjlObFRPQnh2cERiX01BcVJIbXJlQkUzdTVWYzNJTC1MeFpfWllfM3FPZV9OYnJobDFMSDlfWEhwS1QtdG9aRTNqamtLQXpPYkFza3BFamk2SUJjLWljX3Z5VGUxRE9ZcFNudkFOYVVSUTVVRDlNbzF6QzJpMlNRbWVr?oc=5" target="_blank" rel="noopener">[스틱발 PEF 독립성 논쟁] GP 대주주 투자자산 바이아웃, 상장사 거래 보안의 딜레마</a>
+              
+              
+              
+            </div>
+          </li>
           
           <li data-cat="기타" data-deal="">
             <span class="t num">15:30</span>
@@ -1150,6 +1200,39 @@
             <div class="bt">
               <a class="ko" href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YRWtIT083cDFOT0pCU2JkSmoxUVJ6OXE1cFRQdVNtRG5jcHdLNEZiNFZIU05xeHQtR0hYbHJoRXFlVE9OZHpGbGZLOTN6LWcyaXNSS1FFN0ZYSWpQQVlHb3lKb3JFSFVO0gFuQVVfeXFMTkVfaWkwY1dWMTJfWkp6NTZ0NHZoVWJHWFdta0h1Q1BqNE10S0FWbkg0NGNPZWRrUExodGJyZTc2XzdYX3RIeFJGSEo0bVNpVF9QOFRLVXJiU2U2cTB1MHBraW5Qa1hBaFFyNXRxY2c?oc=5" target="_blank" rel="noopener">머큐리, 고밀도·다심 광케이블 생산 역량 강화</a>
               <span class="free">무료</span>
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">15:18</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQnlyNzJoQzZBaUc4eUdkUnZlZG5iY1lTWTJOaVE0R3AzUHBqaTZEZzFWeE42OE5aRnlyWkVMRzZJV05VN2Ztcmd5ZnZVbmMxb2RIYUhMYm91SEtmWFhfbERlLXFwNUZGTzJTMGRtX2FXdGFYTjdZMVg5eEVyVVNoTmN3VDI3d19RWXYw?oc=5" target="_blank" rel="noopener">[보폭 넓히는 보험사 오너 3세] 신중하 교보생명 상무, 대리부터 출발한 경영 수업</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">15:16</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbVBhUUpITGRYZFFCNkVZR2tRbmltVzdTSTEzT0hDLUM4M2hJZkowTVlNdzRqTjVXMXFfU09TWHZoQ0NMamdSS3hMNFg0WUU3QlpzbUJMay1iYUtaV05DOHFYY3JrT2ZPYjhncklYV1NkU2NHc0NEWlRVc0tyeGhSY01Lbi1FMWxuay1B?oc=5" target="_blank" rel="noopener">&#34;마감 1분 전에도 바뀌는데&#34; 캡티브 규제에 증권가 고심</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="IPO" data-deal="1">
+            <span class="t num">14:09</span>
+            <span class="cat">IPO</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUWI2ZmlaWC1FMzRJWllld3Q0VHVHUlFRV0E3anlocXNjSnZxSndtNFF6WWZpNVg2djZGbmVhNDRuOWMzZVJyb0FDTEJVNm9LX2hwRFEtREd4MFdYczhCUHh1Yy0tOEZISURwMmE5dXJlRWo1bjFRcDdtaFpPcXE1ZVMybjhmdjRwR0hV?oc=5" target="_blank" rel="noopener">[IPO 모니터] 기술특례 IPO 지형 변화…올 하반기 딥테크 비중 70% 육박</a>
+              
               
               
             </div>
@@ -1194,6 +1277,17 @@
             <div class="bt">
               <a class="ko" href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yOGwzTUJyQWpPcVd1UGxWdjJHTFRWSm9YMXhqOFp2M0JRb3k1Vk1QQnd6VV9vZTlVSVdqU0dVVF9EMUdlNEc2MUFFRnpIVGZCbnk5RFppTzhtc2FncW95eUNJTUJrSDVx0gFuQVVfeXFMTnJNdTk0X3pabVVtNEdnSVJtUnpQY1FERmVQMXJlS1RFY3l1RllKeVFYaTBhbEQ3TlFEdzFqQTlVcjFmTGRHQ1NSQVo3U0ljbUl1MGRVQ2NFTVZabGlkVGh3NHo0MWY4ZE52WmxLb0E?oc=5" target="_blank" rel="noopener">탑런토탈솔루션, 중국 완성차 G사에 차량용 디스플레이 공급</a>
               <span class="free">무료</span>
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">13:53</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQzFEeGNMWEltS0hZR0JWVHhEY0NYR1pYcmw3X0ltMkhJdUJuQlh3bXJoZUExck9QTVFtSnZQYnNKQUpXaFA3MElyZUFFVXJlcDZQOG56bFFxWlhYbmpqSHNVSW5jeHlxNEJUU2YwUEF5MHVNVFlzSzllM2xkTUNiNHA3cHE2X0JfZ0I0?oc=5" target="_blank" rel="noopener">&#39;생보·손보&#39; 수장 동시 만료, 연임 시험대 올랐다</a>
+              
               
               
             </div>
@@ -1248,6 +1342,17 @@
             <span class="cat">기타</span>
             <div class="bt">
               <a class="ko" href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZlpocjNhZ0NkSGtQTk9BMVE5MUJWSHJYMVhyQTJaVVBhZnNnbDM2Q2NVYzlLODRHTldERXBzYmlkWVZvRVFHdEViQTRWaERqZkdpNlVtZHVvZnlSYnJXVVRNa0RwZW5BbkVXSTNiRm5GWUFzNzljZ3VqS1BGdXFiUnQyVjNldXkx?oc=5" target="_blank" rel="noopener">의료 인공지능 에이아이트릭스, 임상 근거 확대 매진</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">12:00</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR2hmNEdySkoxUElSQnBlUE9FakY4UTZodXBFZVNfX1h5NUNvay1JYlRQR2VJODBVZC1vYzZQT01DU3lZcG5rVXc3VlFYeGdZdS00ejE1MXdRMkxEdzlLWTRBMnBoQ2FXaUpQQll0T0xNR0ZmenFibTFJOVlpUWp0RHYzZE9OWnNraG8w?oc=5" target="_blank" rel="noopener">&#39;12.6조&#39; 네이버 GPU 투자, 브룩필드와 대주단의 회수 셈법은</a>
               
               
               
@@ -1325,6 +1430,17 @@
             <span class="cat">기타</span>
             <div class="bt">
               <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1Yc0p5UVJIQ2s5SllxbkF6d2t5YW5NNUdyZllrMWRwY19fVkFNeElUVDhwd0lWZFM5TjVyeWR2SEMwVXhwVXZSZGxtNlhjMi1Od3dFYjg0dFpTQW5mRXVXYkFwOHlHNW9PNFBaMFpJekUtd2VaRGNuQjNQeXZPQQ?oc=5" target="_blank" rel="noopener">[i-point] 성호전자 자회사 ADST, 이월 포함 수주 981억</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="M&amp;A" data-deal="1">
+            <span class="t num">10:36</span>
+            <span class="cat">M&amp;A</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTlh0eGpWbjRoTWVfd0xZWHc2OVFGNzN0MEtkT05FMXFzWUtRc255OVlURjZTQTd4c2pVaUFvLW5DV0Q1djd6RW5RV1ZpY3JXLW5KcThEZmRuQXZhd2pyaGo3bjFzcENYZnBEa013SFUteXhxQ0piZjBlM2VxWU9lcFFlc19zWnVyYjNB?oc=5" target="_blank" rel="noopener">자본잠식 위기서 대형 M&amp;A까지…소시어스의 에어제타 &#39;두 번 증자&#39; 배경은</a>
               
               
               
@@ -1599,7 +1715,7 @@
       </section>
       
       <section>
-        <h3>12/15 (화)<small>72건</small></h3>
+        <h3>12/15 (화)<small>73건</small></h3>
         <ol>
           
           <li data-cat="기타" data-deal="">
@@ -1926,6 +2042,17 @@
             <span class="cat">DCM·크레딧</span>
             <div class="bt">
               <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZnZjc1NDczgyUGtXdFN0X2ZzNVl2dldMTm5iWjhOS0VnZzZfZW0xMFc0OUtRUHpvb2NscWpWdzhIVDk1X19QZ2NEQXdqMk5rZUpHZmV2eGxoc0tha0x4QXNreFlNc21iV2VZTzVweGZNdXA4cGM0eWVjdlFIQ1lnYW5Qc2xKVVVCYW80?oc=5" target="_blank" rel="noopener">[IB 풍향계] KB·NH증권, DCM 자존심 경쟁…연말 ABS·FB가 변수</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">14:08</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE9HM3lNZWtxQVNjYjRCbEZ0U0gtWklZU0tmcXBkZGdXOUhrcmNOSEtTZDRxT0RyM2tOOE5VTmxCQ0dIQVo4R0dIRTBiZEJlWURvaGpfTm9aYlhFdVpCQ1VzeUo5cTNTejlMWDRIbTEyWTdEZWtNaEM1MFdxN0RGUQ?oc=5" target="_blank" rel="noopener">[하우스 분석 | 키움증권] 박성진·정동준 나란히 전무로, 기업금융서도 임원 배출</a>
               
               
               
@@ -3390,8 +3517,9 @@
     
     
     
+    <span class="warn">AI: BadRequestError 400: 400 tool_choice: type &#34;tool&#34; and &#34;any&#34; are not supported for this model. (request_id: req_011Ci5CJcVz9ido87jXMDZKe, path: /v1/messages, type: invalid_request_er</span><span class="warn">AI: 더벨 분류 BadRequestError 400: 400 tool_choice: type &#34;tool&#34; and &#34;any&#34; are not supported for this model. (request_id: req_011Ci5CLsmZSRvfG7JyDfWda, path: /v1/messages, type: invalid_request_er</span>
     
-    <span>생성 2026-12-16 17:16 KST</span>
+    <span>생성 2026-12-16 18:48 KST</span>
     <span>기사 저작권은 각 매체에 있으며, 제목·리드는 공개 RSS 기준이고 원문은 링크에서 확인</span>
   </footer>
 </main>
