@@ -12,6 +12,25 @@ from pathlib import Path
 
 from news import Article
 
+LAST_ERROR: str | None = None   # 페이지에 노출할 마지막 API 오류 (키 값은 포함되지 않음)
+
+
+def describe_error(exc: Exception) -> str:
+    """API 오류를 사람이 읽을 수 있게: 상태코드 + 원인 힌트."""
+    code = getattr(exc, "status_code", None)
+    msg = str(exc)
+    hint = {
+        401: "API 키가 잘못됨 — Secrets 값을 다시 복사해 넣기",
+        403: "권한 없음 — 키의 워크스페이스·모델 권한 또는 웹 검색 허용 확인",
+        404: "모델을 찾을 수 없음 — ANTHROPIC_MODEL 또는 config/news.yaml의 model 확인",
+        429: "사용 한도 초과 — 잠시 후 재실행 또는 Console에서 한도 확인",
+        529: "Anthropic 서버 과부하 — 잠시 후 재실행",
+    }.get(code)
+    if code == 400 and "credit" in msg.lower():
+        hint = "크레딧 잔액 부족 — Console → Billing에서 충전"
+    head = f"{type(exc).__name__}" + (f" {code}" if code else "")
+    return f"{head}: {hint or msg[:160]}"
+
 SYSTEM = """당신은 한국 자산운용사의 아침 시장 브리핑을 쓰는 시니어 애널리스트다.
 입력은 (1) 전일 시장 지표 스냅샷과 (2) Bloomberg, Financial Times, The Economist 공개 RSS의
 기사 제목과 리드 문장이다. 기사 본문은 주어지지 않는다.
@@ -121,7 +140,9 @@ def summarize(sections: list[dict], articles: list[Article], ai_cfg: dict, cache
         )
         result = next(b.input for b in msg.content if b.type == "tool_use")
     except Exception as exc:  # noqa: BLE001
-        print(f"AI summary failed: {str(exc)[:200]}")
+        global LAST_ERROR
+        LAST_ERROR = describe_error(exc)
+        print(f"AI summary failed: {LAST_ERROR} | {str(exc)[:300]}")
         return None
 
     cache.write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")

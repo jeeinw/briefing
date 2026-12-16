@@ -52,7 +52,12 @@
       <div class="watch"><b>WATCH</b><ul>{% for x in ai.watch %}<li>{{ x }}</li>{% endfor %}</ul></div>
       {% endif %}
       {% else %}
+      {% if ai_errors %}
+      <p class="off"><b class="warn-t">AI 요약 실패</b> — Anthropic API가 요청을 거절했습니다.</p>
+      <ul class="errs">{% for e in ai_errors %}<li><code>{{ e }}</code></li>{% endfor %}</ul>
+      {% else %}
       <p class="off">저장소 Secrets에 <code>ANTHROPIC_API_KEY</code>를 등록하면 지표와 기사를 엮은 한국어 브리핑과 기사별 요약이 이 자리에 생성됩니다. 지금은 원문 제목과 리드 문장만 표시합니다.</p>
+      {% endif %}
       {% endif %}
     </div>
   </section>
@@ -262,6 +267,7 @@
     {% if failed %}<span class="warn">수집 실패: {{ failed|map(attribute='name')|join(', ') }}</span>{% endif %}
     {% if news.errors %}<span class="warn">피드 오류: {{ news.errors|join(', ') }}</span>{% endif %}
     {% if movers and movers.error %}<span class="warn">대형주 데이터 오류</span>{% endif %}
+    {% for e in ai_errors %}<span class="warn">AI: {{ e }}</span>{% endfor %}
     {% if bell and bell.errors %}<span class="warn">더벨 수집 일부 실패 {{ bell.errors|length }}건</span>{% endif %}
     <span>생성 {{ generated_at }} KST</span>
     <span>기사 저작권은 각 매체에 있으며, 제목·리드는 공개 RSS 기준이고 원문은 링크에서 확인</span>

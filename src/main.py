@@ -94,7 +94,12 @@ def main() -> None:
             print(f"thebell: {len(heads)} headlines, {sum(h.deal for h in heads)} deals, "
                   f"{n_new} new research, {len(cards)} cards")
 
+    import research as _rs
+    import summarize as _sm
+    ai_errors = list(dict.fromkeys(([_sm.LAST_ERROR] if _sm.LAST_ERROR else []) + _rs.ERRORS))
+
     common = dict(sections=sections, movers=movers, run_date=run_date, news=news, ai=ai, bell=bell,
+                  ai_errors=ai_errors,
                   up_color=config.get("display", {}).get("colors", "terminal"),
                   generated_at=now.strftime("%Y-%m-%d %H:%M"), requested_date=args.target_date)
 
@@ -110,6 +115,7 @@ def main() -> None:
         "sections": [{"title": s["title"], "quotes": [q.to_dict() for q in s["quotes"]]} for s in sections],
         "movers": movers,
         "ai": ai,
+        "ai_errors": ai_errors,
         "thebell": None if bell is None else {
             "headlines": [h.to_dict() for h in bell["heads"]], "cards": bell["cards"], "errors": bell["errors"]},
         "news": None if news is None else [

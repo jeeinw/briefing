@@ -119,7 +119,7 @@ def _bell_days(bell: dict | None) -> list[tuple[str, list]]:
 
 def render_brief(template_dir: Path, *, sections, movers, run_date: date, generated_at: str,
                  requested_date: str | None, root: str, news: dict | None = None, ai: dict | None = None,
-                 up_color: str = "terminal", bell: dict | None = None) -> str:
+                 up_color: str = "terminal", bell: dict | None = None, ai_errors: list | None = None) -> str:
     quotes = [q for s in sections for q in s["quotes"]]
     news = news or {"sources": [], "errors": []}
     articles = [a for src in news["sources"] for a in src["articles"]]
@@ -154,6 +154,7 @@ def render_brief(template_dir: Path, *, sections, movers, run_date: date, genera
         up_color=up_color,
         weekday=WEEKDAYS[run_date.weekday()],
         bell=bell,
+        ai_errors=ai_errors or [],
         bell_days=_bell_days(bell),
         bell_cats=sorted({h.category for h in (bell or {}).get("heads", [])},
                          key=lambda c: (c == "기타", c)),

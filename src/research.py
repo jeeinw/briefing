@@ -133,6 +133,9 @@ RECORD_TOOL = {
 }
 
 
+ERRORS: list[str] = []
+
+
 def _client():
     key = os.getenv("ANTHROPIC_API_KEY")
     if not key:
@@ -171,7 +174,9 @@ def classify(heads: list[Headline], cfg: dict, cache: dict) -> None:
             for it in out.get("items", []):
                 cache.setdefault(it["id"], {})["cls"] = it
         except Exception as exc:  # noqa: BLE001
-            print(f"thebell classify failed: {str(exc)[:200]}")
+            from summarize import describe_error
+            ERRORS.append("더벨 분류 " + describe_error(exc))
+            print(f"thebell classify failed: {str(exc)[:300]}")
 
     for h in heads:
         c = cache.get(h.id, {}).get("cls")
@@ -235,5 +240,9 @@ def research(heads: list[Headline], cfg: dict, cache: dict) -> int:
                 h.research = entry["research"]
                 new += 1
             except Exception as exc:  # noqa: BLE001
-                print(f"research failed {h.id}: {str(exc)[:160]}")   # 캐시하지 않음 → 다음 실행에서 재시도
+                from summarize import describe_error
+                ERRORS.append("딜 리서치 " + describe_error(exc))
+                print(f"research failed {h.id}: {str(exc)[:300]}")   # 캐시하지 않음 → 다음 실행에서 재시도
+                if getattr(exc, "status_code", None) in (400, 401, 403, 404):
+                    break                                            # 같은 원인으로 반복 실패하므로 중단
     return new
