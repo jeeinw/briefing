@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>BRIEF 2026-12-16</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%23000'/><rect x='3' y='3' width='10' height='10' fill='%23FFA028'/></svg>">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #000000; --panel: #0A0A0A; --bar: #161616; --rule: #262626; --rule-2: #3A3A3A;
+    --amber: #FFA028; --amber-dim: #A86A1C; --white: #EDEDED; --grey: #8C8C8C; --grey-2: #5E5E5E;
+    --up: #2FD88A; --down: #FF433D; --flat: #8C8C8C;
+    --key: #FFD24A; --link: #6FB4FF;
+    --src-BBG: #FFA028; --src-FT: #F2B6A0; --src-ECO: #FF5A5A;
+    --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --sans: "IBM Plex Sans KR", -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    color-scheme: dark;
+  }
+  body.kr { --up: #FF433D; --down: #4A9BFF; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--white); font: 13px/1.45 var(--mono); word-break: keep-all; overflow-wrap: break-word;
+         padding-bottom: env(safe-area-inset-bottom, 0); }
+  a { color: inherit; text-decoration: none; }
+  a:hover { text-decoration: underline; text-underline-offset: 2px; }
+  :focus-visible { outline: 1px solid var(--key); outline-offset: 2px; }
+  .num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .up { color: var(--up); } .down { color: var(--down); } .flat, .na { color: var(--flat); }
+  .amber { color: var(--amber); } .grey { color: var(--grey); }
+  .ko { font-family: var(--sans); }
+
+  /* 상단 명령줄 */
+  .cmd { position: sticky; top: 0; z-index: 5; display: flex; align-items: stretch; gap: 0;
+         background: var(--bg); border-bottom: 1px solid var(--rule-2); height: 34px; }
+  .cmd .field { display: flex; align-items: center; gap: 8px; padding: 0 12px; background: var(--amber);
+                color: #000; font-weight: 600; letter-spacing: .02em; }
+  .cmd .field .caret { width: 7px; height: 15px; background: #000; animation: blink 1.1s steps(1) infinite; }
+  .cmd .go { display: flex; align-items: center; padding: 0 10px; background: var(--key); color: #000;
+             font-weight: 600; border-left: 1px solid #000; }
+  .cmd nav { display: flex; overflow-x: auto; scrollbar-width: none; }
+  .cmd nav a { display: flex; align-items: center; padding: 0 12px; color: var(--amber); white-space: nowrap;
+               border-right: 1px solid var(--rule); }
+  .cmd nav a b { color: var(--white); font-weight: 500; margin-right: 5px; }
+  .cmd .clock { margin-left: auto; display: flex; align-items: center; gap: 14px; padding: 0 12px;
+                color: var(--grey); white-space: nowrap; }
+  .cmd .clock b { color: var(--white); font-weight: 500; }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  /* 티커 테이프 */
+  .tape { overflow: hidden; border-bottom: 1px solid var(--rule); background: var(--panel); white-space: nowrap; }
+  .tape .track { display: inline-flex; animation: tape 70s linear infinite; }
+  .tape:hover .track { animation-play-state: paused; }
+  .tape span { padding: 5px 16px; border-right: 1px solid var(--rule); }
+  .tape span i { font-style: normal; color: var(--amber); margin-right: 8px; }
+  @keyframes tape { to { transform: translateX(-50%); } }
+
+  .screen { padding: 10px; display: grid; gap: 10px; grid-template-columns: repeat(12, minmax(0, 1fr)); max-width: 1680px; margin: 0 auto; }
+  .panel { background: var(--panel); border: 1px solid var(--rule); min-width: 0; display: flex; flex-direction: column; }
+  .panel > header { display: flex; align-items: baseline; gap: 10px; padding: 5px 10px; background: var(--bar);
+                    border-bottom: 1px solid var(--rule); color: var(--amber); font-weight: 500; }
+  .panel > header .fn { color: #000; background: var(--amber); padding: 0 5px; font-weight: 600; }
+  .panel > header small { margin-left: auto; color: var(--grey-2); font-weight: 400; font-size: 11.5px; }
+  .panel .body { padding: 8px 10px 10px; }
+  .span-12 { grid-column: span 12; } .span-8 { grid-column: span 8; } .span-7 { grid-column: span 7; }
+  .span-6 { grid-column: span 6; } .span-5 { grid-column: span 5; } .span-4 { grid-column: span 4; } .span-3 { grid-column: span 3; }
+
+  /* 헤드라인 */
+  .hero { padding: 14px 14px 12px; }
+  .hero .date { color: var(--amber); }
+  .hero h1 { font: 600 clamp(22px, 2.6vw, 32px)/1.25 var(--sans); margin: 6px 0 0; color: var(--white); letter-spacing: -0.01em; }
+  .hero .src { margin-top: 8px; color: var(--grey); font-size: 12px; }
+
+  /* AI 브리핑 */
+  .wrap > .body > ol { list-style: none; margin: 0; padding: 0; counter-reset: w; }
+  .wrap > .body > ol > li { counter-increment: w; display: grid; grid-template-columns: 28px 1fr; gap: 2px 8px;
+             padding: 9px 0; border-bottom: 1px dashed var(--rule); cursor: pointer; }
+  .wrap > .body > ol > li:last-child { border-bottom: 0; }
+  .wrap > .body > ol > li::before { content: counter(w) ")"; color: var(--amber); grid-row: span 2; }
+  .wrap > .body > ol > li b { color: var(--amber); font: 500 14px/1.4 var(--sans); }
+  .wrap > .body > ol > li p { margin: 0; font: 14px/1.6 var(--sans); color: var(--white); }
+  .wrap > .body > ol > li .refs { grid-column: 2; font-size: 11.5px; color: var(--grey); }
+  .wrap > .body > ol > li[aria-pressed="true"] { background: #1A1407; }
+  .wrap .watch { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--rule); }
+  .wrap .watch b { color: var(--amber); font-weight: 500; }
+  .wrap .watch ul { margin: 4px 0 0; padding-left: 18px; font: 13px/1.6 var(--sans); }
+  .off { color: var(--grey); font: 13px/1.6 var(--sans); }
+  .off code { color: var(--key); font-family: var(--mono); }
+
+  /* 모니터 히트맵 */
+  .mon { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 2px; }
+  .mon div { padding: 6px 7px; min-height: 48px; display: flex; flex-direction: column; justify-content: space-between;
+             background: #141414; }
+  .mon div.up   { background: color-mix(in srgb, var(--up) var(--h), #141414); color: var(--white); }
+  .mon div.down { background: color-mix(in srgb, var(--down) var(--h), #141414); color: var(--white); }
+  .mon span { font: 11.5px/1.25 var(--sans); color: #D6D6D6; word-break: keep-all; }
+  .mon b { font-weight: 600; font-size: 13.5px; }
+
+  /* 시세 테이블 */
+  table { width: 100%; border-collapse: collapse; }
+  th { color: var(--amber); font-weight: 400; text-align: right; padding: 4px 6px; border-bottom: 1px solid var(--rule-2);
+       font-size: 11.5px; white-space: nowrap; }
+  td { text-align: right; padding: 5px 6px; border-bottom: 1px solid #171717; }
+  th:first-child, td:first-child { text-align: left; padding-left: 0; }
+  td.n { font-family: var(--sans); color: var(--white); white-space: nowrap; }
+  td.n small { color: var(--grey-2); font-family: var(--mono); margin-left: 4px; font-size: 10.5px; }
+  td.n small.st { color: var(--key); }
+  td.last { color: var(--white); font-weight: 500; }
+  td.sp { width: 74px; padding-right: 0; }
+  td.sp svg { display: block; margin-left: auto; }
+  tr.sec td { color: var(--amber); border-bottom: 0; padding-top: 10px; font-size: 11.5px; }
+  .tbl-scroll { overflow-x: auto; }
+
+  /* 뉴스 */
+  .filters { display: flex; flex-wrap: wrap; gap: 4px; padding: 8px 10px; border-bottom: 1px solid var(--rule); }
+  .filters button { font: 12px var(--sans); color: var(--grey); background: transparent; border: 1px solid var(--rule-2);
+                    padding: 2px 8px; cursor: pointer; }
+  .filters button[aria-pressed="true"] { color: #000; background: var(--amber); border-color: var(--amber); }
+  .news { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .news > section { border-right: 1px solid var(--rule); min-width: 0; }
+  .news > section:last-child { border-right: 0; }
+  .news h3 { margin: 0; padding: 6px 10px; font-size: 12px; font-weight: 500; color: var(--white);
+             border-bottom: 1px solid var(--rule); display: flex; gap: 8px; align-items: center; }
+  .news h3 i { font-style: normal; color: #000; padding: 0 5px; font-weight: 600; }
+  .news h3 small { margin-left: auto; color: var(--grey-2); font-weight: 400; }
+  .src-BBG { background: var(--src-BBG); } .src-FT { background: var(--src-FT); } .src-ECO { background: var(--src-ECO); }
+  .news ol { list-style: none; margin: 0; padding: 0; }
+  .news li { padding: 9px 10px; border-bottom: 1px solid #171717; }
+  .news li.hl { background: #1A1407; box-shadow: inset 2px 0 0 var(--amber); }
+  .news li[hidden] { display: none; }
+  .news .meta { display: flex; gap: 8px; font-size: 11.5px; color: var(--grey); }
+  .news .meta .t { color: var(--amber); }
+  .news .meta .imp { margin-left: auto; color: var(--amber); letter-spacing: 1px; }
+  .news .kt { display: block; margin-top: 3px; font: 500 14px/1.45 var(--sans); color: var(--white); }
+  .news .et { display: block; margin-top: 2px; font-size: 12px; color: var(--grey); }
+  .news .sum { margin: 5px 0 0; font: 13px/1.6 var(--sans); color: #CFCFCF; }
+  .news .tg { margin-top: 5px; display: flex; flex-wrap: wrap; gap: 4px; }
+  .news .tg span { font: 11px var(--sans); color: var(--amber-dim); border: 1px solid #3A2A12; padding: 0 5px; }
+
+  /* 국내 대형주 */
+  .movers { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+  .movers h4 { margin: 0 0 2px; font-size: 11.5px; font-weight: 400; color: var(--amber); }
+  .breadth { display: grid; grid-template-columns: 64px 1fr 120px; gap: 6px 8px; align-items: center; margin-bottom: 10px; font-size: 12px; }
+  .breadth .bar { display: flex; height: 8px; background: #1A1A1A; }
+  .breadth .bar i { display: block; height: 100%; }
+
+  .status { grid-column: span 12; display: flex; flex-wrap: wrap; gap: 4px 18px; padding: 6px 2px 16px; color: var(--grey-2); font-size: 11.5px; }
+  .status .warn { color: var(--key); }
+
+  @media (max-width: 1180px) {
+    .span-8, .span-7, .span-5, .span-4, .span-3 { grid-column: span 12; }
+  }
+  @media (max-width: 860px) {
+    .span-6 { grid-column: span 12; }
+    .news { grid-template-columns: 1fr; }
+    .news > section { border-right: 0; border-bottom: 1px solid var(--rule); }
+    .cmd nav { display: none; }
+  }
+  @media (max-width: 560px) {
+    body { font-size: 12.5px; }
+    .screen { padding: 6px; gap: 6px; }
+    .cmd .clock .hide-sm, .hide-sm { display: none; }
+    .movers { grid-template-columns: 1fr; }
+    td.sp { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .tape { overflow-x: auto; } .tape .track { animation: none; }
+    .cmd .field .caret { animation: none; }
+  }
+
+  /* 아카이브 */
+  .arch li { display: grid; grid-template-columns: 150px 1fr; gap: 10px; padding: 8px 0; border-bottom: 1px solid #171717; }
+  .arch li .h { font-family: var(--sans); }
+  .arch ol { list-style: none; margin: 0; padding: 0; }
+  @media (max-width: 560px) { .arch li { grid-template-columns: 1fr; gap: 2px; } }
+</style>
+</head>
+<body class="">
+
+<div class="cmd">
+  <div class="field">BRIEF 20261216<span class="caret" aria-hidden="true"></span></div>
+  <div class="go">GO</div>
+  <nav aria-label="패널 이동">
+    <a href="#wrap"><b>1</b>BRIEF</a>
+    <a href="#mkt"><b>2</b>MKT</a>
+    <a href="#news"><b>3</b>NEWS</a>
+    <a href="#kr"><b>4</b>KR MOVERS</a>
+    <a href="../archive.html"><b>5</b>HIST</a>
+  </nav>
+  <div class="clock"><span class="hide-sm">SEOUL</span><b id="clock">--:--:--</b><a class="hide-sm amber" href="../archive.html">HIST</a></div>
+</div>
+
+<div class="tape" aria-label="주요 지표">
+  <div class="track">
+    <span><i>코스피</i><b class="num">5,010.04</b> <b class="num down">−2.36%</b></span><span><i>코스닥</i><b class="num">740.52</b> <b class="num up">+0.86%</b></span><span><i>S&amp;P 500</i><b class="num">6,984.58</b> <b class="num down">−1.15%</b></span><span><i>나스닥 종합</i><b class="num">23,308.75</b> <b class="num down">−1.18%</b></span><span><i>미국 10년물</i><b class="num">4.859</b> <b class="num down">−2.4bp</b></span><span><i>원/달러</i><b class="num">1,323.24</b> <b class="num down">−0.01%</b></span><span><i>WTI</i><b class="num">76.08</b> <b class="num down">−1.86%</b></span><span><i>금</i><b class="num">3,738.1</b> <b class="num up">+1.31%</b></span><span><i>비트코인(원)</i><b class="num">60,513,344</b> <b class="num down">−4.05%</b></span><span><i>코스피</i><b class="num">5,010.04</b> <b class="num down">−2.36%</b></span><span><i>코스닥</i><b class="num">740.52</b> <b class="num up">+0.86%</b></span><span><i>S&amp;P 500</i><b class="num">6,984.58</b> <b class="num down">−1.15%</b></span><span><i>나스닥 종합</i><b class="num">23,308.75</b> <b class="num down">−1.18%</b></span><span><i>미국 10년물</i><b class="num">4.859</b> <b class="num down">−2.4bp</b></span><span><i>원/달러</i><b class="num">1,323.24</b> <b class="num down">−0.01%</b></span><span><i>WTI</i><b class="num">76.08</b> <b class="num down">−1.86%</b></span><span><i>금</i><b class="num">3,738.1</b> <b class="num up">+1.31%</b></span><span><i>비트코인(원)</i><b class="num">60,513,344</b> <b class="num down">−4.05%</b></span>
+  </div>
+</div>
+
+<main class="screen">
+
+  <section class="panel span-12 hero">
+    <div class="date">2026-12-16 (수) 전일 시장 요약</div>
+    <h1>2026년 12월 16일 수요일</h1>
+    <div class="src">MKT FinanceDataReader · NEWS Bloomberg, Financial Times, The Economist 공개 피드 24건</div>
+  </section>
+
+  <section class="panel span-7 wrap" id="wrap">
+    <header><span class="fn">BRIEF</span>오늘 알아야 할 것<small>AI 요약 꺼짐</small></header>
+    <div class="body">
+      
+      <p class="off">저장소 Secrets에 <code>ANTHROPIC_API_KEY</code>를 등록하면 지표와 기사를 엮은 한국어 브리핑과 기사별 요약이 이 자리에 생성됩니다. 지금은 원문 제목과 리드 문장만 표시합니다.</p>
+      
+    </div>
+  </section>
+
+  <section class="panel span-5">
+    <header><span class="fn">MON</span>전일 대비 등락<small>25개 지표</small></header>
+    <div class="body">
+      <div class="mon" role="list">
+        <div role="listitem" class="down" style="--h: 63%"><span>코스피</span><b class="num">−2.36%</b></div><div role="listitem" class="up" style="--h: 28%"><span>코스닥</span><b class="num">+0.86%</b></div><div role="listitem" class="down" style="--h: 66%"><span>코스피200</span><b class="num">−2.49%</b></div><div role="listitem" class="down" style="--h: 34%"><span>S&amp;P 500</span><b class="num">−1.15%</b></div><div role="listitem" class="down" style="--h: 35%"><span>나스닥 종합</span><b class="num">−1.18%</b></div><div role="listitem" class="down" style="--h: 31%"><span>다우 산업</span><b class="num">−1.01%</b></div><div role="listitem" class="down" style="--h: 78%"><span>필라델피아 반도체</span><b class="num">−3.07%</b></div><div role="listitem" class="up" style="--h: 53%"><span>니케이225</span><b class="num">+1.94%</b></div><div role="listitem" class="up" style="--h: 10%"><span>상해 종합</span><b class="num">+0.10%</b></div><div role="listitem" class="up" style="--h: 19%"><span>항셍</span><b class="num">+0.47%</b></div><div role="listitem" class="down" style="--h: 24%"><span>미국 10년물</span><b class="num">−2.4bp</b></div><div role="listitem" class="down" style="--h: 22%"><span>미국 2년물</span><b class="num">−2.0bp</b></div><div role="listitem" class="up" style="--h: 78%"><span>VIX</span><b class="num">+5.85%</b></div><div role="listitem" class="down" style="--h: 8%"><span>원/달러</span><b class="num">−0.01%</b></div><div role="listitem" class="down" style="--h: 24%"><span>원/엔(100엔)</span><b class="num">−0.23%</b></div><div role="listitem" class="up" style="--h: 78%"><span>원/유로</span><b class="num">+2.87%</b></div><div role="listitem" class="flat" style="--h: 8%"><span>위안/달러</span><b class="num">0.00%</b></div><div role="listitem" class="up" style="--h: 35%"><span>달러 인덱스</span><b class="num">+0.39%</b></div><div role="listitem" class="down" style="--h: 51%"><span>WTI</span><b class="num">−1.86%</b></div><div role="listitem" class="up" style="--h: 38%"><span>금</span><b class="num">+1.31%</b></div><div role="listitem" class="up" style="--h: 75%"><span>은</span><b class="num">+2.89%</b></div><div role="listitem" class="up" style="--h: 11%"><span>구리</span><b class="num">+0.16%</b></div><div role="listitem" class="down" style="--h: 55%"><span>비트코인(원)</span><b class="num">−4.05%</b></div><div role="listitem" class="down" style="--h: 77%"><span>이더리움(원)</span><b class="num">−5.93%</b></div><div role="listitem" class="down" style="--h: 54%"><span>비트코인(달러)</span><b class="num">−3.97%</b></div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="panel span-6" id="mkt">
+    <header><span class="fn">WEI</span>EQUITY</header>
+    <div class="body tbl-scroll">
+      <table>
+        <thead><tr><th scope="col">NAME</th><th scope="col">LAST</th><th scope="col">1D</th><th scope="col" class="hide-sm">1M</th><th scope="col">YTD</th><th scope="col" class="hide-sm"></th></tr></thead>
+        <tbody>
+        
+          <tr class="sec"><td colspan="6">국내 주식</td></tr>
+          
+          
+          <tr>
+            <td class="n">코스피<small class="">12/15</small></td>
+            <td class="num last">5,010.04</td>
+            <td class="num down">−2.36%</td>
+            <td class="num hide-sm down">−5.30%</td>
+            <td class="num up">+18.89%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,4.1 1.2,3.1 2.4,2.4 3.6,2.4 4.7,2.0 5.9,3.1 7.1,3.2 8.3,3.4 9.5,2.6 10.7,2.5 11.9,2.8 13.1,3.6 14.2,4.7 15.4,6.1 16.6,8.1 17.8,8.3 19.0,11.0 20.2,10.3 21.4,9.7 22.5,11.0 23.7,9.9 24.9,11.1 26.1,11.0 27.3,11.5 28.5,10.5 29.7,8.3 30.8,8.7 32.0,9.9 33.2,9.2 34.4,10.4 35.6,10.2 36.8,12.0 38.0,13.9 39.2,14.1 40.3,12.8 41.5,12.0 42.7,12.2 43.9,12.5 45.1,13.6 46.3,14.4 47.5,13.8 48.6,13.4 49.8,15.0 51.0,15.9 52.2,14.2 53.4,16.0 54.6,15.9 55.8,14.7 56.9,12.9 58.1,12.6 59.3,12.2 60.5,11.2 61.7,12.8 62.9,12.9 64.1,12.3 65.3,12.7 66.4,12.2 67.6,13.8 68.8,13.5 70.0,14.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="14.2" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">코스닥<small class="">12/15</small></td>
+            <td class="num last">740.52</td>
+            <td class="num up">+0.86%</td>
+            <td class="num hide-sm up">+5.84%</td>
+            <td class="num down">−19.98%</td>
+            <td class="sp hide-sm up"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,6.8 1.2,6.6 2.4,6.1 3.6,6.2 4.7,5.7 5.9,5.6 7.1,5.5 8.3,5.2 9.5,3.3 10.7,3.3 11.9,2.0 13.1,3.1 14.2,3.4 15.4,5.5 16.6,6.1 17.8,6.7 19.0,9.8 20.2,8.2 21.4,7.5 22.5,8.8 23.7,8.3 24.9,9.7 26.1,10.3 27.3,11.5 28.5,10.7 29.7,9.3 30.8,10.2 32.0,11.6 33.2,11.1 34.4,12.6 35.6,12.1 36.8,13.9 38.0,15.6 39.2,15.8 40.3,14.4 41.5,12.6 42.7,13.0 43.9,12.8 45.1,14.5 46.3,15.3 47.5,14.7 48.6,13.6 49.8,15.5 51.0,16.0 52.2,14.5 53.4,15.3 54.6,15.0 55.8,12.4 56.9,11.0 58.1,11.3 59.3,11.2 60.5,10.1 61.7,12.3 62.9,12.5 64.1,11.4 65.3,11.6 66.4,11.2 67.6,12.4 68.8,11.1 70.0,10.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="10.8" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">코스피200<small class="">12/15</small></td>
+            <td class="num last">765.87</td>
+            <td class="num down">−2.49%</td>
+            <td class="num hide-sm down">−7.14%</td>
+            <td class="num up">+26.39%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,4.4 1.2,3.2 2.4,2.5 3.6,2.4 4.7,2.0 5.9,3.3 7.1,3.3 8.3,3.5 9.5,2.8 10.7,2.6 11.9,3.1 13.1,3.8 14.2,4.8 15.4,6.2 16.6,8.4 17.8,8.6 19.0,11.2 20.2,10.6 21.4,10.2 22.5,11.3 23.7,10.2 24.9,11.3 26.1,11.2 27.3,11.6 28.5,10.5 29.7,8.3 30.8,8.6 32.0,9.9 33.2,9.2 34.4,10.4 35.6,10.2 36.8,12.0 38.0,13.9 39.2,14.1 40.3,12.9 41.5,12.0 42.7,12.2 43.9,12.5 45.1,13.6 46.3,14.4 47.5,13.8 48.6,13.4 49.8,14.9 51.0,15.8 52.2,14.1 53.4,16.0 54.6,15.9 55.8,14.8 56.9,13.0 58.1,12.6 59.3,12.3 60.5,11.3 61.7,12.9 62.9,13.1 64.1,12.6 65.3,13.0 66.4,12.5 67.6,14.2 68.8,13.9 70.0,14.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="14.5" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+        
+          <tr class="sec"><td colspan="6">해외 주식</td></tr>
+          
+          
+          <tr>
+            <td class="n">S&amp;P 500<small class="">12/14</small></td>
+            <td class="num last">6,984.58</td>
+            <td class="num down">−1.15%</td>
+            <td class="num hide-sm down">−7.63%</td>
+            <td class="num up">+2.03%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,2.8 1.2,2.8 2.4,3.7 3.6,3.8 4.7,3.2 5.9,4.1 7.1,4.3 8.3,4.6 9.5,4.3 10.7,3.5 11.9,2.7 13.1,2.0 14.2,2.3 15.4,2.8 16.6,2.1 17.8,2.2 19.0,2.2 20.2,3.5 21.4,3.2 22.5,4.5 23.7,4.0 24.9,3.6 26.1,3.0 27.3,4.4 28.5,5.0 29.7,4.2 30.8,3.5 32.0,3.2 33.2,3.5 34.4,5.7 35.6,6.3 36.8,5.9 38.0,4.0 39.2,9.2 40.3,8.8 41.5,6.1 42.7,6.6 43.9,5.1 45.1,5.5 46.3,6.0 47.5,8.2 48.6,9.4 49.8,9.6 51.0,11.9 52.2,16.0 53.4,11.0 54.6,11.5 55.8,11.8 56.9,10.0 58.1,9.3 59.3,8.4 60.5,8.4 61.7,8.4 62.9,10.0 64.1,11.2 65.3,10.7 66.4,10.6 67.6,13.9 68.8,13.6 70.0,14.9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="14.9" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">나스닥 종합<small class="">12/14</small></td>
+            <td class="num last">23,308.75</td>
+            <td class="num down">−1.18%</td>
+            <td class="num hide-sm down">−7.27%</td>
+            <td class="num up">+0.29%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,3.3 1.2,3.0 2.4,3.9 3.6,3.9 4.7,3.5 5.9,4.2 7.1,4.3 8.3,4.1 9.5,4.0 10.7,3.1 11.9,2.3 13.1,2.0 14.2,2.2 15.4,3.1 16.6,2.7 17.8,3.0 19.0,3.1 20.2,4.5 21.4,4.5 22.5,6.1 23.7,5.3 24.9,5.3 26.1,4.5 27.3,6.5 28.5,6.6 29.7,6.0 30.8,5.2 32.0,5.0 33.2,6.0 34.4,8.1 35.6,8.8 36.8,8.3 38.0,7.2 39.2,11.2 40.3,10.5 41.5,8.6 42.7,9.1 43.9,8.0 45.1,8.3 46.3,8.9 47.5,10.7 48.6,11.2 49.8,10.9 51.0,12.5 52.2,16.0 53.4,11.9 54.6,12.9 55.8,13.3 56.9,11.8 58.1,10.8 59.3,9.9 60.5,10.2 61.7,9.9 62.9,11.6 64.1,12.6 65.3,12.0 66.4,11.9 67.6,14.0 68.8,13.3 70.0,14.1" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="14.1" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">다우 산업<small class="">12/14</small></td>
+            <td class="num last">48,499.55</td>
+            <td class="num down">−1.01%</td>
+            <td class="num hide-sm down">−7.35%</td>
+            <td class="num up">+0.91%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,5.5 1.2,6.0 2.4,7.0 3.6,7.4 4.7,6.1 5.9,7.0 7.1,7.4 8.3,8.6 9.5,8.5 10.7,7.9 11.9,7.6 13.1,6.9 14.2,7.8 15.4,7.7 16.6,6.6 17.8,6.0 19.0,6.5 20.2,6.7 21.4,5.2 22.5,5.6 23.7,5.7 24.9,4.3 26.1,3.3 27.3,3.3 28.5,5.1 29.7,4.7 30.8,4.6 32.0,4.4 33.2,4.7 34.4,6.3 35.6,5.7 36.8,6.2 38.0,2.0 39.2,6.9 40.3,7.6 41.5,4.6 42.7,5.0 43.9,4.3 45.1,4.8 46.3,4.7 47.5,6.7 48.6,9.0 49.8,10.5 51.0,13.4 52.2,16.0 53.4,12.1 54.6,11.0 55.8,10.5 56.9,8.9 58.1,8.8 59.3,8.5 60.5,7.6 61.7,7.9 62.9,9.0 64.1,9.9 65.3,9.0 66.4,9.0 67.6,13.3 68.8,13.7 70.0,15.1" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="15.1" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">필라델피아 반도체<small class="">12/14</small></td>
+            <td class="num last">8,886.08</td>
+            <td class="num down">−3.07%</td>
+            <td class="num hide-sm down">−12.42%</td>
+            <td class="num up">+25.45%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,4.3 1.2,3.5 2.4,4.0 3.6,4.1 4.7,3.6 5.9,4.2 7.1,3.7 8.3,3.7 9.5,3.1 10.7,2.2 11.9,2.1 13.1,2.0 14.2,2.4 15.4,3.7 16.6,3.9 17.8,4.9 19.0,4.9 20.2,6.5 21.4,6.8 22.5,8.1 23.7,7.5 24.9,7.6 26.1,7.0 27.3,9.2 28.5,9.1 29.7,8.2 30.8,7.1 32.0,6.5 33.2,6.9 34.4,9.4 35.6,10.4 36.8,9.6 38.0,10.6 39.2,14.2 40.3,13.1 41.5,11.3 42.7,11.4 43.9,9.7 45.1,9.9 46.3,10.9 47.5,12.5 48.6,12.4 49.8,12.4 51.0,13.1 52.2,16.0 53.4,12.6 54.6,14.8 55.8,14.9 56.9,13.7 58.1,13.0 59.3,11.7 60.5,12.5 61.7,11.4 62.9,13.2 64.1,14.3 65.3,14.5 66.4,13.6 67.6,14.9 68.8,13.8 70.0,14.6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="14.6" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">니케이225<small class="">12/14</small></td>
+            <td class="num last">58,683.56</td>
+            <td class="num up">+1.94%</td>
+            <td class="num hide-sm down">−4.02%</td>
+            <td class="num up">+16.58%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,9.1 1.2,9.1 2.4,8.6 3.6,8.4 4.7,7.6 5.9,7.1 7.1,6.2 8.3,6.7 9.5,7.1 10.7,5.9 11.9,3.7 13.1,4.3 14.2,2.7 15.4,2.0 16.6,2.6 17.8,3.6 19.0,3.6 20.2,4.9 21.4,4.9 22.5,8.1 23.7,7.3 24.9,7.7 26.1,8.5 27.3,8.0 28.5,9.6 29.7,9.9 30.8,10.3 32.0,9.3 33.2,8.6 34.4,7.9 35.6,9.3 36.8,9.5 38.0,10.3 39.2,11.4 40.3,15.0 41.5,13.7 42.7,12.0 43.9,11.3 45.1,11.7 46.3,11.4 47.5,12.8 48.6,13.6 49.8,13.5 51.0,13.0 52.2,16.0 53.4,13.8 54.6,15.4 55.8,15.0 56.9,13.8 58.1,12.4 59.3,12.1 60.5,11.9 61.7,10.9 62.9,12.6 64.1,12.9 65.3,12.5 66.4,13.1 67.6,12.7 68.8,14.9 70.0,13.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="13.8" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">상해 종합<small class="">12/14</small></td>
+            <td class="num last">3,632.58</td>
+            <td class="num up">+0.10%</td>
+            <td class="num hide-sm down">−0.05%</td>
+            <td class="num down">−8.47%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,4.0 1.2,4.6 2.4,3.8 3.6,4.3 4.7,3.2 5.9,2.1 7.1,2.0 8.3,2.5 9.5,3.9 10.7,5.8 11.9,5.6 13.1,5.2 14.2,6.1 15.4,6.1 16.6,6.6 17.8,6.5 19.0,7.4 20.2,9.2 21.4,8.9 22.5,8.5 23.7,8.4 24.9,9.0 26.1,10.7 27.3,9.7 28.5,9.5 29.7,10.9 30.8,10.0 32.0,10.9 33.2,12.4 34.4,11.2 35.6,12.1 36.8,9.8 38.0,9.7 39.2,10.9 40.3,10.6 41.5,10.5 42.7,10.0 43.9,10.7 45.1,11.4 46.3,12.3 47.5,12.8 48.6,12.7 49.8,13.0 51.0,14.3 52.2,14.2 53.4,13.9 54.6,16.0 55.8,16.0 56.9,12.2 58.1,10.2 59.3,10.8 60.5,10.4 61.7,10.5 62.9,11.8 64.1,12.3 65.3,11.2 66.4,11.3 67.6,10.8 68.8,11.5 70.0,11.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="11.4" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">항셍<small class="">12/14</small></td>
+            <td class="num last">22,332.37</td>
+            <td class="num up">+0.47%</td>
+            <td class="num hide-sm down">−5.52%</td>
+            <td class="num down">−12.87%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,3.5 1.2,2.2 2.4,2.0 3.6,3.1 4.7,3.5 5.9,4.6 7.1,4.0 8.3,4.5 9.5,4.1 10.7,7.0 11.9,6.7 13.1,5.6 14.2,6.3 15.4,7.8 16.6,5.9 17.8,5.7 19.0,5.3 20.2,5.5 21.4,6.6 22.5,6.0 23.7,7.5 24.9,8.4 26.1,11.7 27.3,10.9 28.5,10.4 29.7,11.2 30.8,10.9 32.0,11.5 33.2,10.0 34.4,9.6 35.6,9.0 36.8,7.2 38.0,3.3 39.2,4.7 40.3,4.9 41.5,4.4 42.7,5.5 43.9,6.8 45.1,8.5 46.3,8.0 47.5,9.1 48.6,10.0 49.8,12.1 51.0,14.0 52.2,14.1 53.4,14.9 54.6,16.0 55.8,14.8 56.9,12.7 58.1,11.8 59.3,12.3 60.5,12.9 61.7,13.4 62.9,14.6 64.1,14.3 65.3,13.4 66.4,13.9 67.6,13.9 68.8,14.8 70.0,14.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="14.4" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+        
+        </tbody>
+      </table>
+    </div>
+  </section>
+  
+  <section class="panel span-6" >
+    <header><span class="fn">WIR</span>RATES &amp; FX</header>
+    <div class="body tbl-scroll">
+      <table>
+        <thead><tr><th scope="col">NAME</th><th scope="col">LAST</th><th scope="col">1D</th><th scope="col" class="hide-sm">1M</th><th scope="col">YTD</th><th scope="col" class="hide-sm"></th></tr></thead>
+        <tbody>
+        
+          <tr class="sec"><td colspan="6">금리와 변동성</td></tr>
+          
+          
+          <tr>
+            <td class="n">미국 10년물<small class="">12/14</small></td>
+            <td class="num last">4.859</td>
+            <td class="num down">−2.4bp</td>
+            <td class="num hide-sm down">−29.5bp</td>
+            <td class="num up">+69.6bp</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,12.3 1.2,12.1 2.4,7.8 3.6,6.4 4.7,5.8 5.9,4.1 7.1,3.7 8.3,2.5 9.5,4.2 10.7,3.0 11.9,2.0 13.1,3.2 14.2,3.0 15.4,4.4 16.6,4.0 17.8,4.1 19.0,4.8 20.2,5.6 21.4,8.6 22.5,8.3 23.7,7.2 24.9,7.7 26.1,6.9 27.3,12.6 28.5,11.5 29.7,11.6 30.8,11.4 32.0,9.9 33.2,11.5 34.4,13.3 35.6,14.3 36.8,12.6 38.0,14.3 39.2,16.0 40.3,15.4 41.5,15.2 42.7,11.7 43.9,11.2 45.1,8.1 46.3,6.6 47.5,7.6 48.6,8.1 49.8,9.2 51.0,9.6 52.2,13.8 53.4,13.6 54.6,14.0 55.8,15.7 56.9,13.1 58.1,13.5 59.3,9.6 60.5,8.9 61.7,8.9 62.9,10.5 64.1,11.1 65.3,11.1 66.4,13.0 67.6,13.3 68.8,14.6 70.0,15.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="15.4" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">미국 2년물<small class="">12/14</small></td>
+            <td class="num last">4.720</td>
+            <td class="num down">−2.0bp</td>
+            <td class="num hide-sm down">−16.0bp</td>
+            <td class="num up">+125.0bp</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,8.4 1.2,4.1 2.4,3.5 3.6,5.3 4.7,2.0 5.9,2.9 7.1,3.2 8.3,6.3 9.5,4.7 10.7,4.4 11.9,6.0 13.1,6.6 14.2,7.2 15.4,5.7 16.6,5.7 17.8,6.0 19.0,5.0 20.2,6.6 21.4,7.5 22.5,6.6 23.7,6.0 24.9,5.3 26.1,10.2 27.3,9.0 28.5,9.3 29.7,8.7 30.8,9.6 32.0,11.4 33.2,13.0 34.4,12.0 35.6,11.4 36.8,12.3 38.0,16.0 39.2,14.5 40.3,13.0 41.5,7.8 42.7,7.8 43.9,3.8 45.1,3.2 46.3,4.7 47.5,5.7 48.6,5.7 49.8,6.9 51.0,10.8 52.2,10.8 53.4,10.8 54.6,11.4 55.8,11.4 56.9,9.0 58.1,7.5 59.3,4.4 60.5,3.8 61.7,3.8 62.9,6.0 64.1,6.0 65.3,4.7 66.4,6.3 67.6,6.3 68.8,7.5 70.0,8.1" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="8.1" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">VIX<small class="">12/14</small></td>
+            <td class="num last">24.61</td>
+            <td class="num up">+5.85%</td>
+            <td class="num hide-sm up">+27.51%</td>
+            <td class="num up">+64.62%</td>
+            <td class="sp hide-sm up"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,16.0 1.2,15.4 2.4,15.1 3.6,15.6 4.7,14.8 5.9,14.8 7.1,14.6 8.3,14.6 9.5,15.3 10.7,15.2 11.9,15.5 13.1,15.4 14.2,15.2 15.4,15.6 16.6,15.4 17.8,15.3 19.0,14.3 20.2,14.5 21.4,12.3 22.5,13.3 23.7,14.0 24.9,14.4 26.1,12.9 27.3,12.6 28.5,13.3 29.7,13.9 30.8,14.3 32.0,14.1 33.2,12.6 34.4,11.5 35.6,11.7 36.8,14.5 38.0,7.0 39.2,8.6 40.3,12.3 41.5,12.6 42.7,13.9 43.9,13.1 45.1,12.7 46.3,10.4 47.5,8.7 48.6,9.3 49.8,6.8 51.0,2.0 52.2,8.0 53.4,8.2 54.6,6.9 55.8,7.9 56.9,9.8 58.1,11.0 59.3,12.7 60.5,13.3 61.7,13.3 62.9,11.2 64.1,10.2 65.3,11.1 66.4,11.8 67.6,8.2 68.8,10.2 70.0,9.3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="9.3" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+        
+          <tr class="sec"><td colspan="6">환율</td></tr>
+          
+          
+          <tr>
+            <td class="n">원/달러<small class="">12/15</small></td>
+            <td class="num last">1,323.24</td>
+            <td class="num down">−0.01%</td>
+            <td class="num hide-sm down">−0.79%</td>
+            <td class="num down">−7.97%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,6.3 1.2,3.2 2.4,2.0 3.6,5.2 4.7,4.0 5.9,6.2 7.1,4.6 8.3,3.7 9.5,8.2 10.7,7.9 11.9,8.9 13.1,9.1 14.2,8.1 15.4,8.7 16.6,10.4 17.8,8.8 19.0,9.0 20.2,8.6 21.4,10.5 22.5,11.4 23.7,12.9 24.9,12.5 26.1,12.4 27.3,13.5 28.5,12.7 29.7,12.2 30.8,8.8 32.0,9.4 33.2,12.5 34.4,7.7 35.6,8.2 36.8,8.9 38.0,4.8 39.2,3.2 40.3,7.9 41.5,8.4 42.7,9.8 43.9,10.4 45.1,10.6 46.3,10.0 47.5,10.6 48.6,11.3 49.8,10.2 51.0,7.8 52.2,8.6 53.4,8.2 54.6,8.1 55.8,8.0 56.9,11.0 58.1,12.9 59.3,12.0 60.5,12.5 61.7,14.8 62.9,14.9 64.1,16.0 65.3,14.6 66.4,14.6 67.6,12.4 68.8,13.1 70.0,13.1" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="13.1" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">원/엔(100엔)<small class="">12/15</small></td>
+            <td class="num last">817.94</td>
+            <td class="num down">−0.23%</td>
+            <td class="num hide-sm down">−1.96%</td>
+            <td class="num down">−11.03%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,3.8 1.2,2.6 2.4,2.6 3.6,3.0 4.7,2.0 5.9,3.6 7.1,2.7 8.3,2.6 9.5,5.8 10.7,5.9 11.9,7.2 13.1,6.8 14.2,6.2 15.4,6.9 16.6,8.7 17.8,7.2 19.0,6.7 20.2,6.8 21.4,7.6 22.5,9.4 23.7,10.4 24.9,9.7 26.1,6.9 27.3,8.3 28.5,8.9 29.7,9.2 30.8,6.3 32.0,6.9 33.2,7.6 34.4,5.7 35.6,6.9 36.8,7.1 38.0,2.6 39.2,3.0 40.3,5.9 41.5,7.4 42.7,10.2 43.9,10.9 45.1,10.9 46.3,10.0 47.5,10.5 48.6,10.7 49.8,10.5 51.0,7.4 52.2,8.2 53.4,8.2 54.6,8.1 55.8,7.8 56.9,10.8 58.1,12.5 59.3,13.4 60.5,13.7 61.7,15.9 62.9,15.6 64.1,15.8 65.3,15.4 66.4,16.0 67.6,15.1 68.8,15.3 70.0,15.9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="15.9" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">원/유로<small class="">12/15</small></td>
+            <td class="num last">1,421.96</td>
+            <td class="num up">+2.87%</td>
+            <td class="num hide-sm down">−3.53%</td>
+            <td class="num down">−15.81%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,2.6 1.2,2.3 2.4,2.0 3.6,2.8 4.7,2.9 5.9,4.0 7.1,3.6 8.3,4.2 9.5,5.9 10.7,6.0 11.9,6.0 13.1,6.6 14.2,6.2 15.4,6.3 16.6,7.5 17.8,6.5 19.0,6.6 20.2,6.4 21.4,6.6 22.5,7.3 23.7,7.7 24.9,7.4 26.1,7.7 27.3,8.5 28.5,8.2 29.7,8.6 30.8,7.0 32.0,6.8 33.2,7.6 34.4,6.1 35.6,6.2 36.8,6.1 38.0,4.7 39.2,5.0 40.3,6.1 41.5,6.7 42.7,8.0 43.9,8.6 45.1,8.8 46.3,9.1 47.5,9.4 48.6,9.8 49.8,9.5 51.0,8.7 52.2,9.6 53.4,8.8 54.6,8.7 55.8,8.7 56.9,13.4 58.1,11.2 59.3,11.4 60.5,11.6 61.7,12.5 62.9,12.6 64.1,12.5 65.3,12.1 66.4,11.8 67.6,12.3 68.8,16.0 70.0,12.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="12.8" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">위안/달러<small class="">12/15</small></td>
+            <td class="num last">6.6781</td>
+            <td class="num flat">0.00%</td>
+            <td class="num hide-sm up">+0.12%</td>
+            <td class="num down">−4.55%</td>
+            <td class="sp hide-sm up"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,4.9 1.2,2.4 2.4,2.4 3.6,2.0 4.7,2.5 5.9,4.1 7.1,3.8 8.3,3.8 9.5,3.8 10.7,3.8 11.9,3.8 13.1,3.8 14.2,4.3 15.4,6.5 16.6,6.5 17.8,6.5 19.0,6.4 20.2,6.7 21.4,6.7 22.5,6.7 23.7,9.5 24.9,9.5 26.1,9.5 27.3,9.5 28.5,11.2 29.7,11.7 30.8,12.1 32.0,13.2 33.2,13.2 34.4,16.0 35.6,11.2 36.8,10.6 38.0,7.4 39.2,10.0 40.3,10.7 41.5,11.2 42.7,11.2 43.9,11.2 45.1,11.0 46.3,12.5 47.5,12.1 48.6,11.8 49.8,12.0 51.0,9.7 52.2,12.5 53.4,12.5 54.6,12.5 55.8,12.5 56.9,12.5 58.1,12.5 59.3,12.7 60.5,13.3 61.7,13.4 62.9,11.2 64.1,12.1 65.3,10.3 66.4,10.4 67.6,9.5 68.8,9.5 70.0,9.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="9.5" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">달러 인덱스<small class="">12/14</small></td>
+            <td class="num last">105.92</td>
+            <td class="num up">+0.39%</td>
+            <td class="num hide-sm up">+2.43%</td>
+            <td class="num up">+7.77%</td>
+            <td class="sp hide-sm up"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,16.0 1.2,15.6 2.4,14.3 3.6,13.8 4.7,14.6 5.9,14.0 7.1,13.6 8.3,13.4 9.5,11.7 10.7,12.2 11.9,11.6 13.1,12.4 14.2,11.4 15.4,11.6 16.6,11.5 17.8,10.5 19.0,11.5 20.2,10.6 21.4,12.0 22.5,12.4 23.7,12.0 24.9,12.7 26.1,12.6 27.3,13.0 28.5,12.5 29.7,12.1 30.8,11.2 32.0,11.5 33.2,11.9 34.4,12.3 35.6,12.6 36.8,12.3 38.0,13.2 39.2,13.1 40.3,11.2 41.5,12.9 42.7,11.4 43.9,9.7 45.1,9.0 46.3,8.4 47.5,8.0 48.6,8.2 49.8,7.3 51.0,7.2 52.2,7.4 53.4,6.1 54.6,7.4 55.8,7.7 56.9,6.9 58.1,5.9 59.3,5.1 60.5,4.8 61.7,4.2 62.9,4.6 64.1,5.3 65.3,5.0 66.4,5.2 67.6,2.6 68.8,3.0 70.0,2.0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="2.0" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+        
+        </tbody>
+      </table>
+    </div>
+  </section>
+  
+  <section class="panel span-6" >
+    <header><span class="fn">CMD</span>COMMODITIES &amp; CRYPTO</header>
+    <div class="body tbl-scroll">
+      <table>
+        <thead><tr><th scope="col">NAME</th><th scope="col">LAST</th><th scope="col">1D</th><th scope="col" class="hide-sm">1M</th><th scope="col">YTD</th><th scope="col" class="hide-sm"></th></tr></thead>
+        <tbody>
+        
+          <tr class="sec"><td colspan="6">원자재</td></tr>
+          
+          
+          <tr>
+            <td class="n">WTI<small class="">12/15</small></td>
+            <td class="num last">76.08</td>
+            <td class="num down">−1.86%</td>
+            <td class="num hide-sm down">−14.09%</td>
+            <td class="num up">+32.50%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,6.8 1.2,8.0 2.4,6.7 3.6,7.8 4.7,7.8 5.9,9.4 7.1,8.8 8.3,7.6 9.5,8.5 10.7,9.3 11.9,9.3 13.1,9.9 14.2,8.3 15.4,8.1 16.6,7.2 17.8,7.0 19.0,6.5 20.2,5.1 21.4,3.4 22.5,2.2 23.7,3.2 24.9,5.5 26.1,4.3 27.3,2.4 28.5,3.2 29.7,4.1 30.8,2.7 32.0,3.1 33.2,2.0 34.4,5.8 35.6,6.0 36.8,10.0 38.0,8.8 39.2,8.6 40.3,10.6 41.5,11.0 42.7,10.8 43.9,9.7 45.1,9.8 46.3,11.2 47.5,11.0 48.6,12.4 49.8,12.4 51.0,12.1 52.2,14.0 53.4,13.0 54.6,12.2 55.8,12.5 56.9,12.8 58.1,10.8 59.3,10.6 60.5,11.9 61.7,12.5 62.9,13.2 64.1,12.9 65.3,13.0 66.4,13.1 67.6,15.4 68.8,15.3 70.0,16.0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="16.0" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">금<small class="">12/15</small></td>
+            <td class="num last">3,738.1</td>
+            <td class="num up">+1.31%</td>
+            <td class="num hide-sm down">−3.81%</td>
+            <td class="num down">−13.89%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,2.0 1.2,2.9 2.4,3.3 3.6,2.9 4.7,5.4 5.9,5.2 7.1,5.1 8.3,4.8 9.5,5.5 10.7,5.6 11.9,5.1 13.1,5.8 14.2,5.6 15.4,4.6 16.6,5.0 17.8,5.2 19.0,6.4 20.2,5.4 21.4,5.2 22.5,5.5 23.7,5.8 24.9,5.7 26.1,7.1 27.3,8.0 28.5,7.5 29.7,6.9 30.8,7.3 32.0,7.6 33.2,9.8 34.4,8.6 35.6,9.1 36.8,6.9 38.0,6.3 39.2,6.9 40.3,6.3 41.5,7.6 42.7,8.1 43.9,10.0 45.1,10.0 46.3,10.5 47.5,10.3 48.6,12.3 49.8,13.2 51.0,16.0 52.2,13.8 53.4,15.2 54.6,15.7 55.8,14.0 56.9,13.6 58.1,14.2 59.3,13.3 60.5,11.8 61.7,11.6 62.9,11.6 64.1,11.4 65.3,11.3 66.4,12.3 67.6,12.3 68.8,13.2 70.0,12.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="12.4" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">은<small class="">12/15</small></td>
+            <td class="num last">42.94</td>
+            <td class="num up">+2.89%</td>
+            <td class="num hide-sm down">−12.43%</td>
+            <td class="num down">−38.78%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,2.0 1.2,2.8 2.4,3.3 3.6,2.9 4.7,4.5 5.9,4.8 7.1,5.2 8.3,4.8 9.5,5.2 10.7,4.7 11.9,4.6 13.1,5.3 14.2,5.7 15.4,4.8 16.6,5.1 17.8,5.7 19.0,7.6 20.2,6.9 21.4,6.8 22.5,6.8 23.7,6.4 24.9,6.6 26.1,8.0 27.3,8.6 28.5,8.4 29.7,8.3 30.8,8.7 32.0,9.4 33.2,11.1 34.4,10.2 35.6,10.8 36.8,9.5 38.0,9.4 39.2,9.6 40.3,9.2 41.5,10.0 42.7,9.6 43.9,10.6 45.1,11.1 46.3,12.4 47.5,12.1 48.6,13.3 49.8,13.7 51.0,15.5 52.2,14.3 53.4,15.6 54.6,16.0 55.8,14.3 56.9,14.4 58.1,14.5 59.3,13.7 60.5,12.8 61.7,13.0 62.9,13.5 64.1,13.4 65.3,13.1 66.4,13.9 67.6,14.2 68.8,15.1 70.0,14.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="14.4" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">구리<small class="">12/15</small></td>
+            <td class="num last">5.244</td>
+            <td class="num up">+0.16%</td>
+            <td class="num hide-sm down">−13.75%</td>
+            <td class="num down">−6.87%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,2.0 1.2,2.7 2.4,2.4 3.6,2.6 4.7,3.8 5.9,4.0 7.1,3.8 8.3,4.5 9.5,4.5 10.7,3.6 11.9,3.5 13.1,3.5 14.2,4.2 15.4,3.1 16.6,2.6 17.8,2.7 19.0,3.4 20.2,4.3 21.4,4.1 22.5,4.0 23.7,3.8 24.9,4.0 26.1,5.6 27.3,4.6 28.5,4.3 29.7,3.3 30.8,3.1 32.0,3.6 33.2,4.8 34.4,4.0 35.6,5.5 36.8,5.3 38.0,6.7 39.2,7.0 40.3,6.0 41.5,7.0 42.7,6.5 43.9,7.3 45.1,8.2 46.3,9.0 47.5,9.2 48.6,12.1 49.8,12.4 51.0,13.8 52.2,12.4 53.4,14.8 54.6,15.1 55.8,13.4 56.9,13.9 58.1,13.5 59.3,12.7 60.5,12.5 61.7,12.9 62.9,13.9 64.1,13.5 65.3,12.8 66.4,13.8 67.6,14.6 68.8,16.0 70.0,15.9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="15.9" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+        
+          <tr class="sec"><td colspan="6">가상자산</td></tr>
+          
+          
+          <tr>
+            <td class="n">비트코인(원)<small class="">12/14</small></td>
+            <td class="num last">60,513,344</td>
+            <td class="num down">−4.05%</td>
+            <td class="num hide-sm down">−29.33%</td>
+            <td class="num down">−52.11%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,2.7 1.2,2.7 2.4,2.5 3.6,2.7 4.7,2.4 5.9,2.0 7.1,2.9 8.3,3.1 9.5,3.2 10.7,3.4 11.9,3.4 13.1,3.1 14.2,2.6 15.4,3.9 16.6,4.2 17.8,4.1 19.0,3.8 20.2,4.1 21.4,3.9 22.5,2.9 23.7,4.1 24.9,4.1 26.1,4.1 27.3,4.5 28.5,4.7 29.7,5.2 30.8,5.2 32.0,6.2 33.2,7.2 34.4,8.6 35.6,8.2 36.8,8.3 38.0,8.4 39.2,9.1 40.3,9.4 41.5,10.3 42.7,9.8 43.9,9.4 45.1,9.5 46.3,10.0 47.5,9.7 48.6,9.7 49.8,10.1 51.0,10.3 52.2,10.0 53.4,10.3 54.6,10.3 55.8,10.5 56.9,12.7 58.1,15.2 59.3,16.0 60.5,14.9 61.7,14.6 62.9,14.6 64.1,13.5 65.3,14.6 66.4,14.6 67.6,14.4 68.8,14.4 70.0,15.0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="15.0" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">이더리움(원)<small class="">12/14</small></td>
+            <td class="num last">1,832,003</td>
+            <td class="num down">−5.93%</td>
+            <td class="num hide-sm down">−22.45%</td>
+            <td class="num down">−57.24%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,2.4 1.2,2.7 2.4,2.6 3.6,2.7 4.7,2.4 5.9,2.0 7.1,3.1 8.3,3.1 9.5,3.5 10.7,3.8 11.9,3.9 13.1,3.5 14.2,3.1 15.4,4.4 16.6,4.7 17.8,4.5 19.0,4.3 20.2,4.3 21.4,4.1 22.5,2.3 23.7,4.2 24.9,4.1 26.1,4.1 27.3,5.5 28.5,5.8 29.7,6.8 30.8,6.9 32.0,7.4 33.2,8.5 34.4,10.4 35.6,9.6 36.8,9.8 38.0,9.8 39.2,10.4 40.3,10.6 41.5,12.1 42.7,11.3 43.9,10.8 45.1,11.0 46.3,11.4 47.5,11.2 48.6,11.2 49.8,11.7 51.0,11.9 52.2,11.8 53.4,11.8 54.6,11.8 55.8,12.0 56.9,12.6 58.1,15.0 59.3,16.0 60.5,14.7 61.7,14.7 62.9,14.8 64.1,13.8 65.3,14.4 66.4,14.4 67.6,14.3 68.8,14.2 70.0,15.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="15.2" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">비트코인(달러)<small class="">12/14</small></td>
+            <td class="num last">45,697</td>
+            <td class="num down">−3.97%</td>
+            <td class="num hide-sm down">−28.74%</td>
+            <td class="num down">−47.78%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,2.9 1.2,2.9 2.4,2.7 3.6,2.7 4.7,2.4 5.9,2.0 7.1,2.9 8.3,3.0 9.5,3.1 10.7,3.4 11.9,3.4 13.1,3.1 14.2,2.9 15.4,4.1 16.6,4.3 17.8,4.2 19.0,4.0 20.2,4.5 21.4,4.3 22.5,3.2 23.7,4.8 24.9,4.8 26.1,4.8 27.3,5.2 28.5,5.0 29.7,5.5 30.8,5.4 32.0,6.3 33.2,7.4 34.4,8.8 35.6,8.4 36.8,8.5 38.0,8.5 39.2,9.2 40.3,9.6 41.5,10.6 42.7,10.2 43.9,9.8 45.1,9.8 46.3,10.3 47.5,10.1 48.6,10.0 49.8,10.2 51.0,10.4 52.2,10.2 53.4,10.4 54.6,10.3 55.8,10.6 56.9,12.7 58.1,15.2 59.3,16.0 60.5,14.8 61.7,14.5 62.9,14.5 64.1,13.5 65.3,14.7 66.4,14.7 67.6,14.4 68.8,14.4 70.0,15.1" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="15.1" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+        
+        </tbody>
+      </table>
+    </div>
+  </section>
+  
+
+  
+  <section class="panel span-6" id="kr">
+    <header><span class="fn">MOV</span>국내 대형주 등락 상위<small>시총 상위 200개, 2026-12-15 KRX 종가</small></header>
+    <div class="body">
+      <div class="breadth">
+        
+        <span class="amber ko">코스피</span>
+        <div class="bar" aria-hidden="true"><i style="width:23.98286937901499%;background:var(--up)"></i><i style="width:6.316916488222698%;background:var(--grey-2)"></i><i style="width:69.70021413276231%;background:var(--down)"></i></div>
+        <span class="num"><span class="up">▲224</span> <span class="grey">-59</span> <span class="down">▼651</span></span>
+        
+        <span class="amber ko">코스닥</span>
+        <div class="bar" aria-hidden="true"><i style="width:41.31736526946108%;background:var(--up)"></i><i style="width:9.471965160587915%;background:var(--grey-2)"></i><i style="width:49.21066956995101%;background:var(--down)"></i></div>
+        <span class="num"><span class="up">▲759</span> <span class="grey">-174</span> <span class="down">▼904</span></span>
+        
+      </div>
+      <div class="movers">
+        
+        <div>
+          <h4 class="ko">상승 상위</h4>
+          <table><tbody>
+          
+          <tr><td class="n">케이씨텍<small>2.2조</small></td><td class="num last">111,800</td><td class="num up">+12.70%</td></tr>
+          
+          <tr><td class="n">펩트론<small>2.0조</small></td><td class="num last">84,300</td><td class="num up">+11.36%</td></tr>
+          
+          <tr><td class="n">원익홀딩스<small>2.5조</small></td><td class="num last">32,300</td><td class="num up">+8.75%</td></tr>
+          
+          <tr><td class="n">레인보우로보틱스<small>11.8조</small></td><td class="num last">609,000</td><td class="num up">+7.98%</td></tr>
+          
+          <tr><td class="n">RFHIC<small>2.1조</small></td><td class="num last">78,600</td><td class="num up">+7.38%</td></tr>
+          
+          </tbody></table>
+        </div>
+        
+        <div>
+          <h4 class="ko">하락 상위</h4>
+          <table><tbody>
+          
+          <tr><td class="n">롯데쇼핑<small>2.0조</small></td><td class="num last">72,100</td><td class="num down">−10.32%</td></tr>
+          
+          <tr><td class="n">에스엘<small>2.2조</small></td><td class="num last">48,350</td><td class="num down">−7.90%</td></tr>
+          
+          <tr><td class="n">하나금융지주<small>28.4조</small></td><td class="num last">105,600</td><td class="num down">−7.77%</td></tr>
+          
+          <tr><td class="n">GS<small>7.1조</small></td><td class="num last">76,400</td><td class="num down">−7.62%</td></tr>
+          
+          <tr><td class="n">신한지주<small>37.1조</small></td><td class="num last">80,100</td><td class="num down">−7.40%</td></tr>
+          
+          </tbody></table>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+  
+
+  <section class="panel span-12" id="news">
+    <header><span class="fn">TOP</span>뉴스<small>매체별 최신순</small></header>
+    
+    <div class="news">
+      
+      <section>
+        <h3><i class="src-BBG">BBG</i>Bloomberg<small>10건</small></h3>
+        <ol>
+          
+          <li id="BBG-418122" data-tags="">
+            <div class="meta"><span class="t">12/16 15:48</span><span>Markets</span></div>
+            
+            <a class="kt" href="https://www.bloomberg.com/news/live-blog/2026-12-16/ftse-100-live-updates-inflation-cpi-data-ai-stocks-pound-bonds-nvidia-g20-bitcoin-what-s-moving-uk-markets-right-now-markets-today" target="_blank" rel="noopener">FTSE 100 Set to Fall as European Stocks Extend Drop - Live Updates</a>
+            
+            
+            
+          </li>
+          
+          <li id="BBG-e1f5a8" data-tags="">
+            <div class="meta"><span class="t">12/16 15:39</span><span>Politics</span></div>
+            
+            <a class="kt" href="https://www.bloomberg.com/news/videos/2026-12-16/putin-vows-to-capture-all-of-ukraine-s-donbas-by-june-video" target="_blank" rel="noopener">Putin Vows to Capture All of Ukraine’s Donbas by June</a>
+            <p class="sum">President Vladimir Putin has told advisers he’s confident that Russian forces will capture the rest of the Donbas region by June and at that point he’ll be ready to negotiate an end to the war in Ukraine. Bloomberg&#39;s Oliver Crook has the details. (Source: Bloomberg)</p>
+            
+            
+          </li>
+          
+          <li id="BBG-e25188" data-tags="">
+            <div class="meta"><span class="t">12/16 15:36</span><span>Politics</span></div>
+            
+            <a class="kt" href="https://www.bloomberg.com/news/videos/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-at-g20-video" target="_blank" rel="noopener">China Says Trump Vowed to ‘Cooperate’ on Chips at G20</a>
+            <p class="sum">US President Donald Trump and Chinese leader Xi Jinping agreed to cooperate on chips, Chinese state media reported after the two men concluded their fourth meeting of the year and as Congress pushes to pass new export controls. Bloomberg&#39;s Rosalind Mathieson reports. (Source: Bloomberg)</p>
+            
+            
+          </li>
+          
+          <li id="BBG-3800c6" data-tags="">
+            <div class="meta"><span class="t">12/16 15:21</span><span>Markets</span></div>
+            
+            <a class="kt" href="https://www.bloomberg.com/news/videos/2026-12-16/dp-world-s-potential-stake-sale-in-london-terminal-video" target="_blank" rel="noopener">DP World&#39;s Potential Stake Sale in London Terminal</a>
+            <p class="sum">Dubai’s DP World is evaluating a range of options including potentially selling a minority stake in its London Gateway terminal to fund the spending required to transform it into the UK’s largest container port. Bloomberg News&#39; Omar El Chmouri discusses with Abeer Abu Omar on Horizons Middle East &amp; Africa. (Source: Bloomberg)</p>
+            
+            
+          </li>
+          
+          <li id="BBG-fafcad" data-tags="">
+            <div class="meta"><span class="t">12/16 15:20</span><span>Technology</span></div>
+            
+            <a class="kt" href="https://www.bloomberg.com/news/videos/2026-12-16/pether-bitcoin-s-quantum-risk-is-no-reason-to-exit-video" target="_blank" rel="noopener">Pether: Bitcoin’s Quantum Risk Is No Reason to Exit</a>
+            <p class="sum">Bitcoin has been floating around $45,000 mark as fragile risk appetite extended a selloff. The original cryptocurrency dropped more than 20% since Dec. 2, when fears spread about the security of digital assets in the face of advances in AI and quantum computing. Rachel Pether, Senior Executive Officer, Middle East at 3iQ spoke to Bloomberg’s Abeer Abu Omar on Horizons Middle East &amp; Africa on the v</p>
+            
+            
+          </li>
+          
+          <li id="BBG-9c8f2e" data-tags="">
+            <div class="meta"><span class="t">12/16 15:15</span><span>Technology</span></div>
+            
+            <a class="kt" href="https://www.bloomberg.com/news/articles/2026-12-16/biontech-founders-said-to-seek-stronger-control-of-new-venture" target="_blank" rel="noopener">BioNTech Founders Said to Seek Stronger Control of New Venture</a>
+            <p class="sum">BioNTech SE founders Ugur Sahin and Özlem Türeci are seeking to retain more control of their new venture after strategic differences prompted them to split from the Covid-19 vaccine developer, according to people familiar with their plans.</p>
+            
+            
+          </li>
+          
+          <li id="BBG-1582ac" data-tags="">
+            <div class="meta"><span class="t">12/16 15:14</span><span>Politics</span></div>
+            
+            <a class="kt" href="https://www.bloomberg.com/news/articles/2026-12-16/malaysia-s-anwar-approval-rating-rises-as-election-looms" target="_blank" rel="noopener">Malaysia’s Anwar Approval Rating Rises as Election Looms</a>
+            <p class="sum">Malaysian Prime Minister Anwar Ibrahim’s approval rating rose to 56% in December, as fuel subsidies and a voter-friendly budget helped bolster public sentiment ahead of a likely election year, according to an independent pollster.</p>
+            
+            
+          </li>
+          
+          <li id="BBG-5cca03" data-tags="">
+            <div class="meta"><span class="t">12/16 15:00</span><span>Technology</span></div>
+            
+            <a class="kt" href="https://www.bloomberg.com/news/articles/2026-12-16/ai-cyberattacks-could-freeze-bank-accounts-uk-s-burnham-warns" target="_blank" rel="noopener">AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns</a>
+            <p class="sum">Banks could be targeted by AI-enabled cyberattacks, leaving people unable to withdraw money from their accounts, UK Prime Minister Andy Burnham warned.</p>
+            
+            
+          </li>
+          
+          <li id="BBG-499405" data-tags="">
+            <div class="meta"><span class="t">12/16 15:00</span><span>Politics</span></div>
+            
+            <a class="kt" href="https://www.bloomberg.com/news/articles/2026-12-16/burnham-scales-back-ambition-for-britain-to-rejoin-the-eu" target="_blank" rel="noopener">Burnham Scales Back Ambition for Britain to Rejoin the EU</a>
+            <p class="sum">UK Prime Minister Andy Burnham said he was no longer sure he wanted Britain to rejoin the European Union in his lifetime, rowing back his previous ambition to reverse Brexit.</p>
+            
+            
+          </li>
+          
+          <li id="BBG-3069a6" data-tags="">
+            <div class="meta"><span class="t">12/16 15:00</span><span>Politics</span></div>
+            
+            <a class="kt" href="https://www.bloomberg.com/news/articles/2026-12-16/uk-s-burnham-announces-universal-fee-to-fund-the-bbc" target="_blank" rel="noopener">Andy Burnham to Introduce £150 Fee Per Household to Fund BBC</a>
+            <p class="sum">UK Prime Minister Andy Burnham announced that every household in the country will pay a compulsory fee as part of reforms designed to secure the long-term funding of the British Broadcasting Corporation.</p>
+            
+            
+          </li>
+          
+        </ol>
+      </section>
+      
+      <section>
+        <h3><i class="src-FT">FT</i>Financial Times<small>8건</small></h3>
+        <ol>
+          
+          <li id="FT-1dcb74" data-tags="">
+            <div class="meta"><span class="t">12/16 15:30</span><span>Markets</span></div>
+            
+            <a class="kt" href="https://www.ft.com/content/23b80ef5-7937-4d0b-bc19-03f0ff35d9ab" target="_blank" rel="noopener">A little Christmas cheer for stocks</a>
+            <p class="sum">Plus, betting on sports in prediction markets</p>
+            
+            
+          </li>
+          
+          <li id="FT-81d4ec" data-tags="">
+            <div class="meta"><span class="t">12/16 15:03</span><span>World</span></div>
+            
+            <a class="kt" href="https://www.ft.com/content/269c762d-e1bb-415d-a677-e065a96e9872" target="_blank" rel="noopener">AI-assisted cyber attack could block cash withdrawals, Burnham warns</a>
+            <p class="sum">UK prime minister says government is doing ‘everything we can do to prevent that happening’</p>
+            
+            
+          </li>
+          
+          <li id="FT-a1bb78" data-tags="">
+            <div class="meta"><span class="t">12/16 15:01</span><span>World</span></div>
+            
+            <a class="kt" href="https://www.ft.com/content/a2b10ee3-216f-4b1c-b70b-356039893890" target="_blank" rel="noopener">Burnham ‘can’t say for certain’ that he still wants to rejoin EU</a>
+            <p class="sum">Prime minister points to impending French election and other points of unpredictability in ‘changing’ Europe</p>
+            
+            
+          </li>
+          
+          <li id="FT-f479a3" data-tags="">
+            <div class="meta"><span class="t">12/16 15:00</span><span>Companies</span></div>
+            
+            <a class="kt" href="https://www.ft.com/content/93285e9e-72e3-44ca-87a7-adbd441e958f" target="_blank" rel="noopener">Every UK household to pay £150 levy to fund the BBC</a>
+            <p class="sum">Andy Burnham’s plan for broadcaster leaves him open to charge that he is raising costs for some struggling with the cost of living</p>
+            
+            
+          </li>
+          
+          <li id="FT-ce7a89" data-tags="">
+            <div class="meta"><span class="t">12/16 15:00</span><span>World</span></div>
+            
+            <a class="kt" href="https://www.ft.com/content/908e3802-6835-48dd-b1d9-5bdcd4a0db0e" target="_blank" rel="noopener">Allies must provide long-term funding for Ukraine, urges Nato’s former chief</a>
+            <p class="sum">Also in this newsletter: Germany’s far-right starts to wield power in Saxony-Anhalt</p>
+            
+            
+          </li>
+          
+          <li id="FT-fcbb88" data-tags="">
+            <div class="meta"><span class="t">12/16 14:50</span><span>Markets</span></div>
+            
+            <a class="kt" href="https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867" target="_blank" rel="noopener">Nvidia stock halves from October’s record high</a>
+            <p class="sum">Chip designer loses about $2.9tn of market value amid rising concern about AI hardware trade and US-China competition</p>
+            
+            
+          </li>
+          
+          <li id="FT-cdf8fa" data-tags="">
+            <div class="meta"><span class="t">12/16 14:00</span><span>Markets</span></div>
+            
+            <a class="kt" href="https://www.ft.com/content/3cfc59a2-83e5-4160-836f-aa9e9e0d2c22" target="_blank" rel="noopener">UK fintech survivors show the value of hard-won self-knowledge</a>
+            <p class="sum">Funding Circle, for example, has nearly doubled in value this year</p>
+            
+            
+          </li>
+          
+          <li id="FT-96e157" data-tags="">
+            <div class="meta"><span class="t">12/16 14:00</span><span>Markets</span></div>
+            
+            <a class="kt" href="https://www.ft.com/content/00cd2b9f-fe96-44cc-b71d-94fd2b794ed1" target="_blank" rel="noopener">UK regulator apologises after scrapping car finance redress scheme</a>
+            <p class="sum">FCA chief Nikhil Rathi says he is ‘sorry’ for data errors that culminated in watchdog ditching its compensation plan</p>
+            
+            
+          </li>
+          
+        </ol>
+      </section>
+      
+      <section>
+        <h3><i class="src-ECO">ECO</i>The Economist<small>6건</small></h3>
+        <ol>
+          
+          <li id="ECO-8d961f" data-tags="">
+            <div class="meta"><span class="t">12/16 07:06</span><span>Business</span></div>
+            
+            <a class="kt" href="https://www.economist.com/business/2026/12/15/disney-world-and-the-paradox-at-the-heart-of-americas-economy" target="_blank" rel="noopener">Disney World and the paradox at the heart of America’s economy</a>
+            <p class="sum">The park also offers a lesson in price discrimination (and a lot of fun)</p>
+            
+            
+          </li>
+          
+          <li id="ECO-9cf885" data-tags="">
+            <div class="meta"><span class="t">12/16 04:20</span><span>Finance &amp; economics</span></div>
+            
+            <a class="kt" href="https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think" target="_blank" rel="noopener">Europe’s banks measure up to America’s better than you might think</a>
+            <p class="sum">Their Wall St envy is misplaced</p>
+            
+            
+          </li>
+          
+          <li id="ECO-2f8cc4" data-tags="">
+            <div class="meta"><span class="t">12/15 13:23</span><span>Business</span></div>
+            
+            <a class="kt" href="https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai" target="_blank" rel="noopener">Is Oracle betting the house on OpenAI?</a>
+            <p class="sum">Investors worry about Larry Ellison’s expensive push into cloud computing</p>
+            
+            
+          </li>
+          
+          <li id="ECO-a21ae7" data-tags="">
+            <div class="meta"><span class="t">12/15 04:11</span><span>Business</span></div>
+            
+            <a class="kt" href="https://www.economist.com/business/2026/12/14/the-era-of-internet-anonymity-is-over" target="_blank" rel="noopener">The era of internet anonymity is over</a>
+            <p class="sum">Online unmasking will change how people surf—and how companies track them</p>
+            
+            
+          </li>
+          
+          <li id="ECO-611e9a" data-tags="">
+            <div class="meta"><span class="t">12/13 20:27</span><span>Finance &amp; economics</span></div>
+            
+            <a class="kt" href="https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up" target="_blank" rel="noopener">European banks lack continental scale. Can they bulk up?</a>
+            <p class="sum">Consolidation is happening, but only country by country</p>
+            
+            
+          </li>
+          
+          <li id="ECO-a25451" data-tags="">
+            <div class="meta"><span class="t">12/10 23:07</span><span>Leaders</span></div>
+            
+            <a class="kt" href="https://www.economist.com/leaders/2026/12/10/what-to-do-about-the-increasing-risk-of-war-in-space" target="_blank" rel="noopener">What to do about the increasing risk of war in space</a>
+            <p class="sum">The laws of war apply in orbit, too</p>
+            
+            
+          </li>
+          
+        </ol>
+      </section>
+      
+    </div>
+  </section>
+
+
+  <footer class="status">
+    <span>기준 거래일 2026-12-14 ~ 2026-12-15</span>
+    
+    
+    
+    
+    
+    <span>생성 2026-12-16 15:56 KST</span>
+    <span>기사 저작권은 각 매체에 있으며, 제목·리드는 공개 RSS 기준이고 원문은 링크에서 확인</span>
+  </footer>
+</main>
+
+<script>
+(() => {
+  const clock = document.getElementById('clock');
+  const fmt = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Seoul', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false });
+  const tick = () => { clock.textContent = fmt.format(new Date()); };
+  tick(); setInterval(tick, 1000);
+
+  const items = [...document.querySelectorAll('.news li[id]')];
+  const filterBtns = [...document.querySelectorAll('.filters button')];
+  const wrapItems = [...document.querySelectorAll('.wrap li[data-ids]')];
+
+  const clearWrap = () => { wrapItems.forEach(w => w.setAttribute('aria-pressed', 'false')); items.forEach(i => i.classList.remove('hl')); };
+
+  filterBtns.forEach(btn => btn.addEventListener('click', () => {
+    clearWrap();
+    filterBtns.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+    const tag = btn.dataset.tag;
+    items.forEach(li => { li.hidden = !!tag && !li.dataset.tags.split('|').includes(tag); });
+  }));
+
+  const pickWrap = (w) => {
+    const on = w.getAttribute('aria-pressed') !== 'true';
+    clearWrap();
+    filterBtns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.tag === '')));
+    items.forEach(li => { li.hidden = false; });
+    if (!on) return;
+    w.setAttribute('aria-pressed', 'true');
+    const ids = w.dataset.ids.split(' ').filter(Boolean);
+    const hits = ids.map(id => document.getElementById(id)).filter(Boolean);
+    hits.forEach(li => li.classList.add('hl'));
+    if (hits[0]) hits[0].scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+  };
+  wrapItems.forEach(w => {
+    w.addEventListener('click', () => pickWrap(w));
+    w.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pickWrap(w); } });
+  });
+})();
+</script>
+</body>
+</html>
