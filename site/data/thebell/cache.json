@@ -1,0 +1,205 @@
+{
+ "TB-e86a1b71": {
+  "research": {
+   "summary": "박관호 의장이 보유한 위메이드 지분 39.33%(1,335만738주)를 홍콩 투자 플랫폼 네오펄스에 약 9,200억원에 넘기는 주식매매계약(SPA)을 6월 30일 체결했다. 주당 약 6만8,910원으로 경영권 프리미엄이 반영된 가격이다. 거래가 끝나면 네오펄스 지분율은 기존 보유분을 합쳐 40.25%가 된다.",
+   "key_points": [
+    "계약금 920억원, 잔금 8,280억원 구조",
+    "네오펄스는 홍콩 솅송 인베스트먼트가 100% 보유, 알리바바 관계사로 알려짐",
+    "당초 10월 종결 예정이었으나 선행조건 문제로 두 달 연기"
+   ],
+   "deal_type": "M&A(경영권)",
+   "status": "계약체결",
+   "target": {
+    "name": "위메이드",
+    "listed": true,
+    "ticker": "112040",
+    "industry": "게임"
+   },
+   "buyer": "네오펄스(NeoPulse)",
+   "seller": "박관호 의장",
+   "amount_eok": 9200,
+   "stake_pct": 39.33,
+   "consideration": "구주",
+   "price_per_share_krw": 68910,
+   "stated_valuation": null,
+   "financials": null,
+   "peers": [],
+   "prior_round": null,
+   "notes": [
+    "더벨 헤드라인 기준 중국 ODI(해외직접투자) 승인으로 종결 수순. ODI 세부 내용은 공개 자료에서 확인하지 못함"
+   ],
+   "sources": [
+    {
+     "title": "한국경제 — 위메이드, 中 알리바바에 매각",
+     "url": "https://www.hankyung.com/article/2026063075481"
+    },
+    {
+     "title": "딜사이트 — 네오펄스 지분 40.25%, 잔금 8280억",
+     "url": "https://dealsite.co.kr/articles/169904"
+    },
+    {
+     "title": "MTN — 위메이드 지분 매각 두 달 연기",
+     "url": "https://news.mtn.co.kr/article/2026101417434395762"
+    },
+    {
+     "title": "이코노미스트 — 네오펄스는 솅송 인베스트먼트 100% 자회사",
+     "url": "https://economist.co.kr/article/view/ecn202606300045"
+    }
+   ],
+   "confidence": "높음"
+  }
+ },
+ "TB-e6fb1676": {
+  "research": {
+   "summary": "코스닥 상장사 이노테크가 정밀 검사·계측·자동화 장비 기업 아우라프리시젼 지분 100%를 약 80억원에 인수하는 주식매매계약을 체결했다(12월 14일 발표). 환경시험장비에 AI 기판·반도체 웨이퍼 공정 장비를 더하는 수직 확장이다.",
+   "key_points": [
+    "AI 서버용 기판 레이저 드릴 핸들러가 핵심 제품",
+    "패키지 기판 미세홀(최대 1,000만개) 전수 검사 장비 개발",
+    "웨이퍼 프로버 핵심 모듈과 2D·3D 검사장비 생산, 관련 특허 4건"
+   ],
+   "deal_type": "M&A(경영권)",
+   "status": "계약체결",
+   "target": {
+    "name": "아우라프리시젼",
+    "listed": false,
+    "ticker": null,
+    "industry": "반도체·기판 검사장비"
+   },
+   "buyer": "이노테크",
+   "seller": null,
+   "amount_eok": 80,
+   "stake_pct": 100,
+   "consideration": "구주",
+   "price_per_share_krw": null,
+   "stated_valuation": null,
+   "financials": null,
+   "peers": [],
+   "prior_round": null,
+   "notes": [
+    "대상 회사 매출·이익은 공개 자료에서 확인하지 못해 멀티플을 계산하지 않음"
+   ],
+   "sources": [
+    {
+     "title": "파이낸스스코프 — 이노테크, 아우라프리시젼 인수",
+     "url": "https://www.finance-scope.com/article/view/scp202612140017"
+    }
+   ],
+   "confidence": "중간"
+  }
+ },
+ "TB-7300b94e": {
+  "research": {
+   "summary": "옵트론텍이 90억원 규모 전환사채(CB)를 발행해 자율주행차용 렌즈 국내 전용 생산라인을 짓는다(더벨 무료 전재 기사 제목 기준). 이번 CB의 전환가액·만기 등 발행 조건은 공개 자료에서 아직 확인되지 않는다.",
+   "key_points": [
+    "과거 10~14회차 CB는 주가 하락으로 대부분 풋옵션 행사 후 상환",
+    "2025년 말 기준 15회차 CB 210억원의 조기상환 부담이 거론됨(현금성자산 30억원 미만)",
+    "16·17회차 CB 전환가액은 1,694~1,714원으로 하향 조정된 바 있음"
+   ],
+   "deal_type": "메자닌(CB/BW/EB)",
+   "status": "계약체결",
+   "target": {
+    "name": "옵트론텍",
+    "listed": true,
+    "ticker": null,
+    "industry": "광학부품"
+   },
+   "buyer": null,
+   "seller": null,
+   "amount_eok": 90,
+   "stake_pct": null,
+   "consideration": "사채",
+   "price_per_share_krw": null,
+   "stated_valuation": null,
+   "financials": null,
+   "peers": [],
+   "prior_round": null,
+   "notes": [
+    "전환가액이 공개되면 거래단가 vs 현재가와 정확한 희석률을 계산할 수 있음"
+   ],
+   "sources": [
+    {
+     "title": "딜사이트 — 'CB 상환 압박' 옵트론텍 (2025-12)",
+     "url": "https://dealsite.co.kr/articles/153320"
+    },
+    {
+     "title": "딜사이트 — 풋옵션 쏟아졌던 옵트론텍, CB 발행 성공 배경 (2024-06)",
+     "url": "https://dealsite.co.kr/articles/124274"
+    }
+   ],
+   "confidence": "낮음"
+  }
+ },
+ "TB-1e1805e5": {
+  "research": {
+   "summary": "개발자·스타트업 채용 플랫폼 '그룹바이' 운영사 그룹바이에이치알이 기업가치 약 300억원으로 시리즈A 투자 유치를 추진 중이다(더벨 헤드라인). 2025년 매출은 12.3억원으로 2023년 1.2억원에서 크게 늘었다.",
+   "key_points": [
+    "2022년 설립, 2024년 7월 Pre-A 유치(금액 비공개)",
+    "구직자 2.3만명·스타트업 800개사 이용, AI 채용 자동화로 확장 중",
+    "TIPS 선정, 벤처기업 인증"
+   ],
+   "deal_type": "투자유치(VC/PE)",
+   "status": "검토·추진",
+   "target": {
+    "name": "그룹바이에이치알",
+    "listed": false,
+    "ticker": null,
+    "industry": "HR테크(채용 플랫폼)"
+   },
+   "buyer": null,
+   "seller": null,
+   "amount_eok": null,
+   "stake_pct": null,
+   "consideration": "신주",
+   "price_per_share_krw": null,
+   "stated_valuation": {
+    "pre_money_eok": null,
+    "post_money_eok": null,
+    "equity_100_eok": 300,
+    "ev_eok": null
+   },
+   "financials": {
+    "year": "2025",
+    "revenue_eok": 12.3,
+    "ebitda_eok": null,
+    "op_income_eok": null,
+    "net_income_eok": null,
+    "net_debt_eok": null,
+    "book_equity_eok": null
+   },
+   "peers": [],
+   "prior_round": null,
+   "notes": [
+    "'300억 밸류'가 투자 전(pre)인지 후(post)인지는 공개 자료에서 확인하지 못함",
+    "투자 금액은 미공개"
+   ],
+   "sources": [
+    {
+     "title": "THE VC — 그룹바이에이치알 재무 (2025 매출 12.3억)",
+     "url": "https://thevc.kr/groupbyhr/financials"
+    },
+    {
+     "title": "테크42 — 그룹바이, 2년새 매출 10배",
+     "url": "https://www.tech42.co.kr/?p=114542"
+    },
+    {
+     "title": "벤처스퀘어 — 그룹바이에이치알 벤처기업 인증",
+     "url": "https://www.venturesquare.net/941600/embed"
+    }
+   ],
+   "confidence": "낮음"
+  }
+ },
+ "TB-afd5a0a3": {},
+ "TB-95694b05": {},
+ "TB-a2a0c895": {},
+ "TB-813c0e8f": {},
+ "TB-71f66ed0": {},
+ "TB-e35c87e7": {},
+ "TB-240a6340": {},
+ "TB-8d310208": {},
+ "TB-b1b7937a": {},
+ "TB-287b5689": {},
+ "TB-ba6c5dc7": {},
+ "TB-28d33f25": {},
+ "TB-f45f984e": {}
+}

@@ -16,7 +16,8 @@
     <a href="#mkt"><b>2</b>MKT</a>
     <a href="#news"><b>3</b>NEWS</a>
     {% if movers and not movers.error %}<a href="#kr"><b>4</b>KR MOVERS</a>{% endif %}
-    <a href="{{ root }}archive.html"><b>5</b>HIST</a>
+    {% if bell %}<a href="#deal"><b>5</b>DEAL</a><a href="#bell"><b>6</b>THEBELL</a>{% endif %}
+    <a href="{{ root }}archive.html"><b>7</b>HIST</a>
   </nav>
   <div class="clock"><span class="hide-sm">SEOUL</span><b id="clock">--:--:--</b><a class="hide-sm amber" href="{{ root }}archive.html">HIST</a></div>
 </div>
@@ -122,6 +123,70 @@
   </section>
   {% endif %}
 
+  {% if bell %}
+  <section class="panel span-12" id="deal">
+    <header><span class="fn">DEAL</span>딜 밸류에이션 카드<small>더벨 최근 {{ bell.days }}일 딜 헤드라인 → 공개 자료 검색 → 계산</small></header>
+    {% if bell.cards %}
+    <div class="legend"><span class="k stated">공시</span>출처에 나온 값 <span class="k calc">계산</span>공시값으로 계산 <span class="k est">추정</span>가정이 들어간 값 · 투자 판단용 아님</div>
+    <div class="cards">
+      {% for c in bell.cards %}
+      <article class="card" id="card-{{ c.id }}">
+        <div class="c-top">
+          <span class="badge">{{ c.deal_type }}</span><span class="st">{{ c.status }}</span>
+          <span class="conf conf-{{ c.confidence }}" title="공개 자료 신뢰도">신뢰도 {{ c.confidence }}</span>
+        </div>
+        <h3 class="ko">{{ c.target or c.headline }}{% if c.listed %}<small> 상장</small>{% elif c.target %}<small> 비상장</small>{% endif %}</h3>
+        {% if c.buyer or c.seller %}<div class="parties ko">{% if c.buyer %}<b>{{ c.buyer }}</b>{% endif %}{% if c.seller %}<span class="grey"> ← {{ c.seller }}</span>{% endif %}</div>{% endif %}
+        {% if c.headline_value %}<div class="big"><span class="num">{{ c.headline_value }}</span><small class="ko">{{ c.headline_label }}</small></div>{% endif %}
+
+        {% if c.metrics %}
+        <table class="m"><tbody>
+          {% for m in c.metrics %}
+          <tr><td class="ko">{{ m.label }}</td><td class="num">{{ m.value }}</td><td><span class="k {{ m.kind }}">{{ {'stated':'공시','calc':'계산','est':'추정'}[m.kind] if m.kind else '' }}</span></td></tr>
+          {% if m.formula %}<tr class="f"><td colspan="3">= {{ m.formula }}</td></tr>{% endif %}
+          {% endfor %}
+        </tbody></table>
+        {% endif %}
+
+        {% if c.multiples %}
+        <div class="mult">{% for m in c.multiples %}<span><i>{{ m.label }}</i><b class="num">{{ m.value }}</b></span>{% endfor %}<em class="grey">{{ c.fin_year }} 실적 기준</em></div>
+        {% endif %}
+        {% if c.financials %}<div class="fin grey">{% for f in c.financials %}{{ f.label }} {{ f.value }}{% if not loop.last %} · {% endif %}{% endfor %}{% if c.fin_year %} ({{ c.fin_year }}){% endif %}</div>{% endif %}
+
+        {% if c.market %}
+        <div class="mkt"><span class="grey">현재</span> 시총 <b class="num">{{ c.market.market_cap }}</b> · 종가 <b class="num">{{ c.market.close }}</b> <span class="grey">({{ c.market.base_date[5:] }})</span>
+          {% if c.market.premium %}<br><span class="grey">딜 가치 vs 시총</span> <b class="num">{{ c.market.premium }}</b>{% endif %}
+          {% if c.market.price_premium %} <span class="grey">· 거래단가 vs 종가</span> <b class="num">{{ c.market.price_premium }}</b>{% endif %}
+          {% if c.market.dilution %}<br><span class="grey">전액 전환 시 희석</span> <b class="num">{{ c.market.dilution }}</b>{% endif %}
+        </div>
+        {% endif %}
+
+        {% if c.current %}
+        <div class="cur">
+          <div class="cur-h"><span class="k est">추정</span> 현재 기업가치 <b class="num">{{ c.current.mid }}</b>{% if c.current.low != c.current.high %} <span class="grey num">({{ c.current.low }} ~ {{ c.current.high }})</span>{% endif %}</div>
+          {% if c.current.methods|length > 1 %}<ul>{% for m in c.current.methods %}<li><span class="grey">{{ m.label }}</span> <span class="num">{{ m.value }}</span></li>{% endfor %}</ul>{% endif %}
+          <p class="grey ko">{{ c.current.note }}</p>
+        </div>
+        {% endif %}
+
+        <p class="sum ko">{{ c.summary }}</p>
+        {% if c.key_points %}<ul class="kp ko">{% for k in c.key_points %}<li>{{ k }}</li>{% endfor %}</ul>{% endif %}
+        {% for w in c.warnings %}<p class="warn ko">! {{ w }}</p>{% endfor %}
+        {% for n in c.notes %}<p class="note grey ko">{{ n }}</p>{% endfor %}
+
+        <div class="src">
+          {% for s in c.sources %}<a href="{{ s.url }}" target="_blank" rel="noopener">[{{ loop.index }}] {{ s.title|truncate(38, True, '…') }}</a>{% endfor %}
+        </div>
+        <a class="orig ko" href="{{ c.url }}" target="_blank" rel="noopener">더벨 {{ c.published[5:10]|replace('-', '/') }} · {{ c.headline }}</a>
+      </article>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="body"><p class="off">{% if bell.classified %}검색할 만한 딜 헤드라인이 없거나, 이번 실행의 검색 한도를 넘었습니다.{% else %}Secrets에 <code>ANTHROPIC_API_KEY</code>를 넣고 Anthropic Console에서 웹 검색을 허용하면, 딜 헤드라인마다 공개 자료(DART 공시·타 매체)를 찾아 기업가치·멀티플 카드를 만듭니다.{% endif %}</p></div>
+    {% endif %}
+  </section>
+  {% endif %}
+
   <section class="panel span-12" id="news">
     <header><span class="fn">TOP</span>뉴스<small>{% if ai %}매체별 중요도 상위, 한국어 요약{% else %}매체별 최신순{% endif %}</small></header>
     {% if tags %}
@@ -158,6 +223,38 @@
   </section>
 
 
+  {% if bell %}
+  <section class="panel span-12" id="bell">
+    <header><span class="fn">TB</span>더벨 최근 {{ bell.days }}일 헤드라인<small>{{ bell.heads|length }}건 · 구글 뉴스 색인 기준 · 유료 기사는 제목만</small></header>
+    <div class="filters bfilters" role="toolbar" aria-label="더벨 분류 필터">
+      <button type="button" aria-pressed="true" data-cat="">전체</button>
+      <button type="button" aria-pressed="false" data-cat="__deal">딜만</button>
+      {% for c in bell_cats %}<button type="button" aria-pressed="false" data-cat="{{ c }}">{{ c }}</button>{% endfor %}
+    </div>
+    <div class="bell">
+      {% for label, items in bell_days %}
+      <section>
+        <h3>{{ label }}<small>{{ items|length }}건</small></h3>
+        <ol>
+          {% for h in items %}
+          <li data-cat="{{ h.category }}" data-deal="{{ '1' if h.deal else '' }}">
+            <span class="t num">{{ h.hhmm }}</span>
+            <span class="cat">{{ h.category }}</span>
+            <div class="bt">
+              <a class="ko" href="{{ h.url }}" target="_blank" rel="noopener">{% if h.column %}<span class="col">[{{ h.column }}]</span> {% endif %}{{ h.title }}</a>
+              {% if h.free %}<span class="free">무료</span>{% endif %}
+              {% if h.card %}<a class="go" href="#card-{{ h.id }}">카드 ▸</a>{% endif %}
+              {% if h.ko_summary %}<p class="ko grey">{{ h.ko_summary }}</p>{% endif %}
+            </div>
+          </li>
+          {% endfor %}
+        </ol>
+      </section>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
   <footer class="status">
     {% if base_date_range %}<span>기준 거래일 {{ base_date_range[0] }}{% if base_date_range[0] != base_date_range[1] %} ~ {{ base_date_range[1] }}{% endif %}</span>{% endif %}
     {% if requested_date %}<span>수동 실행일 {{ requested_date }}</span>{% endif %}
@@ -165,6 +262,7 @@
     {% if failed %}<span class="warn">수집 실패: {{ failed|map(attribute='name')|join(', ') }}</span>{% endif %}
     {% if news.errors %}<span class="warn">피드 오류: {{ news.errors|join(', ') }}</span>{% endif %}
     {% if movers and movers.error %}<span class="warn">대형주 데이터 오류</span>{% endif %}
+    {% if bell and bell.errors %}<span class="warn">더벨 수집 일부 실패 {{ bell.errors|length }}건</span>{% endif %}
     <span>생성 {{ generated_at }} KST</span>
     <span>기사 저작권은 각 매체에 있으며, 제목·리드는 공개 RSS 기준이고 원문은 링크에서 확인</span>
   </footer>
@@ -178,7 +276,7 @@
   tick(); setInterval(tick, 1000);
 
   const items = [...document.querySelectorAll('.news li[id]')];
-  const filterBtns = [...document.querySelectorAll('.filters button')];
+  const filterBtns = [...document.querySelectorAll('#news .filters button')];
   const wrapItems = [...document.querySelectorAll('.wrap li[data-ids]')];
 
   const clearWrap = () => { wrapItems.forEach(w => w.setAttribute('aria-pressed', 'false')); items.forEach(i => i.classList.remove('hl')); };
@@ -188,6 +286,17 @@
     filterBtns.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
     const tag = btn.dataset.tag;
     items.forEach(li => { li.hidden = !!tag && !li.dataset.tags.split('|').includes(tag); });
+  }));
+
+  const bBtns = [...document.querySelectorAll('#bell .bfilters button')];
+  const bRows = [...document.querySelectorAll('#bell li[data-cat]')];
+  bBtns.forEach(btn => btn.addEventListener('click', () => {
+    bBtns.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+    const c = btn.dataset.cat;
+    bRows.forEach(li => { li.hidden = c === '__deal' ? !li.dataset.deal : (!!c && li.dataset.cat !== c); });
+    document.querySelectorAll('#bell .bell > section').forEach(sec => {
+      sec.hidden = !sec.querySelector('li[data-cat]:not([hidden])');
+    });
   }));
 
   const pickWrap = (w) => {

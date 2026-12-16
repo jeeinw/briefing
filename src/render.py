@@ -104,9 +104,22 @@ def _env(template_dir: Path) -> Environment:
     return env
 
 
+def _bell_days(bell: dict | None) -> list[tuple[str, list]]:
+    if not bell:
+        return []
+    days: dict[str, list] = {}
+    for h in bell["heads"]:
+        days.setdefault(h.day, []).append(h)
+    out = []
+    for d, items in days.items():
+        dd = date.fromisoformat(d)
+        out.append((f"{dd.month}/{dd.day} ({WEEKDAYS[dd.weekday()]})", items))
+    return out
+
+
 def render_brief(template_dir: Path, *, sections, movers, run_date: date, generated_at: str,
                  requested_date: str | None, root: str, news: dict | None = None, ai: dict | None = None,
-                 up_color: str = "terminal") -> str:
+                 up_color: str = "terminal", bell: dict | None = None) -> str:
     quotes = [q for s in sections for q in s["quotes"]]
     news = news or {"sources": [], "errors": []}
     articles = [a for src in news["sources"] for a in src["articles"]]
@@ -140,6 +153,10 @@ def render_brief(template_dir: Path, *, sections, movers, run_date: date, genera
         article_count=len(articles),
         up_color=up_color,
         weekday=WEEKDAYS[run_date.weekday()],
+        bell=bell,
+        bell_days=_bell_days(bell),
+        bell_cats=sorted({h.category for h in (bell or {}).get("heads", [])},
+                         key=lambda c: (c == "기타", c)),
     )
 
 

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from dataclasses import asdict, dataclass, field
 from datetime import date, timedelta
+from functools import lru_cache
 
 import FinanceDataReader as fdr
 import pandas as pd
@@ -130,6 +131,7 @@ def fetch_sections(config: dict, run_date: date) -> list[dict]:
 KRX_CACHE_URL = "https://raw.githubusercontent.com/FinanceData/fdr_krx_data_cache/refs/heads/master/data/listing/krx/{d}.csv"
 
 
+@lru_cache(maxsize=4)
 def _krx_snapshot(run_date: date) -> tuple[pd.DataFrame, str]:
     """실행일 직전 거래일의 KRX 전종목 스냅샷.
 
@@ -158,6 +160,7 @@ def fetch_movers(run_date: date, universe: int = 200, top: int = 5) -> dict | No
     except Exception as exc:  # noqa: BLE001
         return {"error": str(exc)[:120]}
 
+    df = df.copy()
     df = df[df["Market"].isin(["KOSPI", "KOSDAQ", "KOSDAQ GLOBAL"])].copy()
     df["ChagesRatio"] = pd.to_numeric(df["ChagesRatio"], errors="coerce")
     df["Marcap"] = pd.to_numeric(df["Marcap"], errors="coerce")
@@ -192,3 +195,29 @@ def fetch_movers(run_date: date, universe: int = 200, top: int = 5) -> dict | No
         "losers": rows(big.nsmallest(top, "ChagesRatio")),
         "breadth": {"코스피": breadth(["KOSPI"]), "코스닥": breadth(["KOSDAQ", "KOSDAQ GLOBAL"])},
     }
+
+
+def krx_lookup(run_date: date):
+    """상장사 조회 함수 반환: (ticker, name) -> 시가총액/종가. 스냅샷을 못 받으면 항상 None."""
+    try:
+        df, base = _krx_snapshot(run_date)
+    except Exception:  # noqa: BLE001
+        return lambda ticker, name: None
+    df = df.copy()
+    df["Code"] = df["Code"].astype(str).str.zfill(6)
+    by_code = {r.Code: r for r in df.itertuples()}
+    by_name = {str(r.Name).replace(" ", ""): r for r in df.itertuples()}
+
+    def lookup(ticker: str | None, name: str | None) -> dict | None:
+        r = None
+        if ticker and str(ticker).strip().zfill(6) in by_code:
+            r = by_code[str(ticker).strip().zfill(6)]
+        elif name:
+            key = name.replace("(주)", "").replace("㈜", "").replace("주식회사", "").replace(" ", "")
+            r = by_name.get(key)
+        if r is None:
+            return None
+        return {"ticker": r.Code, "name": r.Name, "close": float(r.Close),
+                "market_cap_eok": float(r.Marcap) / 1e8, "base_date": base}
+
+    return lookup

@@ -40,3 +40,13 @@ ai:
   # GitHub Secrets에 ANTHROPIC_API_KEY가 있으면 한국어 요약 생성, 없으면 원문 제목/리드만 표시
   model: claude-sonnet-5-5
   max_tokens: 8000
+
+thebell:
+  # 더벨 헤드라인 (Google 뉴스 색인 경유, 더벨 사이트 직접 수집 안 함)
+  enabled: true
+  days: 3                    # 최근 며칠치
+  # 딜 리서치 (ANTHROPIC_API_KEY + Console에서 웹 검색 허용 필요)
+  max_cards: 16              # 화면에 올릴 딜 카드 최대 수
+  max_research_per_run: 10   # 한 번 실행에서 새로 검색할 딜 수 (비용 상한)
+  min_priority: 2            # AI 우선순위 2 이상만 검색
+  max_searches: 5            # 딜 1건당 웹 검색 횟수 상한

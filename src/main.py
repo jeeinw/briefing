@@ -15,11 +15,14 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from fetch import fetch_movers, fetch_sections
+from fetch import fetch_movers, fetch_sections, krx_lookup
 from news import all_articles, fetch_news, select
 from notify import send_telegram
 from render import direction, fmt_chg, render_archive, render_brief, summary_text
+from research import classify, load_cache, research, save_cache
 from summarize import apply, summarize
+from thebell import fetch_thebell
+from valuation import build_card
 
 KST = ZoneInfo("Asia/Seoul")
 ROOT = Path(__file__).resolve().parent.parent
@@ -64,7 +67,34 @@ def main() -> None:
         select(news, news_cfg)
         print(f"News: {len(pool)} fetched, {len(all_articles(news))} shown, AI={'on' if ai else 'off'}")
 
-    common = dict(sections=sections, movers=movers, run_date=run_date, news=news, ai=ai,
+    # 더벨 3일 헤드라인 + 딜 리서치/밸류에이션 카드 (과거 재현 불가라 백필 시 생략)
+    bell = None
+    if not args.no_news and not args.target_date:
+        news_cfg = yaml.safe_load((ROOT / args.news_config).read_text(encoding="utf-8"))
+        tb_cfg = {**news_cfg.get("ai", {}), **news_cfg.get("thebell", {})}
+        if tb_cfg.get("enabled", True):
+            heads, tb_err = fetch_thebell(run_date, int(tb_cfg.get("days", 3)))
+            cache_path = site / "data" / "thebell" / "cache.json"
+            cache = load_cache(cache_path)
+            classify(heads, tb_cfg, cache)
+            n_new = research(heads, tb_cfg, cache)
+            save_cache(cache_path, cache, {h.id for h in heads})
+            lookup = krx_lookup(run_date)
+            cards = []
+            max_cards = int(tb_cfg.get("max_cards", 16))
+            for h in heads:                      # heads는 최신순
+                if h.research and len(cards) < max_cards:
+                    try:
+                        h.card = build_card(h, h.research, lookup)
+                        cards.append(h.card)
+                    except Exception as exc:  # noqa: BLE001
+                        print(f"card failed {h.id}: {exc}")
+            bell = {"heads": heads, "cards": cards, "errors": tb_err, "days": int(tb_cfg.get("days", 3)),
+                    "classified": any(h.ko_summary for h in heads)}
+            print(f"thebell: {len(heads)} headlines, {sum(h.deal for h in heads)} deals, "
+                  f"{n_new} new research, {len(cards)} cards")
+
+    common = dict(sections=sections, movers=movers, run_date=run_date, news=news, ai=ai, bell=bell,
                   up_color=config.get("display", {}).get("colors", "terminal"),
                   generated_at=now.strftime("%Y-%m-%d %H:%M"), requested_date=args.target_date)
 
@@ -80,6 +110,8 @@ def main() -> None:
         "sections": [{"title": s["title"], "quotes": [q.to_dict() for q in s["quotes"]]} for s in sections],
         "movers": movers,
         "ai": ai,
+        "thebell": None if bell is None else {
+            "headlines": [h.to_dict() for h in bell["heads"]], "cards": bell["cards"], "errors": bell["errors"]},
         "news": None if news is None else [
             {"code": src["code"], "articles": [a.to_dict() for a in src["articles"]]} for src in news["sources"]
         ],
