@@ -129,66 +129,6 @@
    "confidence": "낮음"
   }
  },
- "TB-1e1805e5": {
-  "research": {
-   "summary": "개발자·스타트업 채용 플랫폼 '그룹바이' 운영사 그룹바이에이치알이 기업가치 약 300억원으로 시리즈A 투자 유치를 추진 중이다(더벨 헤드라인). 2025년 매출은 12.3억원으로 2023년 1.2억원에서 크게 늘었다.",
-   "key_points": [
-    "2022년 설립, 2024년 7월 Pre-A 유치(금액 비공개)",
-    "구직자 2.3만명·스타트업 800개사 이용, AI 채용 자동화로 확장 중",
-    "TIPS 선정, 벤처기업 인증"
-   ],
-   "deal_type": "투자유치(VC/PE)",
-   "status": "검토·추진",
-   "target": {
-    "name": "그룹바이에이치알",
-    "listed": false,
-    "ticker": null,
-    "industry": "HR테크(채용 플랫폼)"
-   },
-   "buyer": null,
-   "seller": null,
-   "amount_eok": null,
-   "stake_pct": null,
-   "consideration": "신주",
-   "price_per_share_krw": null,
-   "stated_valuation": {
-    "pre_money_eok": null,
-    "post_money_eok": null,
-    "equity_100_eok": 300,
-    "ev_eok": null
-   },
-   "financials": {
-    "year": "2025",
-    "revenue_eok": 12.3,
-    "ebitda_eok": null,
-    "op_income_eok": null,
-    "net_income_eok": null,
-    "net_debt_eok": null,
-    "book_equity_eok": null
-   },
-   "peers": [],
-   "prior_round": null,
-   "notes": [
-    "'300억 밸류'가 투자 전(pre)인지 후(post)인지는 공개 자료에서 확인하지 못함",
-    "투자 금액은 미공개"
-   ],
-   "sources": [
-    {
-     "title": "THE VC — 그룹바이에이치알 재무 (2025 매출 12.3억)",
-     "url": "https://thevc.kr/groupbyhr/financials"
-    },
-    {
-     "title": "테크42 — 그룹바이, 2년새 매출 10배",
-     "url": "https://www.tech42.co.kr/?p=114542"
-    },
-    {
-     "title": "벤처스퀘어 — 그룹바이에이치알 벤처기업 인증",
-     "url": "https://www.venturesquare.net/941600/embed"
-    }
-   ],
-   "confidence": "낮음"
-  }
- },
  "TB-afd5a0a3": {},
  "TB-95694b05": {},
  "TB-a2a0c895": {},
@@ -208,16 +148,6 @@
  "TB-79ee083e": {},
  "TB-1441d8c5": {},
  "TB-d48bc72b": {},
- "TB-a82790c0": {},
- "TB-95e36bd7": {},
- "TB-0aeb9686": {},
- "TB-f9668c07": {},
- "TB-1a163254": {},
- "TB-69a7ad19": {},
- "TB-594f139b": {},
- "TB-576b6512": {},
- "TB-90efadce": {},
- "TB-58563b6e": {},
  "TB-d96e5e23": {},
  "TB-b450d6ee": {},
  "TB-ca677423": {},
@@ -230,5 +160,22 @@
  "TB-a3ef5392": {},
  "TB-79529d05": {},
  "TB-fc0c8405": {},
- "TB-6d26eb1b": {}
+ "TB-2e86908b": {},
+ "TB-1669b989": {},
+ "TB-3f3cff44": {},
+ "TB-0a8b3ed8": {},
+ "TB-d925f99d": {},
+ "TB-b89cb058": {},
+ "TB-69be10af": {},
+ "TB-1c561ac7": {},
+ "TB-e5f85102": {},
+ "TB-db04d0cb": {},
+ "TB-a697305c": {},
+ "TB-958e794b": {},
+ "TB-fc141c9f": {},
+ "TB-ce2bd2af": {},
+ "TB-21d96782": {},
+ "TB-73853de6": {},
+ "TB-35c5ec10": {},
+ "TB-d0b2cb4a": {}
 }
