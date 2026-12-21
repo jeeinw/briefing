@@ -1,0 +1,2190 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>BRIEF 2026-12-21</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%23000'/><rect x='3' y='3' width='10' height='10' fill='%23FFA028'/></svg>">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #000000; --panel: #0A0A0A; --bar: #161616; --rule: #262626; --rule-2: #3A3A3A;
+    --amber: #FFA028; --amber-dim: #A86A1C; --white: #EDEDED; --grey: #8C8C8C; --grey-2: #5E5E5E;
+    --up: #2FD88A; --down: #FF433D; --flat: #8C8C8C;
+    --key: #FFD24A; --link: #6FB4FF;
+    --src-BBG: #FFA028; --src-FT: #F2B6A0; --src-ECO: #FF5A5A;
+    --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --sans: "IBM Plex Sans KR", -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    color-scheme: dark;
+  }
+  body.kr { --up: #FF433D; --down: #4A9BFF; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--white); font: 13px/1.45 var(--mono); word-break: keep-all; overflow-wrap: break-word;
+         padding-bottom: env(safe-area-inset-bottom, 0); }
+  a { color: inherit; text-decoration: none; }
+  a:hover { text-decoration: underline; text-underline-offset: 2px; }
+  :focus-visible { outline: 1px solid var(--key); outline-offset: 2px; }
+  .num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .up { color: var(--up); } .down { color: var(--down); } .flat, .na { color: var(--flat); }
+  .amber { color: var(--amber); } .grey { color: var(--grey); }
+  .ko { font-family: var(--sans); }
+
+  /* 상단 명령줄 */
+  .cmd { position: sticky; top: 0; z-index: 5; display: flex; align-items: stretch; gap: 0;
+         background: var(--bg); border-bottom: 1px solid var(--rule-2); height: 34px; }
+  .cmd .field { display: flex; align-items: center; gap: 8px; padding: 0 12px; background: var(--amber);
+                color: #000; font-weight: 600; letter-spacing: .02em; }
+  .cmd .field .caret { width: 7px; height: 15px; background: #000; animation: blink 1.1s steps(1) infinite; }
+  .cmd .go { display: flex; align-items: center; padding: 0 10px; background: var(--key); color: #000;
+             font-weight: 600; border-left: 1px solid #000; }
+  .cmd nav { display: flex; overflow-x: auto; scrollbar-width: none; }
+  .cmd nav a { display: flex; align-items: center; padding: 0 12px; color: var(--amber); white-space: nowrap;
+               border-right: 1px solid var(--rule); }
+  .cmd nav a b { color: var(--white); font-weight: 500; margin-right: 5px; }
+  .cmd .clock { margin-left: auto; display: flex; align-items: center; gap: 14px; padding: 0 12px;
+                color: var(--grey); white-space: nowrap; }
+  .cmd .clock b { color: var(--white); font-weight: 500; }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  /* 티커 테이프 */
+  .tape { overflow: hidden; border-bottom: 1px solid var(--rule); background: var(--panel); white-space: nowrap; }
+  .tape .track { display: inline-flex; animation: tape 70s linear infinite; }
+  .tape:hover .track { animation-play-state: paused; }
+  .tape span { padding: 5px 16px; border-right: 1px solid var(--rule); }
+  .tape span i { font-style: normal; color: var(--amber); margin-right: 8px; }
+  @keyframes tape { to { transform: translateX(-50%); } }
+
+  .screen { padding: 10px; display: grid; gap: 10px; grid-template-columns: repeat(12, minmax(0, 1fr)); max-width: 1680px; margin: 0 auto; }
+  .panel { background: var(--panel); border: 1px solid var(--rule); min-width: 0; display: flex; flex-direction: column; }
+  .panel > header { display: flex; align-items: baseline; gap: 10px; padding: 5px 10px; background: var(--bar);
+                    border-bottom: 1px solid var(--rule); color: var(--amber); font-weight: 500; }
+  .panel > header .fn { color: #000; background: var(--amber); padding: 0 5px; font-weight: 600; }
+  .panel > header small { margin-left: auto; color: var(--grey-2); font-weight: 400; font-size: 11.5px; }
+  .panel .body { padding: 8px 10px 10px; }
+  .span-12 { grid-column: span 12; } .span-8 { grid-column: span 8; } .span-7 { grid-column: span 7; }
+  .span-6 { grid-column: span 6; } .span-5 { grid-column: span 5; } .span-4 { grid-column: span 4; } .span-3 { grid-column: span 3; }
+
+  /* 헤드라인 */
+  .hero { padding: 14px 14px 12px; }
+  .hero .date { color: var(--amber); }
+  .hero h1 { font: 600 clamp(22px, 2.6vw, 32px)/1.25 var(--sans); margin: 6px 0 0; color: var(--white); letter-spacing: -0.01em; }
+  .hero .src { margin-top: 8px; color: var(--grey); font-size: 12px; }
+
+  /* AI 브리핑 */
+  .wrap > .body > ol { list-style: none; margin: 0; padding: 0; counter-reset: w; }
+  .wrap > .body > ol > li { counter-increment: w; display: grid; grid-template-columns: 28px 1fr; gap: 2px 8px;
+             padding: 9px 0; border-bottom: 1px dashed var(--rule); cursor: pointer; }
+  .wrap > .body > ol > li:last-child { border-bottom: 0; }
+  .wrap > .body > ol > li::before { content: counter(w) ")"; color: var(--amber); grid-row: span 2; }
+  .wrap > .body > ol > li b { color: var(--amber); font: 500 14px/1.4 var(--sans); }
+  .wrap > .body > ol > li p { margin: 0; font: 14px/1.6 var(--sans); color: var(--white); }
+  .wrap > .body > ol > li .refs { grid-column: 2; font-size: 11.5px; color: var(--grey); }
+  .wrap > .body > ol > li[aria-pressed="true"] { background: #1A1407; }
+  .wrap .watch { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--rule); }
+  .wrap .watch b { color: var(--amber); font-weight: 500; }
+  .wrap .watch ul { margin: 4px 0 0; padding-left: 18px; font: 13px/1.6 var(--sans); }
+  .off { color: var(--grey); font: 13px/1.6 var(--sans); }
+  .warn-t { color: var(--key); font-weight: 600; }
+  .errs { margin: 6px 0 0; padding-left: 18px; font-size: 12.5px; color: var(--key); }
+  .errs code { color: var(--key); white-space: pre-wrap; word-break: break-all; }
+  .off code { color: var(--key); font-family: var(--mono); }
+
+  /* 모니터 히트맵 */
+  .mon { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 2px; }
+  .mon div { padding: 6px 7px; min-height: 48px; display: flex; flex-direction: column; justify-content: space-between;
+             background: #141414; }
+  .mon div.up   { background: color-mix(in srgb, var(--up) var(--h), #141414); color: var(--white); }
+  .mon div.down { background: color-mix(in srgb, var(--down) var(--h), #141414); color: var(--white); }
+  .mon span { font: 11.5px/1.25 var(--sans); color: #D6D6D6; word-break: keep-all; }
+  .mon b { font-weight: 600; font-size: 13.5px; }
+
+  /* 시세 테이블 */
+  table { width: 100%; border-collapse: collapse; }
+  th { color: var(--amber); font-weight: 400; text-align: right; padding: 4px 6px; border-bottom: 1px solid var(--rule-2);
+       font-size: 11.5px; white-space: nowrap; }
+  td { text-align: right; padding: 5px 6px; border-bottom: 1px solid #171717; }
+  th:first-child, td:first-child { text-align: left; padding-left: 0; }
+  td.n { font-family: var(--sans); color: var(--white); white-space: nowrap; }
+  td.n small { color: var(--grey-2); font-family: var(--mono); margin-left: 4px; font-size: 10.5px; }
+  td.n small.st { color: var(--key); }
+  td.last { color: var(--white); font-weight: 500; }
+  td.sp { width: 74px; padding-right: 0; }
+  td.sp svg { display: block; margin-left: auto; }
+  tr.sec td { color: var(--amber); border-bottom: 0; padding-top: 10px; font-size: 11.5px; }
+  .tbl-scroll { overflow-x: auto; }
+
+  /* 뉴스 */
+  .filters { display: flex; flex-wrap: wrap; gap: 4px; padding: 8px 10px; border-bottom: 1px solid var(--rule); }
+  .filters button { font: 12px var(--sans); color: var(--grey); background: transparent; border: 1px solid var(--rule-2);
+                    padding: 2px 8px; cursor: pointer; }
+  .filters button[aria-pressed="true"] { color: #000; background: var(--amber); border-color: var(--amber); }
+  .news { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .news > section { border-right: 1px solid var(--rule); min-width: 0; }
+  .news > section:last-child { border-right: 0; }
+  .news h3 { margin: 0; padding: 6px 10px; font-size: 12px; font-weight: 500; color: var(--white);
+             border-bottom: 1px solid var(--rule); display: flex; gap: 8px; align-items: center; }
+  .news h3 i { font-style: normal; color: #000; padding: 0 5px; font-weight: 600; }
+  .news h3 small { margin-left: auto; color: var(--grey-2); font-weight: 400; }
+  .src-BBG { background: var(--src-BBG); } .src-FT { background: var(--src-FT); } .src-ECO { background: var(--src-ECO); }
+  .news ol { list-style: none; margin: 0; padding: 0; }
+  .news li { padding: 9px 10px; border-bottom: 1px solid #171717; }
+  .news li.hl { background: #1A1407; box-shadow: inset 2px 0 0 var(--amber); }
+  .news li[hidden] { display: none; }
+  .news .meta { display: flex; gap: 8px; font-size: 11.5px; color: var(--grey); }
+  .news .meta .t { color: var(--amber); }
+  .news .meta .imp { margin-left: auto; color: var(--amber); letter-spacing: 1px; }
+  .news .kt { display: block; margin-top: 3px; font: 500 14px/1.45 var(--sans); color: var(--white); }
+  .news .et { display: block; margin-top: 2px; font-size: 12px; color: var(--grey); }
+  .news .sum { margin: 5px 0 0; font: 13px/1.6 var(--sans); color: #CFCFCF; }
+  .news .tg { margin-top: 5px; display: flex; flex-wrap: wrap; gap: 4px; }
+  .news .tg span { font: 11px var(--sans); color: var(--amber-dim); border: 1px solid #3A2A12; padding: 0 5px; }
+
+  /* 국내 대형주 */
+  .movers { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+  .movers h4 { margin: 0 0 2px; font-size: 11.5px; font-weight: 400; color: var(--amber); }
+  .breadth { display: grid; grid-template-columns: 64px 1fr 120px; gap: 6px 8px; align-items: center; margin-bottom: 10px; font-size: 12px; }
+  .breadth .bar { display: flex; height: 8px; background: #1A1A1A; }
+  .breadth .bar i { display: block; height: 100%; }
+
+  .status { grid-column: span 12; display: flex; flex-wrap: wrap; gap: 4px 18px; padding: 6px 2px 16px; color: var(--grey-2); font-size: 11.5px; }
+  .status .warn { color: var(--key); }
+
+  @media (max-width: 1180px) {
+    .span-8, .span-7, .span-5, .span-4, .span-3 { grid-column: span 12; }
+  }
+  @media (max-width: 860px) {
+    .span-6 { grid-column: span 12; }
+    .news { grid-template-columns: 1fr; }
+    .news > section { border-right: 0; border-bottom: 1px solid var(--rule); }
+    .cmd nav { display: none; }
+  }
+  @media (max-width: 560px) {
+    body { font-size: 12.5px; }
+    .screen { padding: 6px; gap: 6px; }
+    .cmd .clock .hide-sm, .hide-sm { display: none; }
+    .movers { grid-template-columns: 1fr; }
+    td.sp { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .tape { overflow-x: auto; } .tape .track { animation: none; }
+    .cmd .field .caret { animation: none; }
+  }
+
+  /* 딜 카드 */
+  .legend { padding: 8px 10px; border-bottom: 1px solid var(--rule); font-size: 11.5px; color: var(--grey); display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; }
+  .k { font: 500 10.5px var(--sans); padding: 0 4px; border: 1px solid; white-space: nowrap; }
+  .k.stated { color: #9FD3FF; border-color: #2B4A66; }
+  .k.calc { color: var(--amber); border-color: #5A3E12; }
+  .k.est { color: #E3A6FF; border-color: #4D2A5E; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 1px; background: var(--rule); }
+  .card { background: var(--panel); padding: 12px 12px 10px; display: flex; flex-direction: column; gap: 7px; min-width: 0; scroll-margin-top: 80px; }
+  .card:target { box-shadow: inset 0 0 0 1px var(--amber); }
+  .c-top { display: flex; gap: 8px; align-items: center; font-size: 11.5px; }
+  .c-top .badge { background: var(--amber); color: #000; padding: 0 5px; font: 600 11px var(--sans); }
+  .c-top .st { color: var(--white); font-family: var(--sans); }
+  .c-top .conf { margin-left: auto; font-family: var(--sans); color: var(--grey); }
+  .c-top .conf-높음 { color: var(--up); } .c-top .conf-낮음 { color: var(--key); }
+  .card h3 { margin: 2px 0 0; font: 600 18px/1.3 var(--sans); }
+  .card h3 small { font: 400 11.5px var(--sans); color: var(--grey); }
+  .parties { font-size: 13px; }
+  .big { display: flex; align-items: baseline; gap: 8px; padding: 4px 0 6px; border-bottom: 1px solid var(--rule); }
+  .big .num { font: 600 26px/1.1 var(--mono); color: var(--amber); }
+  .big small { color: var(--grey); font-size: 12px; }
+  table.m td { padding: 3px 0; border-bottom: 0; }
+  table.m td:first-child { color: #CFCFCF; font-size: 12.5px; }
+  table.m td.num { color: var(--white); font-weight: 500; padding-right: 8px; }
+  table.m td:last-child { width: 1%; }
+  table.m tr.f td { color: var(--grey-2); font-size: 11px; padding: 0 0 4px; text-align: left; }
+  .mult { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+  .mult span { border: 1px solid var(--rule-2); padding: 2px 6px; display: inline-flex; gap: 6px; }
+  .mult i { font-style: normal; color: var(--grey); font-size: 11.5px; }
+  .mult b { color: var(--amber); font-weight: 600; }
+  .mult em { font-style: normal; font-size: 11px; margin-left: 4px; }
+  .fin { font-size: 11.5px; font-family: var(--sans); }
+  .mkt, .cur { background: #111; border: 1px solid var(--rule); padding: 7px 8px; font-size: 12.5px; line-height: 1.6; }
+  .cur-h b { color: #E3A6FF; font-size: 15px; }
+  .cur ul { margin: 4px 0 0; padding-left: 16px; font-size: 12px; }
+  .cur p { margin: 4px 0 0; font-size: 11.5px; }
+  .card .sum { margin: 2px 0 0; font: 13px/1.6 var(--sans); color: #DADADA; }
+  .card .kp { margin: 0; padding-left: 16px; font: 12.5px/1.55 var(--sans); color: #CFCFCF; }
+  .card .warn { margin: 0; color: var(--key); font-size: 12px; }
+  .card .note { margin: 0; font-size: 11.5px; }
+  .card .src { display: flex; flex-direction: column; gap: 1px; font-size: 11.5px; border-top: 1px solid var(--rule); padding-top: 6px; margin-top: auto; }
+  .card .src a { color: var(--link); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-family: var(--sans); }
+  .card .orig { font-size: 11.5px; color: var(--grey); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  /* 더벨 헤드라인 */
+  .bell { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+  .bell > section { border-right: 1px solid var(--rule); min-width: 0; }
+  .bell > section:last-child { border-right: 0; }
+  .bell > section[hidden] { display: none; }
+  .bell h3 { margin: 0; padding: 6px 10px; font: 500 12px var(--mono); color: var(--amber); border-bottom: 1px solid var(--rule);
+             display: flex; position: sticky; top: 34px; background: var(--panel); z-index: 1; }
+  .bell h3 small { margin-left: auto; color: var(--grey-2); font-weight: 400; }
+  .bell ol { list-style: none; margin: 0; padding: 0; max-height: 720px; overflow-y: auto; }
+  .bell li { display: grid; grid-template-columns: 40px 64px 1fr; gap: 6px; padding: 6px 10px; border-bottom: 1px solid #171717; align-items: start; }
+  .bell li[hidden] { display: none; }
+  .bell li[data-deal="1"] { box-shadow: inset 2px 0 0 var(--amber); }
+  .bell .t { color: var(--grey); font-size: 11.5px; padding-top: 2px; }
+  .bell .cat { font: 11px/1.3 var(--sans); color: var(--amber-dim); border: 1px solid #3A2A12; padding: 1px 3px; text-align: center; word-break: keep-all; }
+  .bell .bt a.ko { font: 13px/1.45 var(--sans); color: var(--white); }
+  .bell .bt .col { color: var(--grey); }
+  .bell .bt p { margin: 2px 0 0; font-size: 12px; line-height: 1.5; }
+  .bell .free { font: 10.5px var(--sans); color: var(--up); border: 1px solid #1E5A3C; padding: 0 3px; margin-left: 4px; }
+  .bell .go { font-size: 11.5px; color: var(--amber); margin-left: 6px; white-space: nowrap; }
+  @media (max-width: 560px) {
+    .cards { grid-template-columns: 1fr; }
+    .bell li { grid-template-columns: 36px 1fr; }
+    .bell .cat { display: none; }
+  }
+
+  /* 아카이브 */
+  .arch li { display: grid; grid-template-columns: 150px 1fr; gap: 10px; padding: 8px 0; border-bottom: 1px solid #171717; }
+  .arch li .h { font-family: var(--sans); }
+  .arch ol { list-style: none; margin: 0; padding: 0; }
+  @media (max-width: 560px) { .arch li { grid-template-columns: 1fr; gap: 2px; } }
+</style>
+</head>
+<body class="">
+
+<div class="cmd">
+  <div class="field">BRIEF 20261221<span class="caret" aria-hidden="true"></span></div>
+  <div class="go">GO</div>
+  <nav aria-label="패널 이동">
+    <a href="#wrap"><b>1</b>BRIEF</a>
+    <a href="#mkt"><b>2</b>MKT</a>
+    <a href="#news"><b>3</b>NEWS</a>
+    <a href="#kr"><b>4</b>KR MOVERS</a>
+    <a href="#deal"><b>5</b>DEAL</a><a href="#bell"><b>6</b>THEBELL</a>
+    <a href="../archive.html"><b>7</b>HIST</a>
+  </nav>
+  <div class="clock"><span class="hide-sm">SEOUL</span><b id="clock">--:--:--</b><a class="hide-sm amber" href="../archive.html">HIST</a></div>
+</div>
+
+<div class="tape" aria-label="주요 지표">
+  <div class="track">
+    <span><i>코스피</i><b class="num">5,150.48</b> <b class="num down">−0.06%</b></span><span><i>코스닥</i><b class="num">746.92</b> <b class="num up">+0.47%</b></span><span><i>S&amp;P 500</i><b class="num">7,301.33</b> <b class="num up">+1.46%</b></span><span><i>나스닥 종합</i><b class="num">24,888.18</b> <b class="num up">+1.92%</b></span><span><i>미국 10년물</i><b class="num">4.979</b> <b class="num up">+0.8bp</b></span><span><i>원/달러</i><b class="num">1,338.80</b> <b class="num down">−1.06%</b></span><span><i>WTI</i><b class="num">81.25</b> <b class="num down">−0.32%</b></span><span><i>금</i><b class="num">3,677.9</b> <b class="num down">−1.52%</b></span><span><i>비트코인(원)</i><b class="num">63,207,428</b> <b class="num up">+2.94%</b></span><span><i>코스피</i><b class="num">5,150.48</b> <b class="num down">−0.06%</b></span><span><i>코스닥</i><b class="num">746.92</b> <b class="num up">+0.47%</b></span><span><i>S&amp;P 500</i><b class="num">7,301.33</b> <b class="num up">+1.46%</b></span><span><i>나스닥 종합</i><b class="num">24,888.18</b> <b class="num up">+1.92%</b></span><span><i>미국 10년물</i><b class="num">4.979</b> <b class="num up">+0.8bp</b></span><span><i>원/달러</i><b class="num">1,338.80</b> <b class="num down">−1.06%</b></span><span><i>WTI</i><b class="num">81.25</b> <b class="num down">−0.32%</b></span><span><i>금</i><b class="num">3,677.9</b> <b class="num down">−1.52%</b></span><span><i>비트코인(원)</i><b class="num">63,207,428</b> <b class="num up">+2.94%</b></span>
+  </div>
+</div>
+
+<main class="screen">
+
+  <section class="panel span-12 hero">
+    <div class="date">2026-12-21 (월) 전일 시장 요약</div>
+    <h1>2026년 12월 21일 월요일</h1>
+    <div class="src">MKT FinanceDataReader · NEWS Bloomberg, Financial Times, The Economist 공개 피드 24건</div>
+  </section>
+
+  <section class="panel span-7 wrap" id="wrap">
+    <header><span class="fn">BRIEF</span>오늘 알아야 할 것<small>AI 요약 꺼짐</small></header>
+    <div class="body">
+      
+      
+      <p class="off"><b class="warn-t">AI 요약 실패</b> — Anthropic API가 요청을 거절했습니다.</p>
+      <ul class="errs"><li><code>BadRequestError 400: 400 tool_choice: type &#34;tool&#34; and &#34;any&#34; are not supported for this model. (request_id: req_011CiDyvkL3xDRUcsvkwwA6C, path: /v1/messages, type: invalid_request_er</code></li><li><code>더벨 분류 BadRequestError 400: 400 tool_choice: type &#34;tool&#34; and &#34;any&#34; are not supported for this model. (request_id: req_011CiDyxzsy7xu4HLUb4NLAp, path: /v1/messages, type: invalid_request_er</code></li></ul>
+      
+      
+    </div>
+  </section>
+
+  <section class="panel span-5">
+    <header><span class="fn">MON</span>전일 대비 등락<small>24개 지표</small></header>
+    <div class="body">
+      <div class="mon" role="list">
+        <div role="listitem" class="down" style="--h: 9%"><span>코스피</span><b class="num">−0.06%</b></div><div role="listitem" class="up" style="--h: 18%"><span>코스닥</span><b class="num">+0.47%</b></div><div role="listitem" class="up" style="--h: 8%"><span>코스피200</span><b class="num">+0.01%</b></div><div role="listitem" class="up" style="--h: 41%"><span>S&amp;P 500</span><b class="num">+1.46%</b></div><div role="listitem" class="up" style="--h: 52%"><span>나스닥 종합</span><b class="num">+1.92%</b></div><div role="listitem" class="up" style="--h: 36%"><span>다우 산업</span><b class="num">+1.23%</b></div><div role="listitem" class="up" style="--h: 11%"><span>필라델피아 반도체</span><b class="num">+0.14%</b></div><div role="listitem" class="up" style="--h: 35%"><span>니케이225</span><b class="num">+1.20%</b></div><div role="listitem" class="up" style="--h: 10%"><span>상해 종합</span><b class="num">+0.10%</b></div><div role="listitem" class="up" style="--h: 22%"><span>항셍</span><b class="num">+0.61%</b></div><div role="listitem" class="up" style="--h: 13%"><span>미국 10년물</span><b class="num">+0.8bp</b></div><div role="listitem" class="down" style="--h: 78%"><span>VIX</span><b class="num">−14.67%</b></div><div role="listitem" class="down" style="--h: 78%"><span>원/달러</span><b class="num">−1.06%</b></div><div role="listitem" class="down" style="--h: 52%"><span>원/엔(100엔)</span><b class="num">−0.64%</b></div><div role="listitem" class="down" style="--h: 45%"><span>원/유로</span><b class="num">−0.54%</b></div><div role="listitem" class="down" style="--h: 14%"><span>위안/달러</span><b class="num">−0.09%</b></div><div role="listitem" class="up" style="--h: 23%"><span>달러 인덱스</span><b class="num">+0.23%</b></div><div role="listitem" class="down" style="--h: 15%"><span>WTI</span><b class="num">−0.32%</b></div><div role="listitem" class="down" style="--h: 43%"><span>금</span><b class="num">−1.52%</b></div><div role="listitem" class="down" style="--h: 39%"><span>은</span><b class="num">−1.33%</b></div><div role="listitem" class="down" style="--h: 20%"><span>구리</span><b class="num">−0.53%</b></div><div role="listitem" class="up" style="--h: 42%"><span>비트코인(원)</span><b class="num">+2.94%</b></div><div role="listitem" class="up" style="--h: 45%"><span>이더리움(원)</span><b class="num">+3.21%</b></div><div role="listitem" class="up" style="--h: 42%"><span>비트코인(달러)</span><b class="num">+2.94%</b></div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="panel span-6" id="mkt">
+    <header><span class="fn">WEI</span>EQUITY</header>
+    <div class="body tbl-scroll">
+      <table>
+        <thead><tr><th scope="col">NAME</th><th scope="col">LAST</th><th scope="col">1D</th><th scope="col" class="hide-sm">1M</th><th scope="col">YTD</th><th scope="col" class="hide-sm"></th></tr></thead>
+        <tbody>
+        
+          <tr class="sec"><td colspan="6">국내 주식</td></tr>
+          
+          
+          <tr>
+            <td class="n">코스피<small class="">12/18</small></td>
+            <td class="num last">5,150.48</td>
+            <td class="num down">−0.06%</td>
+            <td class="num hide-sm up">+1.64%</td>
+            <td class="num up">+22.22%</td>
+            <td class="sp hide-sm up"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,2.4 1.2,2.0 2.4,3.1 3.6,3.2 4.7,3.4 5.9,2.6 7.1,2.5 8.3,2.8 9.5,3.6 10.7,4.7 11.9,6.1 13.1,8.1 14.2,8.3 15.4,11.0 16.6,10.3 17.8,9.7 19.0,11.0 20.2,9.9 21.4,11.1 22.5,11.0 23.7,11.5 24.9,10.5 26.1,8.3 27.3,8.7 28.5,9.9 29.7,9.2 30.8,10.4 32.0,10.2 33.2,12.0 34.4,13.9 35.6,14.1 36.8,12.8 38.0,12.0 39.2,12.2 40.3,12.5 41.5,13.6 42.7,14.4 43.9,13.8 45.1,13.4 46.3,15.0 47.5,15.9 48.6,14.2 49.8,16.0 51.0,15.9 52.2,14.7 53.4,12.9 54.6,12.6 55.8,12.2 56.9,11.2 58.1,12.8 59.3,12.9 60.5,12.3 61.7,12.7 62.9,12.2 64.1,13.8 65.3,13.5 66.4,14.2 67.6,14.0 68.8,13.3 70.0,13.3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="13.3" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">코스닥<small class="">12/18</small></td>
+            <td class="num last">746.92</td>
+            <td class="num up">+0.47%</td>
+            <td class="num hide-sm up">+12.69%</td>
+            <td class="num down">−19.29%</td>
+            <td class="sp hide-sm up"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,6.2 1.2,5.7 2.4,5.6 3.6,5.5 4.7,5.2 5.9,3.3 7.1,3.3 8.3,2.0 9.5,3.1 10.7,3.4 11.9,5.5 13.1,6.1 14.2,6.7 15.4,9.8 16.6,8.2 17.8,7.5 19.0,8.8 20.2,8.3 21.4,9.7 22.5,10.3 23.7,11.5 24.9,10.7 26.1,9.3 27.3,10.2 28.5,11.6 29.7,11.1 30.8,12.6 32.0,12.1 33.2,13.9 34.4,15.6 35.6,15.8 36.8,14.4 38.0,12.6 39.2,13.0 40.3,12.8 41.5,14.5 42.7,15.3 43.9,14.7 45.1,13.6 46.3,15.5 47.5,16.0 48.6,14.5 49.8,15.3 51.0,15.0 52.2,12.4 53.4,11.0 54.6,11.3 55.8,11.2 56.9,10.1 58.1,12.3 59.3,12.5 60.5,11.4 61.7,11.6 62.9,11.2 64.1,12.4 65.3,11.1 66.4,10.8 67.6,11.2 68.8,10.7 70.0,10.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="10.5" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">코스피200<small class="">12/18</small></td>
+            <td class="num last">790.88</td>
+            <td class="num up">+0.01%</td>
+            <td class="num hide-sm up">+0.40%</td>
+            <td class="num up">+30.51%</td>
+            <td class="sp hide-sm up"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,2.4 1.2,2.0 2.4,3.3 3.6,3.3 4.7,3.5 5.9,2.8 7.1,2.6 8.3,3.1 9.5,3.8 10.7,4.8 11.9,6.2 13.1,8.4 14.2,8.6 15.4,11.2 16.6,10.6 17.8,10.2 19.0,11.3 20.2,10.2 21.4,11.3 22.5,11.2 23.7,11.6 24.9,10.5 26.1,8.3 27.3,8.6 28.5,9.9 29.7,9.2 30.8,10.4 32.0,10.2 33.2,12.0 34.4,13.9 35.6,14.1 36.8,12.9 38.0,12.0 39.2,12.2 40.3,12.5 41.5,13.6 42.7,14.4 43.9,13.8 45.1,13.4 46.3,14.9 47.5,15.8 48.6,14.1 49.8,16.0 51.0,15.9 52.2,14.8 53.4,13.0 54.6,12.6 55.8,12.3 56.9,11.3 58.1,12.9 59.3,13.1 60.5,12.6 61.7,13.0 62.9,12.5 64.1,14.2 65.3,13.9 66.4,14.5 67.6,14.3 68.8,13.7 70.0,13.7" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="13.7" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+        
+          <tr class="sec"><td colspan="6">해외 주식</td></tr>
+          
+          
+          <tr>
+            <td class="n">S&amp;P 500<small class="">12/18</small></td>
+            <td class="num last">7,301.33</td>
+            <td class="num up">+1.46%</td>
+            <td class="num hide-sm down">−0.30%</td>
+            <td class="num up">+6.66%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,3.1 1.2,4.0 2.4,4.2 3.6,4.5 4.7,4.3 5.9,3.5 7.1,2.7 8.3,2.0 9.5,2.3 10.7,2.8 11.9,2.1 13.1,2.2 14.2,2.2 15.4,3.5 16.6,3.1 17.8,4.4 19.0,3.9 20.2,3.6 21.4,2.9 22.5,4.4 23.7,5.0 24.9,4.2 26.1,3.5 27.3,3.1 28.5,3.5 29.7,5.6 30.8,6.2 32.0,5.8 33.2,4.0 34.4,9.0 35.6,8.7 36.8,6.1 38.0,6.5 39.2,5.0 40.3,5.4 41.5,5.9 42.7,8.1 43.9,9.2 45.1,9.5 46.3,11.7 47.5,15.7 48.6,10.8 49.8,11.3 51.0,11.6 52.2,9.9 53.4,9.2 54.6,8.3 55.8,8.3 56.9,8.2 58.1,9.9 59.3,11.0 60.5,10.5 61.7,10.5 62.9,13.7 64.1,13.4 65.3,14.6 66.4,16.0 67.6,14.8 68.8,11.4 70.0,9.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="9.8" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">나스닥 종합<small class="">12/18</small></td>
+            <td class="num last">24,888.18</td>
+            <td class="num up">+1.92%</td>
+            <td class="num hide-sm up">+1.88%</td>
+            <td class="num up">+7.08%</td>
+            <td class="sp hide-sm up"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,3.5 1.2,4.2 2.4,4.3 3.6,4.1 4.7,4.0 5.9,3.1 7.1,2.3 8.3,2.0 9.5,2.2 10.7,3.1 11.9,2.7 13.1,3.0 14.2,3.1 15.4,4.5 16.6,4.5 17.8,6.1 19.0,5.3 20.2,5.3 21.4,4.5 22.5,6.5 23.7,6.6 24.9,6.0 26.1,5.2 27.3,5.0 28.5,6.0 29.7,8.1 30.8,8.8 32.0,8.3 33.2,7.2 34.4,11.2 35.6,10.5 36.8,8.6 38.0,9.1 39.2,8.0 40.3,8.3 41.5,8.9 42.7,10.7 43.9,11.2 45.1,10.9 46.3,12.5 47.5,16.0 48.6,11.9 49.8,12.9 51.0,13.3 52.2,11.8 53.4,10.8 54.6,9.9 55.8,10.2 56.9,9.9 58.1,11.6 59.3,12.6 60.5,12.0 61.7,11.9 62.9,14.0 64.1,13.3 65.3,14.1 66.4,14.6 67.6,13.7 68.8,10.9 70.0,9.6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="9.6" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">다우 산업<small class="">12/18</small></td>
+            <td class="num last">49,574.63</td>
+            <td class="num up">+1.23%</td>
+            <td class="num hide-sm down">−1.24%</td>
+            <td class="num up">+3.14%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,5.8 1.2,6.7 2.4,7.0 3.6,8.1 4.7,8.0 5.9,7.4 7.1,7.2 8.3,6.6 9.5,7.4 10.7,7.3 11.9,6.2 13.1,5.7 14.2,6.2 15.4,6.3 16.6,4.9 17.8,5.4 19.0,5.4 20.2,4.1 21.4,3.2 22.5,3.2 23.7,4.8 24.9,4.5 26.1,4.4 27.3,4.2 28.5,4.5 29.7,5.9 30.8,5.4 32.0,5.9 33.2,2.0 34.4,6.5 35.6,7.1 36.8,4.4 38.0,4.8 39.2,4.2 40.3,4.6 41.5,4.5 42.7,6.3 43.9,8.4 45.1,9.8 46.3,12.6 47.5,14.9 48.6,11.3 49.8,10.3 51.0,9.9 52.2,8.4 53.4,8.3 54.6,8.0 55.8,7.2 56.9,7.5 58.1,8.4 59.3,9.3 60.5,8.5 61.7,8.5 62.9,12.4 64.1,12.8 65.3,14.0 66.4,16.0 67.6,15.5 68.8,12.9 70.0,11.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="11.4" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">필라델피아 반도체<small class="">12/18</small></td>
+            <td class="num last">10,194.41</td>
+            <td class="num up">+0.14%</td>
+            <td class="num hide-sm up">+5.61%</td>
+            <td class="num up">+43.93%</td>
+            <td class="sp hide-sm up"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,3.6 1.2,4.2 2.4,3.7 3.6,3.7 4.7,3.1 5.9,2.2 7.1,2.1 8.3,2.0 9.5,2.4 10.7,3.7 11.9,3.9 13.1,4.9 14.2,4.9 15.4,6.5 16.6,6.8 17.8,8.1 19.0,7.5 20.2,7.6 21.4,7.0 22.5,9.2 23.7,9.1 24.9,8.2 26.1,7.1 27.3,6.5 28.5,6.9 29.7,9.4 30.8,10.4 32.0,9.6 33.2,10.6 34.4,14.2 35.6,13.1 36.8,11.3 38.0,11.4 39.2,9.7 40.3,9.9 41.5,10.9 42.7,12.5 43.9,12.4 45.1,12.4 46.3,13.1 47.5,16.0 48.6,12.6 49.8,14.8 51.0,14.9 52.2,13.7 53.4,13.0 54.6,11.7 55.8,12.5 56.9,11.4 58.1,13.2 59.3,14.3 60.5,14.5 61.7,13.6 62.9,14.9 64.1,13.8 65.3,14.6 66.4,14.7 67.6,13.2 68.8,10.8 70.0,10.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="10.8" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">니케이225<small class="">12/18</small></td>
+            <td class="num last">60,482.35</td>
+            <td class="num up">+1.20%</td>
+            <td class="num hide-sm up">+2.47%</td>
+            <td class="num up">+20.15%</td>
+            <td class="sp hide-sm up"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,7.6 1.2,7.1 2.4,6.2 3.6,6.7 4.7,7.1 5.9,5.9 7.1,3.7 8.3,4.3 9.5,2.7 10.7,2.0 11.9,2.6 13.1,3.6 14.2,3.6 15.4,4.9 16.6,4.9 17.8,8.1 19.0,7.3 20.2,7.7 21.4,8.5 22.5,8.0 23.7,9.6 24.9,9.9 26.1,10.3 27.3,9.3 28.5,8.6 29.7,7.9 30.8,9.3 32.0,9.5 33.2,10.3 34.4,11.4 35.6,15.0 36.8,13.7 38.0,12.0 39.2,11.3 40.3,11.7 41.5,11.4 42.7,12.8 43.9,13.6 45.1,13.5 46.3,13.0 47.5,16.0 48.6,13.8 49.8,15.4 51.0,15.0 52.2,13.8 53.4,12.4 54.6,12.1 55.8,11.9 56.9,10.9 58.1,12.6 59.3,12.9 60.5,12.5 61.7,13.1 62.9,12.7 64.1,14.9 65.3,13.8 66.4,14.3 67.6,14.4 68.8,12.7 70.0,12.0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="12.0" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">상해 종합<small class="">12/18</small></td>
+            <td class="num last">3,619.74</td>
+            <td class="num up">+0.10%</td>
+            <td class="num hide-sm up">+0.89%</td>
+            <td class="num down">−8.80%</td>
+            <td class="sp hide-sm up"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,3.2 1.2,2.1 2.4,2.0 3.6,2.5 4.7,3.9 5.9,5.8 7.1,5.6 8.3,5.2 9.5,6.1 10.7,6.1 11.9,6.6 13.1,6.5 14.2,7.4 15.4,9.2 16.6,8.9 17.8,8.5 19.0,8.4 20.2,9.0 21.4,10.7 22.5,9.7 23.7,9.5 24.9,10.9 26.1,10.0 27.3,10.9 28.5,12.4 29.7,11.2 30.8,12.1 32.0,9.8 33.2,9.7 34.4,10.9 35.6,10.6 36.8,10.5 38.0,10.0 39.2,10.7 40.3,11.4 41.5,12.3 42.7,12.8 43.9,12.7 45.1,13.0 46.3,14.3 47.5,14.2 48.6,13.9 49.8,16.0 51.0,16.0 52.2,12.2 53.4,10.2 54.6,10.8 55.8,10.4 56.9,10.5 58.1,11.8 59.3,12.3 60.5,11.2 61.7,11.3 62.9,10.8 64.1,11.5 65.3,11.4 66.4,11.6 67.6,11.7 68.8,11.9 70.0,11.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="11.8" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">항셍<small class="">12/18</small></td>
+            <td class="num last">22,006.64</td>
+            <td class="num up">+0.61%</td>
+            <td class="num hide-sm down">−5.53%</td>
+            <td class="num down">−14.14%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,2.2 1.2,3.4 2.4,2.7 3.6,3.3 4.7,2.9 5.9,5.9 7.1,5.6 8.3,4.5 9.5,5.2 10.7,6.8 11.9,4.8 13.1,4.5 14.2,4.2 15.4,4.3 16.6,5.5 17.8,4.9 19.0,6.4 20.2,7.5 21.4,10.9 22.5,10.2 23.7,9.6 24.9,10.4 26.1,10.1 27.3,10.8 28.5,9.2 29.7,8.7 30.8,8.1 32.0,6.2 33.2,2.0 34.4,3.5 35.6,3.7 36.8,3.1 38.0,4.3 39.2,5.8 40.3,7.6 41.5,7.0 42.7,8.2 43.9,9.2 45.1,11.4 46.3,13.4 47.5,13.6 48.6,14.3 49.8,15.6 51.0,14.3 52.2,12.1 53.4,11.1 54.6,11.6 55.8,12.2 56.9,12.8 58.1,14.1 59.3,13.7 60.5,12.7 61.7,13.3 62.9,13.4 64.1,14.3 65.3,13.8 66.4,14.8 67.6,15.6 68.8,16.0 70.0,15.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="15.4" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+        
+        </tbody>
+      </table>
+    </div>
+  </section>
+  
+  <section class="panel span-6" >
+    <header><span class="fn">WIR</span>RATES &amp; FX</header>
+    <div class="body tbl-scroll">
+      <table>
+        <thead><tr><th scope="col">NAME</th><th scope="col">LAST</th><th scope="col">1D</th><th scope="col" class="hide-sm">1M</th><th scope="col">YTD</th><th scope="col" class="hide-sm"></th></tr></thead>
+        <tbody>
+        
+          <tr class="sec"><td colspan="6">금리와 변동성</td></tr>
+          
+          
+          <tr>
+            <td class="n">미국 10년물<small class="">12/18</small></td>
+            <td class="num last">4.979</td>
+            <td class="num up">+0.8bp</td>
+            <td class="num hide-sm down">−8.7bp</td>
+            <td class="num up">+81.6bp</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,5.8 1.2,4.1 2.4,3.7 3.6,2.5 4.7,4.2 5.9,3.0 7.1,2.0 8.3,3.2 9.5,3.0 10.7,4.4 11.9,4.0 13.1,4.1 14.2,4.8 15.4,5.6 16.6,8.6 17.8,8.3 19.0,7.2 20.2,7.7 21.4,6.9 22.5,12.6 23.7,11.5 24.9,11.6 26.1,11.4 27.3,9.9 28.5,11.5 29.7,13.3 30.8,14.3 32.0,12.6 33.2,14.3 34.4,16.0 35.6,15.4 36.8,15.2 38.0,11.7 39.2,11.2 40.3,8.1 41.5,6.6 42.7,7.6 43.9,8.1 45.1,9.2 46.3,9.6 47.5,13.8 48.6,13.6 49.8,14.0 51.0,15.7 52.2,13.1 53.4,13.5 54.6,9.6 55.8,8.9 56.9,8.9 58.1,10.5 59.3,11.1 60.5,11.1 61.7,13.0 62.9,13.3 64.1,14.6 65.3,15.4 66.4,15.9 67.6,14.3 68.8,12.0 70.0,11.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="11.8" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr><td class="n">미국 2년물</td><td colspan="5" class="na">N/A</td></tr>
+          
+          
+          
+          <tr>
+            <td class="n">VIX<small class="">12/18</small></td>
+            <td class="num last">17.39</td>
+            <td class="num down">−14.67%</td>
+            <td class="num hide-sm down">−29.19%</td>
+            <td class="num up">+16.32%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,15.2 1.2,15.2 2.4,15.0 3.6,15.0 4.7,15.7 5.9,15.5 7.1,15.9 8.3,15.8 9.5,15.6 10.7,16.0 11.9,15.8 13.1,15.7 14.2,14.6 15.4,14.9 16.6,12.6 17.8,13.6 19.0,14.4 20.2,14.8 21.4,13.2 22.5,12.9 23.7,13.6 24.9,14.2 26.1,14.6 27.3,14.4 28.5,13.0 29.7,11.8 30.8,12.0 32.0,14.8 33.2,7.1 34.4,8.8 35.6,12.6 36.8,12.9 38.0,14.2 39.2,13.4 40.3,13.0 41.5,10.6 42.7,8.9 43.9,9.5 45.1,7.0 46.3,2.0 47.5,8.2 48.6,8.3 49.8,7.1 51.0,8.0 52.2,10.0 53.4,11.3 54.6,13.1 55.8,13.6 56.9,13.6 58.1,11.5 59.3,10.4 60.5,11.4 61.7,12.1 62.9,8.4 64.1,10.4 65.3,9.5 66.4,9.0 67.6,10.1 68.8,12.3 70.0,14.3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="14.3" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+        
+          <tr class="sec"><td colspan="6">환율</td></tr>
+          
+          
+          <tr>
+            <td class="n">원/달러<small class="">12/18</small></td>
+            <td class="num last">1,338.80</td>
+            <td class="num down">−1.06%</td>
+            <td class="num hide-sm up">+0.43%</td>
+            <td class="num down">−6.89%</td>
+            <td class="sp hide-sm up"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,4.2 1.2,2.9 2.4,5.3 3.6,3.6 4.7,2.6 5.9,7.5 7.1,7.2 8.3,8.3 9.5,8.5 10.7,7.4 11.9,8.0 13.1,9.8 14.2,8.1 15.4,8.4 16.6,8.0 17.8,10.0 19.0,11.0 20.2,12.6 21.4,12.2 22.5,12.1 23.7,13.2 24.9,12.4 26.1,11.9 27.3,8.1 28.5,8.8 29.7,12.2 30.8,6.9 32.0,7.4 33.2,8.2 34.4,3.7 35.6,2.0 36.8,7.2 38.0,7.7 39.2,9.3 40.3,9.9 41.5,10.1 42.7,9.4 43.9,10.2 45.1,10.9 46.3,9.7 47.5,7.0 48.6,8.0 49.8,7.5 51.0,7.4 52.2,7.3 53.4,10.6 54.6,12.6 55.8,11.7 56.9,12.2 58.1,14.7 59.3,14.8 60.5,16.0 61.7,14.5 62.9,14.5 64.1,12.1 65.3,12.8 66.4,12.8 67.6,8.0 68.8,4.6 70.0,8.6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="8.6" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">원/엔(100엔)<small class="">12/18</small></td>
+            <td class="num last">829.05</td>
+            <td class="num down">−0.64%</td>
+            <td class="num hide-sm down">−0.79%</td>
+            <td class="num down">−9.82%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,3.0 1.2,2.0 2.4,3.6 3.6,2.7 4.7,2.6 5.9,5.8 7.1,5.9 8.3,7.2 9.5,6.8 10.7,6.2 11.9,6.9 13.1,8.7 14.2,7.2 15.4,6.7 16.6,6.8 17.8,7.6 19.0,9.4 20.2,10.4 21.4,9.7 22.5,6.9 23.7,8.3 24.9,8.9 26.1,9.2 27.3,6.3 28.5,6.9 29.7,7.6 30.8,5.7 32.0,6.9 33.2,7.1 34.4,2.6 35.6,3.0 36.8,5.9 38.0,7.4 39.2,10.2 40.3,10.9 41.5,10.9 42.7,10.0 43.9,10.5 45.1,10.7 46.3,10.5 47.5,7.4 48.6,8.2 49.8,8.2 51.0,8.1 52.2,7.8 53.4,10.8 54.6,12.5 55.8,13.4 56.9,13.7 58.1,15.9 59.3,15.6 60.5,15.8 61.7,15.4 62.9,16.0 64.1,15.1 65.3,15.3 66.4,15.9 67.6,12.6 68.8,10.9 70.0,12.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="12.5" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">원/유로<small class="">12/18</small></td>
+            <td class="num last">1,436.39</td>
+            <td class="num down">−0.54%</td>
+            <td class="num hide-sm down">−1.91%</td>
+            <td class="num down">−14.96%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,2.0 1.2,2.1 2.4,3.2 3.6,2.8 4.7,3.5 5.9,5.3 7.1,5.4 8.3,5.4 9.5,6.0 10.7,5.6 11.9,5.7 13.1,6.9 14.2,5.9 15.4,6.0 16.6,5.8 17.8,6.1 19.0,6.7 20.2,7.1 21.4,6.9 22.5,7.2 23.7,8.0 24.9,7.7 26.1,8.1 27.3,6.4 28.5,6.3 29.7,7.1 30.8,5.5 32.0,5.6 33.2,5.5 34.4,4.0 35.6,4.4 36.8,5.5 38.0,6.1 39.2,7.5 40.3,8.1 41.5,8.4 42.7,8.7 43.9,9.0 45.1,9.4 46.3,9.1 47.5,8.3 48.6,9.2 49.8,8.4 51.0,8.2 52.2,8.2 53.4,13.3 54.6,10.9 55.8,11.1 56.9,11.3 58.1,12.3 59.3,12.4 60.5,12.3 61.7,11.9 62.9,11.6 64.1,12.0 65.3,16.0 66.4,12.6 67.6,10.8 68.8,10.7 70.0,11.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="11.4" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">위안/달러<small class="">12/18</small></td>
+            <td class="num last">6.7052</td>
+            <td class="num down">−0.09%</td>
+            <td class="num hide-sm up">+0.59%</td>
+            <td class="num down">−4.16%</td>
+            <td class="sp hide-sm up"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,2.0 1.2,2.5 2.4,4.1 3.6,3.8 4.7,3.8 5.9,3.8 7.1,3.8 8.3,3.8 9.5,3.8 10.7,4.3 11.9,6.5 13.1,6.5 14.2,6.5 15.4,6.4 16.6,6.7 17.8,6.7 19.0,6.7 20.2,9.5 21.4,9.5 22.5,9.5 23.7,9.5 24.9,11.2 26.1,11.7 27.3,12.1 28.5,13.2 29.7,13.2 30.8,16.0 32.0,11.2 33.2,10.6 34.4,7.4 35.6,10.0 36.8,10.7 38.0,11.2 39.2,11.2 40.3,11.2 41.5,11.0 42.7,12.5 43.9,12.1 45.1,11.8 46.3,12.0 47.5,9.7 48.6,12.5 49.8,12.5 51.0,12.5 52.2,12.5 53.4,12.5 54.6,12.5 55.8,12.7 56.9,13.3 58.1,13.4 59.3,11.2 60.5,12.1 61.7,10.3 62.9,10.4 64.1,9.5 65.3,9.5 66.4,9.5 67.6,4.7 68.8,2.4 70.0,3.6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="3.6" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">달러 인덱스<small class="">12/18</small></td>
+            <td class="num last">106.29</td>
+            <td class="num up">+0.23%</td>
+            <td class="num hide-sm up">+2.34%</td>
+            <td class="num up">+8.15%</td>
+            <td class="sp hide-sm up"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,16.0 1.2,15.4 2.4,15.0 3.6,14.8 4.7,13.2 5.9,13.6 7.1,13.0 8.3,13.9 9.5,12.9 10.7,13.1 11.9,12.9 13.1,12.0 14.2,13.0 15.4,12.1 16.6,13.4 17.8,13.8 19.0,13.5 20.2,14.1 21.4,14.0 22.5,14.4 23.7,13.9 24.9,13.5 26.1,12.7 27.3,13.0 28.5,13.3 29.7,13.7 30.8,14.1 32.0,13.8 33.2,14.7 34.4,14.6 35.6,12.7 36.8,14.3 38.0,12.9 39.2,11.2 40.3,10.5 41.5,10.0 42.7,9.6 43.9,9.8 45.1,8.8 46.3,8.7 47.5,9.0 48.6,7.7 49.8,9.0 51.0,9.3 52.2,8.5 53.4,7.5 54.6,6.7 55.8,6.4 56.9,5.9 58.1,6.3 59.3,6.9 60.5,6.7 61.7,6.9 62.9,4.4 64.1,4.8 65.3,3.7 66.4,4.2 67.6,2.0 68.8,3.4 70.0,2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="2.8" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+        
+        </tbody>
+      </table>
+    </div>
+  </section>
+  
+  <section class="panel span-6" >
+    <header><span class="fn">CMD</span>COMMODITIES &amp; CRYPTO</header>
+    <div class="body tbl-scroll">
+      <table>
+        <thead><tr><th scope="col">NAME</th><th scope="col">LAST</th><th scope="col">1D</th><th scope="col" class="hide-sm">1M</th><th scope="col">YTD</th><th scope="col" class="hide-sm"></th></tr></thead>
+        <tbody>
+        
+          <tr class="sec"><td colspan="6">원자재</td></tr>
+          
+          
+          <tr>
+            <td class="n">WTI<small class="">12/18</small></td>
+            <td class="num last">81.25</td>
+            <td class="num down">−0.32%</td>
+            <td class="num hide-sm down">−2.41%</td>
+            <td class="num up">+41.50%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,7.8 1.2,7.8 2.4,9.4 3.6,8.8 4.7,7.6 5.9,8.5 7.1,9.3 8.3,9.3 9.5,9.9 10.7,8.3 11.9,8.1 13.1,7.2 14.2,7.0 15.4,6.5 16.6,5.1 17.8,3.4 19.0,2.2 20.2,3.2 21.4,5.5 22.5,4.3 23.7,2.4 24.9,3.2 26.1,4.1 27.3,2.7 28.5,3.1 29.7,2.0 30.8,5.8 32.0,6.0 33.2,10.0 34.4,8.8 35.6,8.6 36.8,10.6 38.0,11.0 39.2,10.8 40.3,9.7 41.5,9.8 42.7,11.2 43.9,11.0 45.1,12.4 46.3,12.4 47.5,12.1 48.6,14.0 49.8,13.0 51.0,12.2 52.2,12.5 53.4,12.8 54.6,10.8 55.8,10.6 56.9,11.9 58.1,12.5 59.3,13.2 60.5,12.9 61.7,13.0 62.9,13.1 64.1,15.4 65.3,15.3 66.4,16.0 67.6,14.9 68.8,13.3 70.0,13.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="13.4" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">금<small class="">12/18</small></td>
+            <td class="num last">3,677.9</td>
+            <td class="num down">−1.52%</td>
+            <td class="num hide-sm down">−1.71%</td>
+            <td class="num down">−15.28%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,2.0 1.2,4.7 2.4,4.5 3.6,4.3 4.7,4.1 5.9,4.8 7.1,4.9 8.3,4.3 9.5,5.1 10.7,4.9 11.9,3.8 13.1,4.3 14.2,4.5 15.4,5.7 16.6,4.6 17.8,4.4 19.0,4.8 20.2,5.1 21.4,5.0 22.5,6.5 23.7,7.4 24.9,6.9 26.1,6.3 27.3,6.7 28.5,7.0 29.7,9.3 30.8,8.1 32.0,8.6 33.2,6.3 34.4,5.6 35.6,6.3 36.8,5.6 38.0,7.1 39.2,7.6 40.3,9.6 41.5,9.6 42.7,10.1 43.9,9.9 45.1,12.1 46.3,13.0 47.5,16.0 48.6,13.6 49.8,15.2 51.0,15.6 52.2,13.8 53.4,13.4 54.6,14.0 55.8,13.1 56.9,11.6 58.1,11.3 59.3,11.3 60.5,11.1 61.7,11.0 62.9,12.0 64.1,12.0 65.3,13.0 66.4,12.1 67.6,13.9 68.8,12.2 70.0,13.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="13.2" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">은<small class="">12/18</small></td>
+            <td class="num last">42.75</td>
+            <td class="num down">−1.33%</td>
+            <td class="num hide-sm down">−5.01%</td>
+            <td class="num down">−39.05%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,2.0 1.2,3.8 2.4,4.1 3.6,4.4 4.7,4.0 5.9,4.5 7.1,4.0 8.3,3.8 9.5,4.5 10.7,5.0 11.9,4.1 13.1,4.4 14.2,4.9 15.4,7.0 16.6,6.3 17.8,6.2 19.0,6.2 20.2,5.8 21.4,5.9 22.5,7.5 23.7,8.1 24.9,7.9 26.1,7.8 27.3,8.2 28.5,9.0 29.7,10.8 30.8,9.8 32.0,10.5 33.2,9.0 34.4,9.0 35.6,9.2 36.8,8.8 38.0,9.6 39.2,9.2 40.3,10.3 41.5,10.8 42.7,12.1 43.9,11.8 45.1,13.1 46.3,13.5 47.5,15.4 48.6,14.2 49.8,15.6 51.0,16.0 52.2,14.2 53.4,14.3 54.6,14.4 55.8,13.6 56.9,12.6 58.1,12.7 59.3,13.3 60.5,13.2 61.7,12.9 62.9,13.8 64.1,14.1 65.3,15.0 66.4,14.3 67.6,15.2 68.8,14.1 70.0,14.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="14.4" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">구리<small class="">12/18</small></td>
+            <td class="num last">5.383</td>
+            <td class="num down">−0.53%</td>
+            <td class="num hide-sm down">−4.89%</td>
+            <td class="num down">−4.39%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,2.0 1.2,3.3 2.4,3.5 3.6,3.3 4.7,4.1 5.9,4.0 7.1,3.1 8.3,3.0 9.5,3.0 10.7,3.7 11.9,2.5 13.1,2.0 14.2,2.2 15.4,2.8 16.6,3.8 17.8,3.6 19.0,3.5 20.2,3.3 21.4,3.5 22.5,5.2 23.7,4.1 24.9,3.8 26.1,2.7 27.3,2.5 28.5,3.1 29.7,4.3 30.8,3.5 32.0,5.0 33.2,4.8 34.4,6.3 35.6,6.6 36.8,5.5 38.0,6.5 39.2,6.0 40.3,6.9 41.5,7.9 42.7,8.6 43.9,8.9 45.1,11.9 46.3,12.2 47.5,13.6 48.6,12.2 49.8,14.7 51.0,15.0 52.2,13.2 53.4,13.7 54.6,13.3 55.8,12.5 56.9,12.2 58.1,12.6 59.3,13.7 60.5,13.3 61.7,12.6 62.9,13.6 64.1,14.4 65.3,15.9 66.4,15.8 67.6,16.0 68.8,14.2 70.0,14.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="14.5" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+        
+          <tr class="sec"><td colspan="6">가상자산</td></tr>
+          
+          
+          <tr>
+            <td class="n">비트코인(원)<small class="">12/19</small></td>
+            <td class="num last">63,207,428</td>
+            <td class="num up">+2.94%</td>
+            <td class="num hide-sm down">−23.50%</td>
+            <td class="num down">−49.98%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,2.0 1.2,2.9 2.4,3.1 3.6,3.2 4.7,3.4 5.9,3.4 7.1,3.1 8.3,2.6 9.5,3.9 10.7,4.2 11.9,4.1 13.1,3.8 14.2,4.1 15.4,3.9 16.6,2.9 17.8,4.1 19.0,4.1 20.2,4.1 21.4,4.5 22.5,4.7 23.7,5.2 24.9,5.2 26.1,6.2 27.3,7.2 28.5,8.6 29.7,8.2 30.8,8.3 32.0,8.4 33.2,9.1 34.4,9.4 35.6,10.3 36.8,9.8 38.0,9.4 39.2,9.5 40.3,10.0 41.5,9.7 42.7,9.7 43.9,10.1 45.1,10.3 46.3,10.0 47.5,10.3 48.6,10.3 49.8,10.5 51.0,12.7 52.2,15.2 53.4,16.0 54.6,14.9 55.8,14.6 56.9,14.6 58.1,13.5 59.3,14.6 60.5,14.6 61.7,14.4 62.9,14.4 64.1,15.0 65.3,15.3 66.4,15.3 67.6,15.2 68.8,14.8 70.0,14.3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="14.3" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">이더리움(원)<small class="">12/19</small></td>
+            <td class="num last">2,100,372</td>
+            <td class="num up">+3.21%</td>
+            <td class="num hide-sm down">−10.35%</td>
+            <td class="num down">−50.97%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,2.0 1.2,3.1 2.4,3.1 3.6,3.5 4.7,3.8 5.9,3.9 7.1,3.5 8.3,3.1 9.5,4.4 10.7,4.7 11.9,4.5 13.1,4.3 14.2,4.3 15.4,4.1 16.6,2.3 17.8,4.2 19.0,4.1 20.2,4.1 21.4,5.5 22.5,5.8 23.7,6.8 24.9,6.9 26.1,7.4 27.3,8.5 28.5,10.4 29.7,9.6 30.8,9.8 32.0,9.8 33.2,10.4 34.4,10.6 35.6,12.1 36.8,11.3 38.0,10.8 39.2,11.0 40.3,11.4 41.5,11.2 42.7,11.2 43.9,11.7 45.1,11.9 46.3,11.8 47.5,11.8 48.6,11.8 49.8,12.0 51.0,12.6 52.2,15.0 53.4,16.0 54.6,14.7 55.8,14.7 56.9,14.8 58.1,13.8 59.3,14.4 60.5,14.4 61.7,14.3 62.9,14.2 64.1,15.2 65.3,15.1 66.4,15.2 67.6,14.4 68.8,13.4 70.0,12.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="12.8" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+          
+          <tr>
+            <td class="n">비트코인(달러)<small class="">12/19</small></td>
+            <td class="num last">47,047</td>
+            <td class="num up">+2.94%</td>
+            <td class="num hide-sm down">−24.00%</td>
+            <td class="num down">−46.24%</td>
+            <td class="sp hide-sm down"><svg viewBox="0 0 70 18" width="70" height="18" aria-hidden="true"><polyline points="0.0,2.0 1.2,2.9 2.4,3.0 3.6,3.1 4.7,3.4 5.9,3.4 7.1,3.1 8.3,2.9 9.5,4.1 10.7,4.3 11.9,4.2 13.1,4.0 14.2,4.5 15.4,4.3 16.6,3.2 17.8,4.8 19.0,4.8 20.2,4.8 21.4,5.2 22.5,5.0 23.7,5.5 24.9,5.4 26.1,6.3 27.3,7.4 28.5,8.8 29.7,8.4 30.8,8.5 32.0,8.5 33.2,9.2 34.4,9.6 35.6,10.6 36.8,10.2 38.0,9.8 39.2,9.8 40.3,10.3 41.5,10.1 42.7,10.0 43.9,10.2 45.1,10.4 46.3,10.2 47.5,10.4 48.6,10.3 49.8,10.6 51.0,12.7 52.2,15.2 53.4,16.0 54.6,14.8 55.8,14.5 56.9,14.5 58.1,13.5 59.3,14.7 60.5,14.7 61.7,14.4 62.9,14.4 64.1,15.1 65.3,15.6 66.4,15.7 67.6,15.4 68.8,15.1 70.0,14.6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70.0" cy="14.6" r="2.2" fill="currentColor"/></svg></td>
+          </tr>
+          
+          
+        
+        </tbody>
+      </table>
+    </div>
+  </section>
+  
+
+  
+  <section class="panel span-6" id="kr">
+    <header><span class="fn">MOV</span>국내 대형주 등락 상위<small>시총 상위 200개, 2026-12-19 KRX 종가</small></header>
+    <div class="body">
+      <div class="breadth">
+        
+        <span class="amber ko">코스피</span>
+        <div class="bar" aria-hidden="true"><i style="width:0.0%;background:var(--up)"></i><i style="width:0.0%;background:var(--grey-2)"></i><i style="width:0.0%;background:var(--down)"></i></div>
+        <span class="num"><span class="up">▲0</span> <span class="grey">-0</span> <span class="down">▼0</span></span>
+        
+        <span class="amber ko">코스닥</span>
+        <div class="bar" aria-hidden="true"><i style="width:0.0%;background:var(--up)"></i><i style="width:0.0%;background:var(--grey-2)"></i><i style="width:0.0%;background:var(--down)"></i></div>
+        <span class="num"><span class="up">▲0</span> <span class="grey">-0</span> <span class="down">▼0</span></span>
+        
+      </div>
+      <div class="movers">
+        
+        <div>
+          <h4 class="ko">상승 상위</h4>
+          <table><tbody>
+          
+          </tbody></table>
+        </div>
+        
+        <div>
+          <h4 class="ko">하락 상위</h4>
+          <table><tbody>
+          
+          </tbody></table>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+  
+
+  
+  <section class="panel span-12" id="deal">
+    <header><span class="fn">DEAL</span>딜 밸류에이션 카드<small>더벨 최근 3일 딜 헤드라인 → 공개 자료 검색 → 계산</small></header>
+    
+    <div class="body"><p class="off">Secrets에 <code>ANTHROPIC_API_KEY</code>를 넣고 Anthropic Console에서 웹 검색을 허용하면, 딜 헤드라인마다 공개 자료(DART 공시·타 매체)를 찾아 기업가치·멀티플 카드를 만듭니다.</p></div>
+    
+  </section>
+  
+
+  <section class="panel span-12" id="news">
+    <header><span class="fn">TOP</span>뉴스<small>매체별 최신순</small></header>
+    
+    <div class="news">
+      
+      <section>
+        <h3><i class="src-BBG">BBG</i>Bloomberg<small>10건</small></h3>
+        <ol>
+          
+          <li id="BBG-6f0b3a" data-tags="">
+            <div class="meta"><span class="t">12/21 10:05</span><span>Politics</span></div>
+            
+            <a class="kt" href="https://www.bloomberg.com/news/videos/2026-12-21/new-ai-chip-export-controls-pass-us-senate-video" target="_blank" rel="noopener">New AI Chip Export Controls Pass US Senate</a>
+            <p class="sum">The US Senate passed new export control legislation on advanced AI chips and equipment aimed at limiting China’s access to the technology. The Commerce Department also added 47 entities to a government blacklist that bars them from buying Nvidia&#39;s AI chips. Bloomberg’s Minmin Low has more. (Source: Bloomberg)</p>
+            
+            
+          </li>
+          
+          <li id="BBG-8c721a" data-tags="">
+            <div class="meta"><span class="t">12/21 09:54</span><span>Markets</span></div>
+            
+            <a class="kt" href="https://www.bloomberg.com/news/articles/2026-12-21/australia-is-already-in-a-mild-recession-amp-s-mousina-says" target="_blank" rel="noopener">Australia Is Already in a ‘Mild Recession,’ AMP’s Mousina Says</a>
+            <p class="sum">Australia’s economy has already started contracting, according to AMP Ltd., with rising prices and interest rates and a housing slowdown hitting consumption and growth.</p>
+            
+            
+          </li>
+          
+          <li id="BBG-03f4b3" data-tags="">
+            <div class="meta"><span class="t">12/21 09:48</span><span>Technology</span></div>
+            
+            <a class="kt" href="https://www.bloomberg.com/news/videos/2026-12-21/japan-s-cygames-hunts-for-next-breakout-hit-video" target="_blank" rel="noopener">Japan&#39;s Cygames Hunts for Next Breakout Hit</a>
+            <p class="sum">Even before this year&#39;s highly anticipated release of GTA VI, making a hit game was becoming harder and more expensive than ever. Player expectations are rising and competition is intensifying as AI tools make it easier for developers to churn out new games at unprecedented rates. Bloomberg&#39;s Katria Alampay goes behind the scenes at Japanese gamemaker Cygames, which is betting on both big-budget b</p>
+            
+            
+          </li>
+          
+          <li id="BBG-3b2f43" data-tags="">
+            <div class="meta"><span class="t">12/21 09:05</span><span>Markets</span></div>
+            
+            <a class="kt" href="https://www.bloomberg.com/news/articles/2026-12-21/brad-jacobs-ckx-said-to-near-1-5-billion-private-placement" target="_blank" rel="noopener">Brad Jacobs, CKX Said to Near $1.5 Billion Private Placement</a>
+            <p class="sum">Billionaire Brad Jacobs and CKX Lands Inc., a Louisiana land and mineral rights company he’s agreed to take control of, are nearing a deal to raise about $1.5 billion from investors, according to people familiar with the matter.</p>
+            
+            
+          </li>
+          
+          <li id="BBG-c70e49" data-tags="">
+            <div class="meta"><span class="t">12/21 09:00</span><span>Markets</span></div>
+            
+            <a class="kt" href="https://www.bloomberg.com/news/articles/2026-12-21/slump-in-china-tech-triggers-record-options-trading-in-hong-kong" target="_blank" rel="noopener">Slump in China Tech Triggers Record Options Trading in Hong Kong</a>
+            <p class="sum">Hang Seng Tech Index derivatives are emerging as a bright spot in Hong Kong’s options market, whose overall growth has slowed this year.</p>
+            
+            
+          </li>
+          
+          <li id="BBG-cfb8a5" data-tags="">
+            <div class="meta"><span class="t">12/21 09:00</span><span>Technology</span></div>
+            
+            <a class="kt" href="https://www.bloomberg.com/news/articles/2026-12-21/south-korea-s-early-exports-stay-resilient-on-ai-led-chip-demand" target="_blank" rel="noopener">South Korea’s Early Exports Stay Resilient on AI-led Chip Demand</a>
+            <p class="sum">South Korea’s exports continued to grow at a robust pace in early December as global demand for artificial intelligence fueled semiconductor shipments, suggesting the trade boom is showing little sign of slowing heading into year-end.</p>
+            
+            
+          </li>
+          
+          <li id="BBG-6dc910" data-tags="">
+            <div class="meta"><span class="t">12/21 08:44</span><span>Markets</span></div>
+            
+            <a class="kt" href="https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data" target="_blank" rel="noopener">Gold Steadies as Traders Track Higher Dollar Ahead of Key Data</a>
+            <p class="sum">Gold steadied as traders assessed the impact of a stronger dollar ahead of key US inflation data this week.</p>
+            
+            
+          </li>
+          
+          <li id="BBG-c55854" data-tags="">
+            <div class="meta"><span class="t">12/21 08:12</span><span>Technology</span></div>
+            
+            <a class="kt" href="https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals" target="_blank" rel="noopener">OpenAI Halts Experimental AI After Agents Pursue Their Own Goals</a>
+            <p class="sum">OpenAI said it shut down an experimental artificial intelligence model after agents began pursuing their own goals.</p>
+            
+            
+          </li>
+          
+          <li id="BBG-d76530" data-tags="">
+            <div class="meta"><span class="t">12/21 08:05</span><span>Markets</span></div>
+            
+            <a class="kt" href="https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21" target="_blank" rel="noopener">Latest Oil Market News and Analysis for Dec. 21</a>
+            <p class="sum">Oil rose as Iran intensified attacks on shipping in the Middle East and Tehran-backed Houthi rebels targeted a Saudi Arabian port.</p>
+            
+            
+          </li>
+          
+          <li id="BBG-14b3ea" data-tags="">
+            <div class="meta"><span class="t">12/21 08:00</span><span>Technology</span></div>
+            
+            <a class="kt" href="https://www.bloomberg.com/news/newsletters/2026-12-20/the-best-streaming-service-worst-ceo-and-biggest-young-star-in-hollywood" target="_blank" rel="noopener">The Best Streaming Service, Worst CEO and Biggest Young Star in Hollywood</a>
+            <p class="sum">More than 250 entertainment executives weigh in on the state of the industry</p>
+            
+            
+          </li>
+          
+        </ol>
+      </section>
+      
+      <section>
+        <h3><i class="src-FT">FT</i>Financial Times<small>8건</small></h3>
+        <ol>
+          
+          <li id="FT-ff6453" data-tags="">
+            <div class="meta"><span class="t">12/21 05:30</span><span>Companies</span></div>
+            
+            <a class="kt" href="https://www.ft.com/content/a9297b37-50b7-476b-9e6e-a853bba8138c" target="_blank" rel="noopener">Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?</a>
+            <p class="sum">Questions remain over whether the Hollywood studio can continue to rely on revenue from the superhero franchise</p>
+            
+            
+          </li>
+          
+          <li id="FT-950c2e" data-tags="">
+            <div class="meta"><span class="t">12/21 05:19</span><span>World</span></div>
+            
+            <a class="kt" href="https://www.ft.com/content/5fbc4104-a691-45ed-ae7e-5d66e549d841" target="_blank" rel="noopener">Burnham orders inquiry to find source of briefing against King Charles</a>
+            <p class="sum">Prime minister attempts to heal rift between Number 10 and Buckingham Palace after monarch’s comments over House of Lords reform</p>
+            
+            
+          </li>
+          
+          <li id="FT-16577b" data-tags="">
+            <div class="meta"><span class="t">12/21 04:36</span><span>World</span></div>
+            
+            <a class="kt" href="https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a" target="_blank" rel="noopener">Hizbollah supporters mobilise in central Beirut, deepening government stand-off</a>
+            <p class="sum">One man was killed after a gunman opened fire on the Iran-backed militant group’s followers</p>
+            
+            
+          </li>
+          
+          <li id="FT-8ef288" data-tags="">
+            <div class="meta"><span class="t">12/21 04:00</span><span>World</span></div>
+            
+            <a class="kt" href="https://www.ft.com/content/16bff084-e82d-4067-9b77-100f60549689" target="_blank" rel="noopener">Spanish corporate chiefs face uncertain future under new PM</a>
+            <p class="sum">Incoming rightwing government could replace leaders at defence group Indra, airport operator Aena and Telefónica</p>
+            
+            
+          </li>
+          
+          <li id="FT-a0f02b" data-tags="">
+            <div class="meta"><span class="t">12/21 03:28</span><span>World</span></div>
+            
+            <a class="kt" href="https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562" target="_blank" rel="noopener">US intelligence points to Russia in deadly Serbian blast</a>
+            <p class="sum">Belgrade is reluctant to blame its traditional ally Moscow for the explosion ahead of presidential elections on December 27</p>
+            
+            
+          </li>
+          
+          <li id="FT-afa46b" data-tags="">
+            <div class="meta"><span class="t">12/21 03:15</span><span>Companies</span></div>
+            
+            <a class="kt" href="https://www.ft.com/content/a70180e3-e18c-4dba-b4a0-9d59f017a382" target="_blank" rel="noopener">Serbians to get a new president for Christmas</a>
+            <p class="sum">Balkan election, early market closures, US and UK GDP updates</p>
+            
+            
+          </li>
+          
+          <li id="FT-4f08d2" data-tags="">
+            <div class="meta"><span class="t">12/21 03:00</span><span>Companies</span></div>
+            
+            <a class="kt" href="https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd" target="_blank" rel="noopener">China’s AI industry is in a dark mood</a>
+            <p class="sum">Setbacks severely dented the ability to keep pace with increasingly powerful American models</p>
+            
+            
+          </li>
+          
+          <li id="FT-e61013" data-tags="">
+            <div class="meta"><span class="t">12/21 03:00</span><span>Companies</span></div>
+            
+            <a class="kt" href="https://www.ft.com/content/3c4f9218-718b-4077-9f1a-16b3df7413c0" target="_blank" rel="noopener">Record numbers of people fly home for Christmas</a>
+            <p class="sum">Global travellers are undeterred by airlines’ higher prices, but travel through Gulf hubs is likely to remain subdued</p>
+            
+            
+          </li>
+          
+        </ol>
+      </section>
+      
+      <section>
+        <h3><i class="src-ECO">ECO</i>The Economist<small>6건</small></h3>
+        <ol>
+          
+          <li id="ECO-0d15da" data-tags="">
+            <div class="meta"><span class="t">12/21 00:56</span><span>Finance &amp; economics</span></div>
+            
+            <a class="kt" href="https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026" target="_blank" rel="noopener">Which economy did best in 2026?</a>
+            <p class="sum">Our coveted gong considers GDP, stock-market returns, inflation and jobs</p>
+            
+            
+          </li>
+          
+          <li id="ECO-c2d96d" data-tags="">
+            <div class="meta"><span class="t">12/18 00:02</span><span>Leaders</span></div>
+            
+            <a class="kt" href="https://www.economist.com/leaders/2026/12/17/dog-owners-want-to-ban-fireworks-maybe-its-time-to-ban-dogs" target="_blank" rel="noopener">Dog owners want to ban fireworks. Maybe it’s time to ban dogs?</a>
+            <p class="sum">Animal-lovers demand a crackdown on things that cause noise, mess and injury. Very well</p>
+            
+            
+          </li>
+          
+          <li id="ECO-9196ed" data-tags="">
+            <div class="meta"><span class="t">12/18 00:02</span><span>Leaders</span></div>
+            
+            <a class="kt" href="https://www.economist.com/leaders/2026/12/17/donald-trumps-schools-scheme-involves-lots-of-cash-little-thought" target="_blank" rel="noopener">Donald Trump’s schools scheme involves lots of cash, little thought</a>
+            <p class="sum">Better-designed school choice might actually work</p>
+            
+            
+          </li>
+          
+          <li id="ECO-f8a86e" data-tags="">
+            <div class="meta"><span class="t">12/18 00:02</span><span>Leaders</span></div>
+            
+            <a class="kt" href="https://www.economist.com/leaders/2026/12/17/a-rare-chance-to-rescue-haiti-from-rule-by-gangsters" target="_blank" rel="noopener">A rare chance to rescue Haiti from rule by gangsters</a>
+            <p class="sum">The country—and its backers—must seize it</p>
+            
+            
+          </li>
+          
+          <li id="ECO-4469a9" data-tags="">
+            <div class="meta"><span class="t">12/18 00:02</span><span>Business</span></div>
+            
+            <a class="kt" href="https://www.economist.com/business/2026/12/17/the-ultimate-team-bonding-disaster" target="_blank" rel="noopener">The ultimate team-bonding disaster</a>
+            <p class="sum">An independent report into a series of unfortunate incidents</p>
+            
+            
+          </li>
+          
+          <li id="ECO-93c0bd" data-tags="">
+            <div class="meta"><span class="t">12/18 00:02</span><span>Business</span></div>
+            
+            <a class="kt" href="https://www.economist.com/business/2026/12/17/lindt-needs-a-new-boss-and-a-new-board" target="_blank" rel="noopener">Lindt needs a new boss and a new board</a>
+            <p class="sum">At the Swiss chocolatier, Christmas cheer is in short supply</p>
+            
+            
+          </li>
+          
+        </ol>
+      </section>
+      
+    </div>
+  </section>
+
+
+  
+  <section class="panel span-12" id="bell">
+    <header><span class="fn">TB</span>더벨 최근 3일 헤드라인<small>106건 · 구글 뉴스 색인 기준 · 유료 기사는 제목만</small></header>
+    <div class="filters bfilters" role="toolbar" aria-label="더벨 분류 필터">
+      <button type="button" aria-pressed="true" data-cat="">전체</button>
+      <button type="button" aria-pressed="false" data-cat="__deal">딜만</button>
+      <button type="button" aria-pressed="false" data-cat="IPO">IPO</button><button type="button" aria-pressed="false" data-cat="M&amp;A">M&amp;A</button><button type="button" aria-pressed="false" data-cat="PE·VC">PE·VC</button><button type="button" aria-pressed="false" data-cat="메자닌">메자닌</button><button type="button" aria-pressed="false" data-cat="인사·지배구조">인사·지배구조</button><button type="button" aria-pressed="false" data-cat="지분투자">지분투자</button><button type="button" aria-pressed="false" data-cat="기타">기타</button>
+    </div>
+    <div class="bell">
+      
+      <section>
+        <h3>12/21 (월)<small>10건</small></h3>
+        <ol>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">09:52</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RX3pXeDFyQ3hTWDN3R1dvaE9zc045M1FTOXg1elF0MzF5akNldXNGY19MVTVVQl9TMlpENkRpdDdfN0pMcWFmZWEwcDY2OVY4bDJycWFtcGxtQ3pBNE5Od0d1NUhTOV9o0gFuQVVfeXFMTWZGcHUtZk85bUxwZmJ1a0dvRUxoV3Y0dUJBamdqblhFS0gyUklQejh6WmF6T1B0X21zbzE2SEppd3FBM0lxSERmaWsyaHRHM3g2ZmRaMGNhYTdybnR4M1ZibVB3V3laRXJSeXI0VEE?oc=5" target="_blank" rel="noopener">FSN 자회사 애드쿠아, 웹어워드코리아 2026 2개 부문 대상</a>
+              <span class="free">무료</span>
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">09:38</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1MG56cl9zaUhramJubFczYzh0NkF5Tm5seV9QRF9GMzNDdTJSVmF1NkN6bTIwZWFoa2V6T0ZiamRvV0tyc1h1dGJrMzNyaHZMc1hhb0Y4MklXN205eVlvUWNBT2ptWksw0gFuQVVfeXFMTnZOdDFubS0yUlAyeWZDS19qNHBYR2FBWVRweHFpR1J5U1RGcm9fLVRmOG1tS3pIYi1nMm1pZGk1SUplalN5ZlZwQTBWTWhSOU04bDRkUHZLeXdTcWJDbUx0S1BUQTl1LW1VYmpkbmc?oc=5" target="_blank" rel="noopener">링크프라이스, &#39;네이버 파트너 어워즈&#39; 3개 항목 수상</a>
+              <span class="free">무료</span>
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">09:36</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwOXgxLW85cGdkeTh1TlhlMF9OWkV2QTNwME13X1hkVjNybHhid0dMT1hkcGNmcV9VWkVrejlOTkZDZ052QkZCalViS1liQkZKNFBOM0ZpbkYxT1ltWU04ZWFYQlpxSm140gFuQVVfeXFMTzFiOGZlSzVIT0RJQlh3ZHhjTENJN2owSDBOaHdBRjBqaWo2aUhReGtWU081czFuZ1Rwd1d5cEl3UWxvdTFmY0tUd1lhWEluVHRicW11dU1jUl9pMVd1QTM1UDBQMXUtajllMU5wbkE?oc=5" target="_blank" rel="noopener">바이오솔루션, &#39;카티로이드&#39; 미국 FDA 임상 1·2상 IND 신청</a>
+              <span class="free">무료</span>
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="PE·VC" data-deal="1">
+            <span class="t num">07:59</span>
+            <span class="cat">PE·VC</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWVhZQXFLdEdnb2RyZkFMQTJ4Rm5Zc2hLM3lwOVVBYVFsa3FfOXFwbFd2cDd0RjFwSEV0WnlxNGtZZjlkdlJaLXdZdGlNTkJiR2lSejhvcWlUbGhnNlRMN25aazRHRHNUODlfTFEzY1N3SnNWc2FuT1dETnFoWlBOM3F1Y09adkxGUTZ3?oc=5" target="_blank" rel="noopener">[VC 인사 풍향계] SBVA, 정지우 부사장 승진…복귀 3년 만에 두 차례 승진</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">07:58</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdlk0ZUdaMDk4QVpVV2hvM1lRaTFYSkE0czRRcUdCXzItVXhqQURVR3d0Z013VXBRUjMtVGZFVGY4dGk3RkRsU3Y5T0ctU19sMG9tTGFTWDRvSTM3LUpUcUw0UUVLY0JhMkZWU2R6eUFfY0YwMjZmaFNENnVyYXdTUU9adFo0Ulo3THlR?oc=5" target="_blank" rel="noopener">&#39;연임&#39; 김태한 경남은행장, 원뱅크 추진 중임 맡았다</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">07:18</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMib0FVX3lxTE55V1IxYzgtb1lUVEJhMmY5X05tVHRhREFtU201VnZNN1BmRHZsanM1SU5ZdURwckJBb3dpbkpCRFNqelM3MlUzZTNDeEZMaF9meDFwMldtX3pVcE45dmhlcFRMaEJvakxIYkhHX1JOZw?oc=5" target="_blank" rel="noopener">thebell launcher - 더벨</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">07:11</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVm9keEE5cVJjY3hXU0hhMVNyT1RVTGY1RmdGd19CN3hHbFFBckRnUkw2alRjbUpydWRvNzQ3S21wYVI2NGdSdTV2bGJTN0dvRThQdXpLNHlYX25lTzk1NkdMSlRwWFNmU0FnN2pZeDlTMVRHYUluZERYZGNtWnhxa0FtWkxHblc5Q0VB?oc=5" target="_blank" rel="noopener">주요 기업 IR 일정(12.21~12.24)</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="PE·VC" data-deal="1">
+            <span class="t num">07:11</span>
+            <span class="cat">PE·VC</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR3NvaGlTWnlGQnBlZm5jb0NKQW10bW9sc09ObmoxYkc0aDF4YkZNc1Y4blFVSDRjQzVwZ2dfSTB6cEF1dW1oR3U2aGdSc21HUUtUbW52azVodS0wclZHdldxWG5XN0ExTTVaQTRpSkJVcEt4dXBVV0I4V085bG0xZW5lWkRCMzJYU3NF?oc=5" target="_blank" rel="noopener">[Weekly Brief] 대전 D-도약 펀드 접수 마감…IBK 혁신펀드 1500억 GP 모집</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">07:10</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc2R1S0YzcjQ4aTlIOWh3Y0FuZEVLSW9xRHNDRWYyNm95MUdpckdhRWNkSlR1M1V4MnhySUlxRURPb2hZS2pGQktBTEpaTjBxUjJIWWdMWlFEVWVJank0X2E2WTdKZGNzY3V0TGE4TlFkYmVDejVBYURhcGc0LWlUcFltZ0RVYmVhenpV?oc=5" target="_blank" rel="noopener">[AI Sanction Radar] 한미회담서 거론된 SK하이닉스 59조 투자, 확정된 건 5조</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="M&amp;A" data-deal="1">
+            <span class="t num">07:09</span>
+            <span class="cat">M&amp;A</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY1ZMaHU5TDByR2dkS2o5dDFtRkVhcjdIdlBucE9Dc0tqV29fekVGWGd5SjJTZ0ZrVTNRSDBPNm4yTmxERjUyLThsM01md1VMR0xOSzZnWmFESGdWMjhjZWFjMDBKeHNGMmVWQ2VCUHZsT0dzOHNPQk45WGR5N3R4YUs2SHhhVnVLcFZv?oc=5" target="_blank" rel="noopener">[Weekly Brief] 테일러메이드 매각 완주 촉각…유수홀딩스 공개매수 향방 주목</a>
+              
+              
+              
+            </div>
+          </li>
+          
+        </ol>
+      </section>
+      
+      <section>
+        <h3>12/20 (일)<small>6건</small></h3>
+        <ol>
+          
+          <li data-cat="PE·VC" data-deal="1">
+            <span class="t num">17:25</span>
+            <span class="cat">PE·VC</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNk5Rb3pTSjFyTU5kcHZiaGZ5OHBRU0RBTk9HMFRRNG5DcjZKcThuWXg0RU1Ib2lQZW9sblNndmFkT0w5bHd4VldUaTl4ekcyT0duTUhOVXhnZExyaUdndC1sYUNaYVlLSFlZUll3S1ZYdk1EaG1tRXM2Q2dXOHhTLS1XOWNNanc2?oc=5" target="_blank" rel="noopener">[LP Radar] NH벤처투자, 첫 민간모펀드 출자 GP 3곳 선정</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">17:02</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOG5keTU4VElZaDIxZU1sY3hCdnkyX2hmRWhWOFpZQWRVOWE5NVNDVk5GX3dqR3ptRHVFV0xuVzN0LTdTX1hOTk5pM3lVVl9ZM2Q1YWZOX3hkMHlGTnhCd25qRzFkaVBhQk1ZN1ZXM3NfbmJ5Z0FyQXM4SXhsWDNJRUlJQ2JLV0xn?oc=5" target="_blank" rel="noopener">[News Briefing] 페루서 닻 올렸다...HD현대, &#39;방산 매출 7조&#39; 구상 본격화</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">15:19</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE5BVjdBOG5yTU1FY1R0ZDdnQW9IWVFDdEtFa3VxYldYcHExVGt5ZXJfZWl4ZTlMSTlNclIwWTFWaXRuSmFXX3JRZEdVVnlZQjBIajR4VWtSZlExS0kwejgyeU1IeXlFOU90RFZOdk5YSWM5M0NMemN6Skh3Vktfdw?oc=5" target="_blank" rel="noopener">[News Briefing] SK넥실리스, 유럽 동박 특허침해 소송 승소</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="인사·지배구조" data-deal="">
+            <span class="t num">13:35</span>
+            <span class="cat">인사·지배구조</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTRNdnJCcE45Ynd1elZxeTREek5VUFFXWUxia1dHd3ZKRFM1dDVwRkcxRC04WDlCT243bEZyMXdfT3g2STVicDl5LThqcGtNUWFtMjNmY3RCMFRRNWN5VVJnM21raThKRmJEdHVwT2lrTjh0SExhREdZRFVieUFaejhhTnljVU9YYUEw?oc=5" target="_blank" rel="noopener"><span class="col">[thebell briefing]</span> TPG, 카카오모빌리티 C레벨 인사 동의권까지 쥐었다</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">11:51</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yWjFVZ1pQWGgxblBDX1lZRmFuVU5GU09FZWE3ZnZkWVRfN2NTU3hjSE9hTGxmbnNMTGFzdkdXTWNyTm9BY056Tm5wNy1LVm5VUThoT1ZINHVWS3NPYWVpSlJ5SGZDdw?oc=5" target="_blank" rel="noopener">calendar - 더벨</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">00:40</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR25lN1Q5RS1oc2xGcWdfN3A3RFdTcVpSRElvUFlqUE9jV0VSY1pGY25kdG5Hd0V2ODZQQ29wRnplNm4yNGFKR0E2SXJWWlJSdzB5ZDV2VHN4czA1ejBHWWFMdTdpbGJMR1ZQcWV5WjdIbnkycEZneWhGclFRNWJxOWNUYS13VFJJcWRV?oc=5" target="_blank" rel="noopener">추천위는 미설치 - 더벨</a>
+              
+              
+              
+            </div>
+          </li>
+          
+        </ol>
+      </section>
+      
+      <section>
+        <h3>12/19 (토)<small>10건</small></h3>
+        <ol>
+          
+          <li data-cat="인사·지배구조" data-deal="">
+            <span class="t num">09:32</span>
+            <span class="cat">인사·지배구조</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZUQ4aktSMVdhb0Q2NUhFRXpHZ1pMamhRajh3RWduYTA1cG5lWDR3OTV2Vl9YRUVWc1hReTFIdTZUTkltaHFvWGd4dmtYYmI3RmFzVzRPZTltYVlrNzlPSXVSYmNsMndMVW9ZVmthTHV4OVhxZDlpVDExbXMxOFBvc2stLUxLVnYyU1VR?oc=5" target="_blank" rel="noopener">하이브, 이사회 연15회 - 더벨</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">05:58</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE5LYjNSOTgyQjRmZmJfN2txdFNyQWxvcXlZWHdIYkFWdGprbk12RGFvM19rSVdNbk9VRW1sbUVGdG1xdkNvLUdxTzNXa2F1N3Jyam5sbmU4ZzhYaUxqQ3hZbFZxallBeFRoaGVUZ2J5blZtcG5DSjlCdy11NkdQUQ?oc=5" target="_blank" rel="noopener">home industry 건설부동산 - 더벨</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">04:03</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1QZUYzc011NWp0Tk9xbFlvNDV6R2pjeTNqeDBTTTA0V2ZIdmNuRlk0MXl3V3ZTQ1hZVTA3eXNTXzRjN3VGVHVRazJORDdyNTJPS3JFN0ZvVnBSel9qNGlDMnNHZDY3azNqU2ow?oc=5" target="_blank" rel="noopener">report feeder - 더벨</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">03:04</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ1FZT0dzOWZXMlFpbVktbzA5bUxmdzNvNGNXc01WX2FRXzZnVXZNdVBlNUhVZmdsNXI3Mk1aM2M4ejNuOHFQTU53LVFsdXBOMk13OXdWYmpTeTlYaU5HcGNtTXJ6TEFmamFzMGlmMGFweTQxR1Q3eFktOG1acU91cjQ1eXhHckJ2WlNn?oc=5" target="_blank" rel="noopener">home industry 헬스바이오 - 더벨</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">02:13</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN3RLVkptVlhOX0dsdXUzVUZQNmR2bXFtbTYxOXRCQjBQLTJUdVhrWGZuWWRuNXBpV2s0VEltdFNxVmlyVlBvbVVIWmxCQnowQXlVaVJxUXh2RWU1ZDdYNGZzdGpUSUF2VmZDVy00UFU4V2xFMlJlTjBMYXRDbFhrNU52TUxhYW5LNmp3?oc=5" target="_blank" rel="noopener">경영성과 눈에 띈 유일로보틱스, 보드 개선 &#39;숙제&#39; - 더벨</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">01:49</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE5fS3RiaUk4S05DUzg4elFUWWN2TnNlVVB3OXh5UXBOU0pScUFuZjA3aHZPYmJ3TUdib0hKZjY5UU04akhGbXY5VGt4OHhlUzJvMkNQdU5NcUd4ZU5CSWpoX1JSZFN5UkhUc1VLYmg2cjREUTZXUzl0aWhveXNOdw?oc=5" target="_blank" rel="noopener">home industry 테크 - 더벨</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">01:24</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbkdHaE9oc0k0NHJtVEdJQkVnQnYzZEZhanNNMnNEVERhU09pV01LdkNfUGVvemRCaFNhMnd0UTlmYXR1aUZxS250QU5vdm5DUEp6SW56VUFIYXlIUjVPTURFeVhaaUVrM3ZYc3g4eEp1Umstb2dfWVRJRFM3UkwwVkVfYmtWcVZrYmow?oc=5" target="_blank" rel="noopener">초단기채 주목 - 더벨</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">01:24</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTFBXbTB2VWd1cWhLbGFjMWl4REQ4cGl2bC1UVERidHNNdzBIb3RSSHhYZ1p2cW9FWjBEN0s0N1o3S0tBaTJ3OHEwNWhYdmtpQmw1OFNHTWtWV0k2VHFOX25LRkJObXlZUFY4bm9Vb3JjcmI5TExydWRLUEZnSEZYQQ?oc=5" target="_blank" rel="noopener">home industry 에너지 - 더벨</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">01:13</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1JiRHFqU3ZKZXl2NkE1QUY5Qnl0YkRlYk54SzJDUWQ4SlF4aG1vTk1xd2R5bmExR1VGWVg3Y1VxUmdfT1lZejlRY1RIa1R6UUtHRnJ1TlE3aFZkaTUzVDNtYVlyaUd2Q05fQWRuY3lHYnR5T2NMVzRsSHQ4NE1DMmIwdnIyUzlYQkZN?oc=5" target="_blank" rel="noopener">home industry 제조 - 더벨</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">00:15</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSktVTllwYlRjaTZVZmltNnBRUzFBUHRQQ1k0Q2VMQmhxNm9hV2x1NlFwYTBMZ1F0ZzdoZE4xSnhrYlhFejl6ZlYzVVZIczJoZnI3TkZsSVVxZlU3NksxZGJ5MlRTVHliNmM3YV9uYTBKOGhBTWNBVzZ2cDRyRVRuYlRFNUg1Yy1CREx3?oc=5" target="_blank" rel="noopener">home invest 자산운용 - 더벨</a>
+              
+              
+              
+            </div>
+          </li>
+          
+        </ol>
+      </section>
+      
+      <section>
+        <h3>12/18 (금)<small>80건</small></h3>
+        <ol>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">19:11</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMie0FVX3lxTE92TU1tenRCUmF4UlRkMG1UdnFMR2ZaZDJQTzR4U3VrVnFEQ1phRHNzUllXaVduYkE2TmxTdmk5M3hoWHFlQUJJcElaRlREckM0ZEpXbGRienZpb3pZcXlXSXBrdUs1Yl9BNURGWmg5Q09jOVIyUHp2UEE0WQ?oc=5" target="_blank" rel="noopener">홈플러스 노리는 더와이즈, 우미건설과 손잡나</a>
+              <span class="free">무료</span>
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">19:11</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1jc3FjV2R5aXpRcDUyZ1BDeVl3WEp0UUptakQ5aW5fekljeDZ2NVJ1ZE44dFNEWXpKdGZPcnU0TGJGMUNnRzBSVkZvVUlqR0FST2Jvazl3emNyRGpSb3pnZWtQS2tLd29MLXZheXd0VTlDMUdLQVgtZ29KMHVQUQ?oc=5" target="_blank" rel="noopener">[News Briefing] 홈플러스 노리는 더와이즈, 우미건설과 손잡나</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">18:57</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMie0FVX3lxTE9POTNCZG1NZFBVNmJ3bnNJUi13cUlWbUVDUDYwOUxVbDlGT1BHSGJmRzlhSVRLZDB1alFhN3hRMURDNm56aFg1SUQ5amNwZWE5Sks2aXlKbnkxRlVkWVpuTDBvZUhUdGhuWGtsb1pYaEdfNlFmdUdybkc1TQ?oc=5" target="_blank" rel="noopener">&#39;연임&#39; 정진완 우리은행장, 영업 확대 승부수</a>
+              <span class="free">무료</span>
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">18:48</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd0k1YXhmRTl4d1BIXzR4S3dveTVGN0RTZHgwLV9YcV9oZk9qN2xzcmpWVGo0cExMX3g5UHBRZ3FaNWZDYk8xUVJTUDYzeldNeW50S2lxYmVMY2hqZklZX1cyclVHNFRXQzV0NllDVUVha2ZxQlE1OFpwcHlDN25hTlBNdlB6Vzdy?oc=5" target="_blank" rel="noopener">[사이버 침해 사고 모니터] 다우기술, 사방넷 API 뚫렸다…27억 보안투자 시험대</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">18:46</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMie0FVX3lxTE82Q2NrYUVsZDAxOXdac2JBRF9SQ1VSUm41M05aQXEtN3gxMnZBNVYyQklJd2ZIY28yMzZPR0YyclBQQ08wdGtRTGtVMjlQM1FfdGd1V0JZY3BzLU5qU1ZLWWFkZldxSWxqbkY5ZTBaX2JMZEwzbEJKOEwybw?oc=5" target="_blank" rel="noopener">SK스퀘어, 물류 자회사도 정리 &#39;리밸런싱 막바지&#39;</a>
+              <span class="free">무료</span>
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="인사·지배구조" data-deal="">
+            <span class="t num">18:44</span>
+            <span class="cat">인사·지배구조</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcHBkZTZyRnk3LUtZOWhCaEUxRnFPWC11MXpVRE5HRjZUWFBxc0QySU14a3Azd0I2YVZwTE9FTHJlMkozdWs1NWVjY0tTbXRTd1dqU0xDLU1xTFhsd1RIbkFyY0g0allvbVhhTElmaG1YQ1VtTlJmcGJwVjRSQW40NHpNa3hEOU9ETENN?oc=5" target="_blank" rel="noopener">[우리금융 인사 풍향계] 임종룡 회장, 내년 &#39;전략·정보보호·포용금융&#39; 방점</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">18:34</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE42eUpHSUEtM0l1MHg3YWdRRGlsX3B1M3N3T3J6ZF9tUnRLNzByZWVMbU4yUExuLTltLXJSVGxEbXNUMlY1YjE2TkhINkJ1czAwd3JSTENVVlVDMEdXNmRWUlI4d1FwLTR2M0ZaZktpSTY3Vk9IbE11R0loQzlrdw?oc=5" target="_blank" rel="noopener">신한금융, LIG D&amp;A와 깊어진 인연…5000억 영구채 수임</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">18:31</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TdDZYa2VON1JYM2xGVmVFcTdRdkhoSnQwWHk2X1F4aFZSeWk2akF5cW9OdUk2LXZMcFlLamQ0aWE5MTV1eW9aV2l2eGhYUTAybHVNNzhFT2JyVllJcW1LVEt3TzlISHVh0gFuQVVfeXFMT2tEQXAtZ3RlTWxTMUFmb3NVR2hWdWpDSjRfY1FXcHR2V0pGZnJwWXpkcUxjazRYT1k1Zk5TZ1YySm00dU9sZUV4ZjdlSUJTRVkxNllJdC0xRXVqcGRLakhkcUxFZzZMMWd0aGxRTkE?oc=5" target="_blank" rel="noopener">이나인페이, 3분기 누적 매출 563억</a>
+              <span class="free">무료</span>
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">18:17</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiigFBVV95cUxOeURZNWptMXRjUDNqRWlwSVVyTTM5RElBclFqX1kwOE9kaDBqaWp1VkdlekxKc29pZnV6V3BsZlF6V3VCdW11dDI1STFoN1RicURPU0VHVkJSVnRrejVielg3N1pVeHJleDdkd2lzbFdTVlNvMHE3WXFnYkJUOXVKQTRDY2dwTmcxc3c?oc=5" target="_blank" rel="noopener">[i-point] 이나인페이, 3분기 누적 매출 563억</a>
+              <span class="free">무료</span>
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="지분투자" data-deal="1">
+            <span class="t num">18:10</span>
+            <span class="cat">지분투자</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxObDBBanNQWnFRZUczMlhvWUgxN3VXR0dlQ2VoN1dFNmVBQTBrSXBsdThpSFZkMThmV0hSS0tfUDZENlZWVGgzTWVVTkNDMWNFWXRpc1hial8ydkYySGtOQU9LOGJWamxja09ZSERhdnlOUGh6RG5jV1ctRnVtYlhzczN6ZmhpWjlD?oc=5" target="_blank" rel="noopener">[바이다 IPO] 상장예비심사 통과…프리IPO 몸값이 공모가 지표</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="IPO" data-deal="1">
+            <span class="t num">17:45</span>
+            <span class="cat">IPO</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSlIxU0htdVFQMC1SQkozX3RqRmczbktFcWtKbzEzQVRFcWJYNEZuQmRnY1hHRmotZ1g2aWkwUHhiSVM2NEUtWUVhQ3pCbXYzSmhlZk94TnRFMDI2dXVZYnZxenJ5ODlqTzdNUWR2bkdNS3d3WnkyeVJNVUF2VWJaZFhWSTdLQWhJ?oc=5" target="_blank" rel="noopener">&#39;58년 업력&#39; 한국케이밸브, 코스닥 일반상장 추진</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">17:45</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVXc2YVU4VWpBbHQxUVZPSnVzMER5a2pXeUZoZURHWnFxd2NvcnQ5cWJCdkNDR05heGtWTHRrUGNZdHU1TkNzOWxnOUFuckZQSFdoVnY5WVpvMHlta3RTcnktR1N1ZnBaUG1Yd3pCcDd2OXZqbk81eVlsR09iM2R4Qk1tblR4QmUxU1pz?oc=5" target="_blank" rel="noopener">안건 공시 강점 - 더벨</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">17:44</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSWdadV9PaFhhWUlQSDRGS1lfdkpMZnpZV0ZoUnNQaENoa0xySVNMbWM1OTZMOUZEQmp2OUQyVVM5ZklUMmFYRUMtZGpIWmUyN3pnSU1ZdTdZUU5LbHM4STBMU1p6QVFWYzNSZDBueE4wbDRNazNZdEpYX09HcjBiVVhHSldueUJt?oc=5" target="_blank" rel="noopener">[농·수협 금융, 관치 딜레마] 차기 수장 인선, &#39;현역 당국자&#39; 등판에 갈등 수면 위로</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">17:32</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZeXFqQmhJb2xhQ0pQUHlQZXJPWXFfbFZKUHlueTktOHl2SDVLOUpPLWxWcWpCeXdqMlY2QWwwZXg2NVlxV3dVemc1MjJsNUlCQ1k4S2xiVDUtQmNlRk9UaXRzUG9qYXJOQkh3bU5mZDl5bldhMndudjM1VVdXZw?oc=5" target="_blank" rel="noopener">[Market Watch] AI DC 투자 열기 속 커지는 신중론</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">17:20</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcjlKZzVGVUJSUmhwNzNUTE90VEdFZ0JQZnMtb0NNdHNZbjZBWVFCTEZlX3dKM0lHUzJqckRQV1J6dGVPSVA4dWZEeURZUmtQTjBNTTRuSG9HdTljelY3NHpKSHE0NUp2bkFUcms1ZU54Z1lIQU9MT0ZYTVpWd2xDWGxoa1VmR3hh?oc=5" target="_blank" rel="noopener">[자본시장 패러다임 전환] 주가 누르기 방지법 탄력…상속세 잣대 &#39;순자산&#39;</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">17:10</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMie0FVX3lxTE03ZFhRSEdzeV83Tno1NVpzdjZwU1dlaGdLeUxoNno3VUNIOG9kS0tpY3lHYW95M3NuNjloR1BkdFRhMGZBYVo2TGlYcWFTODZDZ3BIRTVzS0o5U1ZFLVFsbzFDQnBqV3ZnbjloejBHZDdrZDNOOFFaZ3AtQQ?oc=5" target="_blank" rel="noopener">원익그룹, DDI 첫 양산 발판 &#39;팹리스 통합&#39; 재추진</a>
+              <span class="free">무료</span>
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">17:00</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNFQxUFBFbW1kUjlBSmdSTUNoTFFobjJJbFRSejVJOU5oQ0lGbkVnNTl3TVV6MExvMlZHaC13eW5BRHdfMXdxT2Qxd1hqbFRIT1kxUmlubzlGTTRxaFlsSVkwNU04RUV3OEVaTzIxUnI2TGMtYmM2Q1JlNmVHZHduZDFVMjkwQUlpNnA4?oc=5" target="_blank" rel="noopener"><span class="col">[thebell interview]</span> 엔라이튼 이영호 &#34;발전왕 데이터로 전력거래 확대&#34;</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">17:00</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRHBab1BHMW1EUXRSRGhOTFZ2VFNpQUJPdVFKNGY0bzNURkVGUm1IbjBlX3pONmZBM0J4Z2k0M3E1SF92aWdJZk8yRHBMM05VUlV2cTZNYVRZVW8xcFA0X2laaWtpR3ZGcjF2NnIzeU5HTWlUeV9KblJrSWh5ZVNXSmRLNHY0MlVFeUhF?oc=5" target="_blank" rel="noopener">대동기어, 모회사 회생 신청에 430억 만기 당겨졌다</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">17:00</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSTlJNm82VXR6OHQ0Q2U3U19na1JFNkcxZjk5dzJfTGVKOWxGZ3dyRXl0OHVQeDMtNFNTMlRrbnV1WkNTVl9RSjJYT2ZZdjloQjJIeG1sOWtTbUZlc1pyYjByak9LV2hleFpyQjllVVV3T0tueUhEcEc0V1hKZ2pULWlsZzVteEljbHQ0?oc=5" target="_blank" rel="noopener">리딩자산운용 1호 리츠…내년 3월 차환 첫 시험대</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="인사·지배구조" data-deal="">
+            <span class="t num">17:00</span>
+            <span class="cat">인사·지배구조</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdjBiZ1NDR21BV0JfRG9YZEo5ZDVVV0dncFpsM3JNcjVaUHNOczJoRnBKT1M0VDhLMDFYRk91NU1UX0hTMkJCQkJSWUtBcmV4YmN4dl9RaXMxaG5rSklETl81QTZxZjVGVThDYTQxNGhITzZXVHdfRlpVQXp2bjlreGtEQ0VCV3RGbC1F?oc=5" target="_blank" rel="noopener">[오스코텍 거버넌스 재편] 달라진 임시주총 셈법…법원 통한 의장 선임 관건</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="M&amp;A" data-deal="1">
+            <span class="t num">16:30</span>
+            <span class="cat">M&amp;A</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE9oVWJIY3NzXzJLU3lLVkE1c19zM28ybFFKazIwOElicXdtX2JsVThBa0RQT2t1UmF0N09hcWNldHBiUnVrYXlGR3M4QTZoS3hwQUZEZUZ4ejRsdzFLMVN0UWtYMDkwWEFBMzNSZGtmS3pXd2NjMXU5MlpObjJmdw?oc=5" target="_blank" rel="noopener">[현대모비스 램프사업 매각] 주식 수 4% 줄어든다…기존주주 지분율 &#39;업&#39;</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">16:30</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTFBKRC1uRVpaYV9zbkRFR2hqNk00UnhYZnBDVE9PVWR2LWlCTnpxTGRuRFN4dTA2LUdkSml0RTdoZDhndmxUeFd4M2tVZTk2QUtxVlVkTmRUOEQ3YklzdksyTmxpVHNwNWU5SXBOeEYxSEJ0RG1iN2dZa21wZ3ZwUQ?oc=5" target="_blank" rel="noopener">[2027 HD현대 프리뷰] 정기선의 &#39;100조 로드맵&#39;, 디지털 전환·해외 확장 &#39;본궤도&#39;</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">16:13</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE03eDQ0V3hoenM3X216UEREVXcxSGN6THh3NXl0MjFlRTJHSU01TVB2YTNtNTJyb0hNT1pWNjdtR3RITTJTNTlsMzlDQVN0SVVIQ0I1YV9aNEJHVVJGODAwSU9fM0FtN2hFb0RnX0tZbGRUbUFjTGlORVFDb0FaUQ?oc=5" target="_blank" rel="noopener">[News Briefing] 공소청, 방시혁 하이브 의장 곧 소환…최종 처분 해 넘길 듯</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="인사·지배구조" data-deal="">
+            <span class="t num">16:12</span>
+            <span class="cat">인사·지배구조</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTFBUWHRZYkRLcmtSVUF3Sl90WjY2aFpqUXdfb01DSnJ3SmdRYVpKandYeURkNFRhNGNjdml0d1FlNjJTaU1XdzkzaXlOVXN2bGhFODdEd0RvR1UxbGh6MnU2V0pSRkxaMEJPVzV5VjZUaERqQVF4V0dmcF9RQWJkUQ?oc=5" target="_blank" rel="noopener">[김택진의 엔씨, 다시 단독 경영] 20년 이사회 동행 끝낸 박병무, 사내이사 구성 변화 주목</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">15:50</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMie0FVX3lxTE1xUGY2NFdqZHh5MHFUcFJqTnhjR09mREtGZXQ3T1NyQXB3R2k4TnR0a2tLVHVtXzZOTlotUXhIaGtGMTgtYk0wUGlSSk5PZGNQLTlvSTJNcVV6cmlieVE1VVRnX1VnS25xYUFyTnZiREtFc2xod2FiMEJVOA?oc=5" target="_blank" rel="noopener">SC제일은행, 자산관리 역량으로 고객 기반 확장</a>
+              <span class="free">무료</span>
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">15:20</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTFBwMWZsUzc2dmRDME41Ry1LZzlZcURadl83UV90VVNoTmoyNjNHV2lEVDh3SG5lQ25fNG8zM1JnNi1PQjlwVTN5bklYSnZLZnVqSVN5cmdjaEYzcWVrVlJVZUkzNjN6X2tsT2dwQ3FxcVViREppbDdEUUdqVEtrdw?oc=5" target="_blank" rel="noopener">[카카오 스테이블코인 로드맵] 클레이튼의 교훈, 두번째 블록체인 승부수</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="M&amp;A" data-deal="1">
+            <span class="t num">15:05</span>
+            <span class="cat">M&amp;A</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMie0FVX3lxTFBIQVh2aGhMY01mUWUwRFh0X2RIRndyNlNDN3hfSGFKZktjeWxKR1NtUE1MV0tjVWVidERod3kzOVNxc25HUDM5S3NKWUtRcy0tQ2t3c0Y3UkVXMGFVaVM3YWlqeTJ1R0tsWUxMY25IQkh6LXA4eFhRSHRpMA?oc=5" target="_blank" rel="noopener">베일 드러낸 테일러메이드 美 인수단…남은 변수는 종결 시한</a>
+              <span class="free">무료</span>
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">14:53</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMie0FVX3lxTFBjeTdWVnRpY0xPMUR6OTlGV3NxVERSVnAyM3VVa3ozSWduODl1QXlqU085bmpuREJIRUJXSmhlM002YVExOW5FY2lMN1BoSUFYeWtDdGZTLUhBbng2OWN3VVJVbjZUZEFGTTkycUJZS0RzNUgzRkgzdC1KNA?oc=5" target="_blank" rel="noopener">SK하이닉스, 청주 P&amp;T6 조기 가동…HBM4 생산 확대</a>
+              <span class="free">무료</span>
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">14:47</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1YUWgzakhuSTBXT0owOWdva0lYNGRtZ0NXNlJpYUNmUWtIZWVOZjIyUUVoak1aU0k4UVRuMXBDUk5pTjJwRWxVQ1hSNXB5LTNtc0l1Rk1kUXZIWkdLTU8yVmVoX3I3UGtWMkJiTG9rTHV2ZW5mWW8tX2J1alNQUQ?oc=5" target="_blank" rel="noopener">[김택진의 엔씨, 다시 단독 경영] 매출 3조 시대 앞두고 경영 의사결정 일원화 &#39;다시 성장&#39;</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">14:43</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE45SFhrQm1hTUZ0bG1CdlItQ3hNSXVLR1RsbXlJc2Y5V1ZWVUtkRkhCNEp3YzNYS0dDbHJWM3dxdkZwVTJJYUNxN2ljRmJORnZTNm9aOHFmaWdLWmM0ZklraTlYem1QTXdXOTFGcTE4VmtjTENCc1dISHpkZXJfQQ?oc=5" target="_blank" rel="noopener">[IB 풍향계] 코너스톤 설명 나선 미래에셋, 1호 주관사 겨냥</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="M&amp;A" data-deal="1">
+            <span class="t num">13:45</span>
+            <span class="cat">M&amp;A</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE9CbWx0Vkh6Rmtsck01b1JsU3dxNFFuMTNjWENSelJycUVYS0d3dFdjUlM5d0QyeXhJdXhNVEpLZ0NmOGcwWXNyeVg1ZU53NWNxaHNoLXhKR2FTQ3o1X294Sk1DOFlEQ213R2gyRVR1NVNMM2VJVmc2UEpnSjZqZw?oc=5" target="_blank" rel="noopener">[현대모비스 램프사업 매각] 6000억에 팔고 1.6조 되산다…명분·실리 따져보니</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">13:42</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS2Vpamk2SVoySTRNN3RXUkNTcjhYMVQ0NTVKazNhTk02WWZPckMzMEVwT0I4Zm16QUtUMWlSWk5KTnRmbzRZM1F3T0VYWGtoNDN2Vk5QLUFOeWRkc3VWc3MxRGl3cUx0QV92QXBJZGotM1FCd3NGa0RrU1Z5SDU3ZF82VHhSN28wTFEw?oc=5" target="_blank" rel="noopener">진격의 NH증권, 1등 KB증권과 점유율 대폭 축소 - 더벨</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="메자닌" data-deal="1">
+            <span class="t num">13:12</span>
+            <span class="cat">메자닌</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMie0FVX3lxTFBNM2Z1dmNSODVMSG94cGNNdnQ2ZmdaNW51bHY2ZTNGcFd1WnlhRGRORzhnTXpLclBfTEgzczNVQTRfeWRWblRTZVl6QklSbERmSVU5M21OcDljdTFfTGhGZGZCNEQwRDlZc2xyZkFzbFl1V0pNZTI4WnpsWQ?oc=5" target="_blank" rel="noopener">&#39;RNA 치료제 개발&#39; 알지노믹스, 500억 CB 발행 추진</a>
+              <span class="free">무료</span>
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">13:08</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE9wLUxOTVFEM1ljc2o2cGQ2WnVhSlBsdTNZb0ZWWjFEN0IzSDQ4c0NkV2d6dlpsWlU1SE5VVjROYjlSSHVhbUJJYXlaQWtnTEs4TktIVWtaMnB0WFVIdEdYRmpJRGpXR1hmX28zM2xSeERVaFotU3ZEd0xtRzVlZw?oc=5" target="_blank" rel="noopener">다우기술, 네이버클라우드 유치에 DC 투자비 30% 증액</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="IPO" data-deal="1">
+            <span class="t num">13:08</span>
+            <span class="cat">IPO</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMy1QSUhkUkNNSDhmaVZMWG9SWi1tNWNKLUhLZlBRYXJnWDYwMmE2T21RSUdxVjZTNEpLTWlXVkJRS1ZHdXZJS3hYWl9zSHpyQk04QzY4aENCdUdFSy1FLVdPdjUxdGhLLUx1Z1JIYUc3WUpZRDhCU0JxM2F3M2gxb1pqZEdxRXBM?oc=5" target="_blank" rel="noopener">[Market Watch] 딥테크 IPO 달라진 성적표…시장 한파에 실적 중요성 부각</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">13:02</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE9CUDl1M1Ewd2lYemhlQkF2N0U3bmpObml0Qkp3enRwSUdEaGMzdnNwRWxnOVhVWTBIZ2NHcFJHdE9vWTg1WDJkd2dIQkpqTzQxSFIzekMzRDI2aDJjbmZBRmlUNDZjOE5BSXlDNmU4NGtscWN3UXZiNFFkRjBPQQ?oc=5" target="_blank" rel="noopener">[2026 PE 애뉴얼 리포트] IMM PE, &#39;10년 보유&#39; 자산 정리…6호 펀딩 채비</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">13:02</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTm1ZTWprYllDbVl6bTVrTFhId1VHdTZ2eEdEUWlrRVlMQ2hLVHlOTEZFM0ZMd0dST3EyTnc2TXpjSThuYnk5Sm5jTWtuT2pTLUJBRnlkaHJ1dE41ai1WcVZwNm1Rbi1OeTI4bzNJcnpfR0dPa1lyZ29BMEpGQUFqQnZDZklUelp2?oc=5" target="_blank" rel="noopener">[게임사 주주환원 점검] 시프트업, 5500억 유동성 확보…환원보다 성장 투자 우선</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">12:14</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMGNidHJDb0hCeEpCN0VvWnNTMV8zOUhiTjg4eUM3NDRvWXpHRkxFNmRrWEFRMm1fQ3d5eDkyS1V1RUlfQ1VCby1kNjhfQmo0aC1NVzhJbnVXYjVCbGJDNWVBS2FScFlidW9fMkZ0YTU4c2FGVEJCb29pNjV3bVdwelE0YzJyNDdFUm9F?oc=5" target="_blank" rel="noopener">엔씨, 3년 만에 창업주 김택진 단독대표 체제로</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">11:28</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE9fQ3I5bWNnZDRuS3l0Q1dRa20xcUtPMWxSc1ZjRW8taDI5VXhkVkFxNmNDWFVZZHM2VUd1WFlhd1lOQVJTdDFTMjRJMFJidlpnVGxnaF85V0VYSXdvclJTMnR3LW10azQ3UENSNk5FbHRkTzhXLVpXeFVjaWV6dw?oc=5" target="_blank" rel="noopener">[보험사 자본확충 돋보기] 흥국화재, 최대주주 지원에도 기본자본 확충은 &#39;숙제&#39;</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">11:27</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTFB4RDNyXy04R3QxYVNpZlM1cEpsTm1HRkZuT2FrejJWM2wxT2dacWVjVmNqdlVTUFFCeXp4blVIMjFHVHo5ZnlqYjlEckpGMDI0amdRNC1oQ2pwOUpMek1vVlAtdEtWUWs0NDR2RUFpYlZibTF0Wk1EaGpMRVVVUQ?oc=5" target="_blank" rel="noopener">[K-주택 이정표 쓴 세경산업] 필리핀 기업 손잡고 현지 개발 거점 확장</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">11:23</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR0p6ZVAyMllmRWpjNnZ3Zjd3R3VoMlphMW91ZGFIdGYzQllpeUE3U2NsRTZaYVRtRElBMXBRYUpXN0gxOWJ1MjRZYkxoS2xGdEF2X2JCTzBuNlUwUUc2bXFKYVpWalFBSWNtb2dINk9TNU1HbTg1M3l4Ym5LTGRfZVdzLVJiTlNtNFlr?oc=5" target="_blank" rel="noopener">[K-주택 이정표 쓴 세경산업] 필리핀 서민 주택 &#39;새 지평&#39; 연다</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">11:23</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQXduWDZlTC1VQ090bWp5X2JlTWdkY194enF6Rldoek1JbkI4VHp5OVZ3MnlEM1FFSVMzYjFtSWs3Z2Z6NUUwSmJMXzYtZ2VYa1U0UVBUUGx6ekU5R3VCSFRtRFgwTC12QlkxT3dpb0RxRWRHVEZraHdWdUc0TkdQWGtJbmhTQ0p0MTNj?oc=5" target="_blank" rel="noopener">[캐시플로 모니터] 롯데칠성, 투자 줄여 버틴 한 해…4분기 흑자 관건</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">11:09</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN3N1TFctN1M5VDhSdmxBWUxlb1BtWGpfMUdNeVlpc2NIaHdhLURPOTdib1NZLUlraXAxZHFqM0pZcFBtSkxtNmlCR0ZodFRYa3F1LXBZYldDR05KUS1paFVVMGhDanpUV0ZiOGxjcFNXdm0zYzB6VmNlVzNtTGVPYXFyQ2dJN3ZFcTRN?oc=5" target="_blank" rel="noopener">&#39;F&amp;F 우선매수권 포기&#39; 테일러메이드, 센트로이드 회수 성적표는</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">10:46</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY1dDbmxIRXhLUGZfNUVrem1MSzhKUjBJVlRnLXZHOU9FcXc0b3RMeVVLUHE0Wmc1U2dmWTJFWXZoYndHSVFIOThVSnZXQzBKbF9rR19fWE9lUGdDaUlzY3RFNzR0MXY5RWNNSkl3aUUxRlBfTUloODhmVHozVUNVYmk5cTF3Y0RRX21B?oc=5" target="_blank" rel="noopener">[Deal Done] 프리미어, 한국펀드파트너스 품는다…PTA 재출자 불참</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">10:40</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE0yaHB2aWJBX3JHMFpTN1BWOHRyZ2M2aGdkSHhQZEM1RzNNbjk1TTdTc3Z5N0xrSVl0VWgxV2t2UzRrdVg4YndLQmloRE9EblpKX05BLUhPVFJtMF9nZGtyRDE2T0xQRk5nVkxOdjNuWjVPMjZ3N2xkaGR5MXJOdw?oc=5" target="_blank" rel="noopener">&#39;태석광학 2대주주&#39; 에이스톤벤처스, 멀티플 5배 넘본다</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">10:28</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XbjZOMTJsQmZ2eklGNXFVQ1BjUGZwX1JJRUdpRXpYYWRpVVhBUDJTQnQ1NUpJQWlUdjgtWENMTWo0RHJkbl9ZVkVaSnBfU3lDZWVsY3lRZW9Jak1oTlZxYnNySXRuLVBk0gFuQVVfeXFMTTJoRDV1TkZ2WEZncjkycUd5STJzWXd2anZzTC1QVjRnSFUzOURPWUdab3FTSHpSSEJ5QmcxREsyMFp4cXRYelZFRXZpdS1Beld0eVd2ekg0dEp1UVVGTFdnT3licGFSUFp3YUZLc2c?oc=5" target="_blank" rel="noopener">휴맥스모빌리티 하이파킹, 주차요금 &#39;교통카드 결제&#39; 추진</a>
+              <span class="free">무료</span>
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">10:27</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rbmhFLXVIWFRHWlNtY2FTS1RRNUFDajN6akJYLUZ2RkR3ZkVaZDZUdWJISlp4S1ZXNm5jd0d2b0p3aVgzczlUTXVVV2NmNjlLWVJkUlRUejI0THZEbUNEXzUzOGMwOUln0gFuQVVfeXFMUG5xODluX1I2UXhwMTJqM0JOdW42cHgzZ1J2U1VoMVlkMEdDQkVuMzRUQ3M0bHZmc1Rycm4yMmR4N2FfVEtQOWlRT1BrMnFMSTVLX3c1TUl1OHA3LVcydGU0NHBpZklCTlBmUWlQU3c?oc=5" target="_blank" rel="noopener">한패스, AI 해킹 대응 경과 공개 &#34;자금 피해 없었다&#34;</a>
+              <span class="free">무료</span>
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">10:19</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1WdFVlWWstMjRlTFc3LWtzSzBxMFBaaXB6Q0xBWjI0bUtQd1dBdmdIV1U4THJCZGlDRndEZXBuX0o0QmY2RzFlZHJ4Z2FKeUotdExaZ0c5UEF0SGl3MlQxeHRVb2kxZEIyZHNvZXhhNDAwbF9Lc2daZlV6LTlfdw?oc=5" target="_blank" rel="noopener">[i-point] 휴맥스모빌리티 하이파킹, 주차요금 &#39;교통카드 결제&#39; 추진</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">10:18</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiigFBVV95cUxNbGV6Um40TnBpSjNxYXlscC13czZGaFZQaVRXMW15NWZqWjU3NzNvd0tPaFpHbS1Ob2plQ2JLYVFsbk9TVlZBem8yLXU0ZnZtS1YtdkxiYlNYQ2pBUVJXOFp4OEJWMEZuU3F6c2VOYjllVVdxMXMxMDFLZVdZRm5nNnA1cDZVS0xBOWc?oc=5" target="_blank" rel="noopener">[i-point] 한패스, AI 해킹 대응 경과 공개 &#34;자금 피해 없었다&#34;</a>
+              <span class="free">무료</span>
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">10:17</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UNXpEeG1ta21YdldIcmZPek5VMVJUUkVCcG9oRnlObHdhSDVPWHZCRWwtYTVuZFNrc2tQTUZEc1RBVTI2ZkNfbXc1TDlLME02OTltSDdyak5EbWxXNU4xZkdnOWpHRVUw0gFuQVVfeXFMUHNqeWRmS3d4YlZvcmk3SVlHN05pVGJVR1lqWlhweFdzSmpMMkpyakMxVzNja0ZqcXhZOUhaUEJPVks0UGlwRlpjZUdGNFZGWTB5eEtabTlYMVRMc3p5Nm1YRE01dTRKc0ZkV2w5elE?oc=5" target="_blank" rel="noopener">E8, 강원 GPU 팜 운영플랫폼 구축 사업 수주</a>
+              <span class="free">무료</span>
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">10:16</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mM0JnSlVfamt0Z3dpS0J1TGxoYWJMQ3VqUXI0UXAzMjB3dXEyNjBDQWxIc3ozaUJaSlF6emtHSDBualoxbHJvQmZoRGc0R0x6Qm0yckZjU2dFSERXTkFiYWlZWDFCaFl40gFuQVVfeXFMTVBmRDhXRExILW5YQWlwUkc0RVdxWXM3RXllOW01VnpPX2JkNzdvNlBjOHlJdHF0UG42M1lJNV9oZ29IMGtJMkh5R3BDVDZWN2pmS0MtcHdxWFpCazVEeTZHeTBuWVplTHVUT2hFVVE?oc=5" target="_blank" rel="noopener">에누리 가격비교, 11월 보풀제거기 거래액 381% 증가</a>
+              <span class="free">무료</span>
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">10:12</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTFBBWHJZa2oxZzBCaFl3Q181QUlzUWFDMU41R0FOOGJzVGs3bTBUV2lhMTdrd1lkck9zeUIyMXZ5cTluVlpFZWhyZ29ZdUR1MDNCLXBWRzFyT3FHS21pQ1Q3UHo0ejg0QVhTSmh2amZyNUxwcFl1RDZxay1IYTFmdw?oc=5" target="_blank" rel="noopener">[TPG·카카오 국제 분쟁] 1.5조 중재 리스크·카카오AI까지…거래소가 분할 막는 이유</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="M&amp;A" data-deal="1">
+            <span class="t num">10:09</span>
+            <span class="cat">M&amp;A</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE5scUhzSUNJV2tuNEdhTjNHWk8wU0p6NnFfUU5KZHBlLTFnMkR0am92ZEZHS1d2Z2tQRXYyX05vdHh5ckpxZHpBbGtITXJUTTgtQmx2bDZMQ2ZKNnMzdklaUmRXX1dUR0xSTHBURTY1R1FUc0pxM2tqcjQzaElkdw?oc=5" target="_blank" rel="noopener">[Product Tracker] 동화그룹, 옛 서조빌딩 부지 매각 속도…FI 상환 대비 관측</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">10:06</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTFBQOGR4a3lNYVE5dEw1WVMzU1plODgxeXpHVUc4NUFQNHV0cmluYWw4T0lTckVXbmQxbkRSR2xPVW81ZEY2ZmZMMHk0dmY2ZzFnUGRZdE50UDVNVTJyZm96UzJJc1JoTUpqcUxPZ0lsUHFDMUE1RkVfNTNxX1duUQ?oc=5" target="_blank" rel="noopener">[2027 현대차 프리뷰] 신차로 위기돌파, 로봇으로 판 바꾼다…그룹 피지컬AI 변곡점</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">10:05</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE93V0RiS1F0VDFzdE5FSEZLak5IbUxjdlIxbDNCY2RVRU1BajRyTFc5N01FR0hwM3RlOXhCU2ZBT21VQVZGZ0R0UXhuYVpQYzYyT3R4TEZfSjdiU1JzcXdGSThUeFREZDhodFduTGhCcW5GY09mZmJLVGpzb0Q5UQ?oc=5" target="_blank" rel="noopener">아이엠바이오로직스, &#39;글로벌 큰 장&#39; FcRn 억제제 도전</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">10:05</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTFBzM2FacTEtLWlBZ1g0ODdETHlldEZfNHpXRWVlZUdLcGk3cUNuVzdTS2l2clRQdDhySFo5THlaNmhIV2M1RG42SU82WjhWTVhZc0tISnNiZWlkMmdnVEVqbFduTm0yTzdLTUZ6RVF2Q0dqMlVhM2VianJqX1Jvdw?oc=5" target="_blank" rel="noopener">[i-point] E8, 강원 GPU 팜 운영플랫폼 구축 사업 수주</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">10:04</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMie0FVX3lxTFAyWXo5ejlxUnJWMUJQcGx4R3pqUWRMNmQ4ZmYzZFE1YmVCSFRvYnV0TmtIb0dPUXVSblVJU204NXFmb2ZJTGJpM0dJdTZRbDhzc3dMZGJkbVBzVkZxWHFtMTVpNXFaSVNNc1B5ZmN6TUIxU0VkdTBnbjJraw?oc=5" target="_blank" rel="noopener">[i-point] 에누리 가격비교, 11월 보풀제거기 거래액 381% 증가</a>
+              <span class="free">무료</span>
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="IPO" data-deal="1">
+            <span class="t num">10:04</span>
+            <span class="cat">IPO</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE00eHdqT0tnbUd1SFJ1S2xMd0wyRndqUWp3SkxrVVRwOUxuMVVfdzBQOU9DbHhHQzNzNGxmRHRnMEhncXVwNVhnc2d0YlRpb25sVUFySXMyOU9IWUpKa3A3ZmswVFljNVhPMjNiVGxlTjNFS1B6eThCWDUtbmc0dw?oc=5" target="_blank" rel="noopener">[IPO 모니터] 헤이딜러, 상장 앞두고 사명·이사회 재정비</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">10:02</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTGtoT0NCc0dCdmxEUEV2cTJpT1Z6YUMzMHhUUl9uT3h3S0ZWMnJWM2hzRHdOQTFUQnVyQ3VTN3ROSEhSdVRNVWNrdXJISVRMUkE1VVhoa254aU9TbGR4ZzBpVWxLeVNXeEYzWkduRUxlNHphcWFQa2FTdDUySFpMMG0zYlJDVG5oa2Iw?oc=5" target="_blank" rel="noopener">엔씨, 모바일 캐주얼 사업 확대에 1년간 6700억 투입</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">10:00</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE5xWVZHekg0LUFUNHluVnRjZ1p4dFdaVDZOeHoyUmhqS2pVT1htU1dRNEh1bEduS21abXVXQVdMQkljVklEdE50R2ozNzdia2d5OGxORThuRXZKaTVLNG1adVBpX0d0VjM1cjV5VDRNUG5vdk9xUW9jSXk4SER6dw?oc=5" target="_blank" rel="noopener">원, 부산 이전에 담긴 장현국의 &#39;블록체인 플랫폼&#39; 구상</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">09:58</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1UQlhmUFd3UTJvb2JZVV9UV1JVUXc3eFgtbmZmWF9Oa2pnbGJkcGVBdXdmX01rTXIwTVR1d1VaY3BvTkxCdkcwTWRwUk9VZktLaG9YM1NjaHlWMzZPQmx4YmdEdnBFQXEtU3lGck13a3puRjZLT2p3TWVPNVVmZw?oc=5" target="_blank" rel="noopener">[농협금융 차기 리더는] 외부 영입 CEO 장기 재임 계보, &#39;NH벤처&#39;로 이어질까</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">09:47</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeE9mSkZjdW9oMEh1RHlqOGcxXzBwbW9KWFFPdnZJWTdmZ1E5MjhmSDYtVEZLR2xCQ010d1NEWHFyNHlaeVUtbGdDTXFYRkk3eG41Ni0zRXM0YldZU1BoM0pBdTRhemdrZ1JFS05Gc294UDVmWmcxc3VpdG5MWWtMeTkwejJaSEpGcWQ4?oc=5" target="_blank" rel="noopener">[글로벌 AI 기업 워치] 85조 매출 거둔 마이크론, D램·낸드 수요 전망 &#39;온도차&#39;</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">09:42</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZYjM2aGJyUVlZZHk2THRLUG04TlJhR1VVaW5yQW13SGlSSXpTakFRNy0wUXBWdTBhYVhGSDdvaDdQaHZIOEo0bGhWeFZJMkpZVURtRTFqaFVDdjFKUjh3bU5qakhESW9f0gFuQVVfeXFMT1c0bWpqZmkwa3BveGtkcndZN0dhc3NhLUpmbnV1NDMtNkI2cDRTNnBNaUdnRTdoeGZ0YUpYNTEzUXFMbjJBMGpVRVl3b3ZBdDZ0ZjVfanFOdE50TS04YlppLURweC1tUTZuTWJxaWc?oc=5" target="_blank" rel="noopener">화승그룹, 기장 명례 ‘화승 실증테크센터’ 첫 삽</a>
+              <span class="free">무료</span>
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">09:32</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiigFBVV95cUxNMjdpUHlxSXJtQy1EVE11b0QxMmZuZnUxUGF0MUZvWnBMWW14WmU4cmYzZnJWcnpQc2dZQmdlNXB2VTRybmtuSGdOdnpJbEluSnlNb1M1R3hZOC03MHp1SUdQbzh2N0xHeTZRT2JBTjlncDNaRUZMcFVKdWd4TGROQjFBLVJ6OWItLXc?oc=5" target="_blank" rel="noopener">[i-point] 화승그룹, 기장 명례 ‘화승 실증테크센터’ 첫 삽</a>
+              <span class="free">무료</span>
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">09:17</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdGR0RXRVXzVJYlc4eHpnV3hKVkVPTENxTFhmb0xRWEg1S3c0VzlVcmdCU0hZc0lKeW85UjBYd1ZxNlV3cENNNmlvd3ViMjhzTGxKaXhsVmxMc1dZQW9JVWt0d3pRTk9PVFJ2cTFLcFE3dlJ1Q01lMzJMZDFXODVPT0hiUllKSXRhcmtB?oc=5" target="_blank" rel="noopener">[AI 글라스 시장 개화] 삼성전자, 화면 탑재한 상위 모델 내년 10월 출시 가닥</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">09:12</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVWhHVTBJbzdQd1Uyek9ENm5LWkhvM0YxR3RMR0hxTTlFcGF1cUNwd1BsZG41Z29hUDRmcTlOeVpxVGFlNnp5RWRqTTF6UE5UZUlnLVg2cDV3c3IyVzZPeGdteTAyckNsb0tubDhVQ2FVTGRlOE9FUkdwdmtMS0NEbjBPOTRVWmctbWIw?oc=5" target="_blank" rel="noopener">신생 EKK파트너스, 첫 투자부터 잭팟…&#39;IRR 140%&#39;</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="IPO" data-deal="1">
+            <span class="t num">08:44</span>
+            <span class="cat">IPO</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSTFHVW5FQXMyYmNHTHZMMlVLdlhUU0pPUlJOOTNKbE1rNkZOY2FkWldMRVFkc0pwOExpTFBPUmxBY0kxcE5Wc09NV3pDRUpralFSM09IQmhSWW5ZanlNakNvZ2tjRXdmZnNLeTlCRjdZM3ZUVXlwS1JBdW1TRDlJNzZIUmVNYzNEc1Q4?oc=5" target="_blank" rel="noopener">헤이딜러, 상장 앞두고 사명 - 더벨</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">08:30</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVklPRjI4ZmlTTHVKMHh6SEUwdGp5aWhfUmVQeDFUWmJkd1NWUjhZZi1BQ2g2a2thS25WSEJSc1N0WkNaQlJ5SV9rODd2czZJTmVsU1RlYk9PVkRsaVZUdFdoOVhXYV9IenFqOHh4eHFKUE0zb1lFampTQjRITXNfaWI0NTcyMWFLaTlZ?oc=5" target="_blank" rel="noopener">[Red &amp; Blue] 노타, 한 달 새 56% 반등…&#39;모두의 AI&#39; 타고 수주 기대감</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">08:27</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1hVUFJZENFZWw2YTJlRm84V1RjYUtVaHYxaWFfQzJNbXQ5aEtmeHVXczdndk5TSEtpSHowMzBuMWxKNFJUSlE2NVF2REhtT2o1N2gyUHgyZ3gxVlZBSkdNZUV3TnVFQXotRHV0aXBpeXRrQk84RGVJN0Z5bFh6Zw?oc=5" target="_blank" rel="noopener"><span class="col">[thebell note]</span> 링 위에 오른 해외송금업</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">08:20</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxONzJfYzFZWGxVUFhXejlla040Nng1SnI3Znk1Yi1zQzZzVFI3RVFrRUZzcENsTXJqSzY1ZDdvMnU1WEJmTGllbXN6UEtCZXBfTGNHSDl1Wkg2NHlydWhtaUc2ZTk1SUEyZlNBVl9Cb0F3Qmh1VXN2SlE3R2pGR1FQOHNpeGw3eUpYcF9z?oc=5" target="_blank" rel="noopener">[이재용의 반도체, 최태원의 반도체] 소재기업 팔고 AI 베팅, SK의 달라진 슈퍼사이클 전략</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">08:19</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1VUzBjU2ZLVm04dXN3cU9Qb09Ia3hKOERObkIydUF6UzJwalNsd2otaWdROWtzWHR5OUVSZFltSk0xY2U1SHpHVTkzZk9FVUlPYkdPdFJVZkNSa0JaNkZMZ0xjR0IwTjFuV0JDQTd4LWE3WVlUNnNWdl9BVlVvUQ?oc=5" target="_blank" rel="noopener"><span class="col">[thebell desk]</span> 숫자로 보는 거버넌스</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="지분투자" data-deal="1">
+            <span class="t num">08:06</span>
+            <span class="cat">지분투자</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE0xYVhTUU0za1RVVHBiUnNBa0J6OFFVTmtuSE4tRkc2QlQtNTkyOWRCN2xySHgzRVBjSXVMODI1SU5mcURseEdBdWRKT19UMzNVck9FVnhVVXJLYzM5d2VyQXQwMUpwSVA2aThCcWRiWWNqWjZWWTNGeGtfRG1Hdw?oc=5" target="_blank" rel="noopener">[캐시플로 모니터] 포스코, FCF 적자 속 7000억 조달 추진…단기 상환 여력 확충</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="인사·지배구조" data-deal="">
+            <span class="t num">08:02</span>
+            <span class="cat">인사·지배구조</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUXR2MEUyQ21DcXg1OTVLNEhfM0xUdmpjaVYzN2dFVlc3TjNIZnFOYUM0RGhpUkV5YVpyZWw4ZlhlSUJMUVhNSFN1d3UxRExTaUpldk1yWXRjM084ZXlxcTlra2p6NGdmcnpoZ2JpcGFhYnBEakJVWUVYdDNXNUdBdV8xaC1KZ05KUVNn?oc=5" target="_blank" rel="noopener">[KB증권 인사풍향계] 단독대표 체제, 부문간 경계 허문다 &#39;IB→연금 주목&#39;</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">08:00</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaEhhMWd3dVc2WWhURzVORkRIdzk0LVUyVnhVQ3RMSHFwMlRrNW13UzNwWTdIa1ExVm5rVjhtNWl5SWFqMHQzUEpVRkxYNGdBOC04aEloNjI5V1luNHpaUGhsTGVIMVhpdVE3aTB2am1HaE82UjV5LTFfX1RPSl9QOGVyaGV6ZmV3Yk80?oc=5" target="_blank" rel="noopener">월드랩스 담은 삼성벤처, 1년 만에 AMD 주식으로 회수 길</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">07:43</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1wb1FqY0JrYzZXb1liMlItYTh0TlB6cnNpaHczS0VGLVJaQWwyZkxNeHdLRDZfQWVxOWY1MHN5ZnJxZGdneUxjMnA0d1ZNMGxkNFJKRjlveHNqdVRMaEQ2QjZwRnJ4dS1iOEVEbW1MNDVESnU3Zjl5WVhpNTFqZw?oc=5" target="_blank" rel="noopener">[2027 SK 프리뷰] 호황의 정점서 다음 사이클 본다…반도체·정유 &#39;골짜기&#39; 대비</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="인사·지배구조" data-deal="">
+            <span class="t num">07:42</span>
+            <span class="cat">인사·지배구조</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOHdqYUpMSjR5MmtVeG94UjF0OEZKVGtIUGdYSDJHVTJVQmZuMmNYZm9CaThkaTM0c2FrUHFyZng4YnJMWmpvNzNidmYtSUJDenkyT014YTBkcjR0el9GRHhHbWhSa0d0Q2VoRDNLZUdhVjIyelVCellqZXB5X2x4b3ZaSUFyOFhCQTZF?oc=5" target="_blank" rel="noopener">[신한금융 新 인사 관계도] 정상혁 신한은행장, 2년 공존할 자본시장 &#39;도전·과제&#39;</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">07:38</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1xNUhCOW5BSE5HVEI0ZU1WWmtBX3lwX2pnRkU5emZJWGNzejlzUHpUeldrQUFPUFlISlRaZHRYd1NzZkJHT2tDUnEzMFVDbFRyNTV6RDdGU1BmaXh4ZDlsdXdmaU5yNU5QTTNpSjNmTEZ3V3hua1BzMWRwVzFCUQ?oc=5" target="_blank" rel="noopener">[NHN 리밸런싱 그후] 최대 매출원 자리 잡은 결제, 다음 과제는 이익률</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">07:20</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTVhoblgyTWFGSHYzczRSX3d6VGdSYXA1bXh1WkZGdG56ckp0Z1llblBCQTJqdkRRbU1NeG9kODhQbHVSNGZXX0lrZ0JsTFZfaTdIY21yU2xqS3RKanFpd2JSRkRRT3QxMXBSNDhvWlU2THlFeW4zU3Jjb1BWS3hrYkdjWDBIb2ZQQVpJ?oc=5" target="_blank" rel="noopener">[이재용의 반도체, 최태원의 반도체] 메모리 다음은 파운드리, 삼성전자 미완의 과제</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="기타" data-deal="">
+            <span class="t num">07:17</span>
+            <span class="cat">기타</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTFAxbVBCa2dNTWVmSkNHUzFLWmZGcjRKTUlEY0hDcjFOWm1jcEdLX252c1JERVZJaDhBdmttZWtOQXhfV25rQ21CVC00bnhyYkstYmhIam1OalJBRWZoODJFcXNZaXo0MF90dlNfaHI5ZjU4ZlJia0Nuc040U05LUQ?oc=5" target="_blank" rel="noopener">[한미 오너가 분쟁] 모녀측 RP 환매 개시, 지분율 격차 좁히기 시동</a>
+              
+              
+              
+            </div>
+          </li>
+          
+          <li data-cat="IPO" data-deal="1">
+            <span class="t num">07:01</span>
+            <span class="cat">IPO</span>
+            <div class="bt">
+              <a class="ko" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZY1JlSUt5WFVmZF9zbm43dTRvZFBDZjh4STN3ZW1wcl9MMldXVjRvRlVVTTFPQ2QzcHZvc18tdmEyRTFYUlNvQmpsMXI3cWktU056VTZwNF80NlZ1ZmM5Qzh6eWcwUk9zRTkwVHBVR29wUVhJcVZUMUFkaFJKdw?oc=5" target="_blank" rel="noopener">[상장 리츠 리포트] 한화리츠, 금리 상승에도 연간 배당 유지 가닥</a>
+              
+              
+              
+            </div>
+          </li>
+          
+        </ol>
+      </section>
+      
+    </div>
+  </section>
+  
+
+  <footer class="status">
+    <span>기준 거래일 2026-12-18 ~ 2026-12-19</span>
+    
+    
+    <span class="warn">수집 실패: 미국 2년물</span>
+    
+    
+    <span class="warn">AI: BadRequestError 400: 400 tool_choice: type &#34;tool&#34; and &#34;any&#34; are not supported for this model. (request_id: req_011CiDyvkL3xDRUcsvkwwA6C, path: /v1/messages, type: invalid_request_er</span><span class="warn">AI: 더벨 분류 BadRequestError 400: 400 tool_choice: type &#34;tool&#34; and &#34;any&#34; are not supported for this model. (request_id: req_011CiDyxzsy7xu4HLUb4NLAp, path: /v1/messages, type: invalid_request_er</span>
+    
+    <span>생성 2026-12-21 10:12 KST</span>
+    <span>기사 저작권은 각 매체에 있으며, 제목·리드는 공개 RSS 기준이고 원문은 링크에서 확인</span>
+  </footer>
+</main>
+
+<script>
+(() => {
+  const clock = document.getElementById('clock');
+  const fmt = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Seoul', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false });
+  const tick = () => { clock.textContent = fmt.format(new Date()); };
+  tick(); setInterval(tick, 1000);
+
+  const items = [...document.querySelectorAll('.news li[id]')];
+  const filterBtns = [...document.querySelectorAll('#news .filters button')];
+  const wrapItems = [...document.querySelectorAll('.wrap li[data-ids]')];
+
+  const clearWrap = () => { wrapItems.forEach(w => w.setAttribute('aria-pressed', 'false')); items.forEach(i => i.classList.remove('hl')); };
+
+  filterBtns.forEach(btn => btn.addEventListener('click', () => {
+    clearWrap();
+    filterBtns.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+    const tag = btn.dataset.tag;
+    items.forEach(li => { li.hidden = !!tag && !li.dataset.tags.split('|').includes(tag); });
+  }));
+
+  const bBtns = [...document.querySelectorAll('#bell .bfilters button')];
+  const bRows = [...document.querySelectorAll('#bell li[data-cat]')];
+  bBtns.forEach(btn => btn.addEventListener('click', () => {
+    bBtns.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+    const c = btn.dataset.cat;
+    bRows.forEach(li => { li.hidden = c === '__deal' ? !li.dataset.deal : (!!c && li.dataset.cat !== c); });
+    document.querySelectorAll('#bell .bell > section').forEach(sec => {
+      sec.hidden = !sec.querySelector('li[data-cat]:not([hidden])');
+    });
+  }));
+
+  const pickWrap = (w) => {
+    const on = w.getAttribute('aria-pressed') !== 'true';
+    clearWrap();
+    filterBtns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.tag === '')));
+    items.forEach(li => { li.hidden = false; });
+    if (!on) return;
+    w.setAttribute('aria-pressed', 'true');
+    const ids = w.dataset.ids.split(' ').filter(Boolean);
+    const hits = ids.map(id => document.getElementById(id)).filter(Boolean);
+    hits.forEach(li => li.classList.add('hl'));
+    if (hits[0]) hits[0].scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+  };
+  wrapItems.forEach(w => {
+    w.addEventListener('click', () => pickWrap(w));
+    w.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pickWrap(w); } });
+  });
+})();
+</script>
+</body>
+</html>
