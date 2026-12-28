@@ -1,53 +1,232 @@
 {
- "TB-0ad64b5e": {},
- "TB-2593d971": {},
- "TB-1ec286c0": {},
- "TB-5ff7ee35": {},
- "TB-1441d8c5": {},
- "TB-59519d74": {},
- "TB-57750c77": {},
- "TB-b3ab8df3": {},
- "TB-2f39d0d1": {},
- "TB-878a4229": {},
- "TB-8c4dfd8d": {},
- "TB-c0207561": {},
- "TB-c163b1b7": {},
- "TB-e239aa74": {},
- "TB-615bdaa8": {},
- "TB-878511ff": {},
- "TB-45e38dc1": {},
- "TB-72ec065b": {},
- "TB-3721a607": {},
- "TB-6efbcc92": {},
- "TB-27e3559f": {},
- "TB-dc146036": {},
- "TB-92e3df3e": {},
- "TB-f257b38c": {},
- "TB-52d0c267": {},
- "TB-d439865f": {},
- "TB-1186d74c": {},
- "TB-93ccf0a1": {},
- "TB-3807e824": {},
- "TB-84bf8b89": {},
- "TB-24184ef9": {},
- "TB-5222af8e": {},
- "TB-212e6861": {},
- "TB-712640d8": {},
- "TB-5e362b94": {},
- "TB-f8810cbe": {},
- "TB-e60b6b5c": {},
- "TB-fc1709ab": {},
- "TB-09772cb7": {},
- "TB-b4c77ac8": {},
- "TB-a681bd49": {},
- "TB-55b4c6b1": {},
- "TB-01cd3d20": {},
- "TB-cd98e786": {},
- "TB-8832be79": {},
- "TB-f907c3aa": {},
- "TB-34a5cc95": {},
- "TB-6d1ccdbb": {},
- "TB-c65eb9c1": {},
- "TB-bd9a133f": {},
- "TB-d27d0ae8": {}
+ "TB-cd98e786": {
+  "cls": {
+   "id": "TB-cd98e786",
+   "category": "M&A",
+   "deal": false,
+   "priority": 2,
+   "ko_summary": "엔씨켐을 키운 삼양홀딩스가 반도체 소재 분야 M&A에 다시 나섰다.",
+   "same_as": ""
+  }
+ },
+ "TB-1f604a75": {
+  "cls": {
+   "id": "TB-1f604a75",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "SG가 조달청과 맺은 아스콘 공급계약 금액이 1145억 원으로 늘었다.",
+   "same_as": ""
+  }
+ },
+ "TB-61c946fd": {
+  "cls": {
+   "id": "TB-61c946fd",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "SGA솔루션즈가 국가 사이버안보 강화에 기여한 공로로 대통령표창을 받았다.",
+   "same_as": ""
+  }
+ },
+ "TB-fe93d45c": {
+  "cls": {
+   "id": "TB-fe93d45c",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "태성이 JWMT로부터 2mm 고두께 글래스기판용 에칭기를 수주했다.",
+   "same_as": ""
+  }
+ },
+ "TB-dab012b3": {
+  "cls": {
+   "id": "TB-dab012b3",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "나우로보틱스가 국산 NPU를 적용한 산업용 휴머노이드의 성과를 공개했다.",
+   "same_as": ""
+  }
+ },
+ "TB-cac49e55": {
+  "cls": {
+   "id": "TB-cac49e55",
+   "category": "PE·VC",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "MYSC가 연 167억 원을 투자 집행했고 절반 이상이 비수도권 기업에 투자됐다.",
+   "same_as": ""
+  }
+ },
+ "TB-89dc4834": {
+  "cls": {
+   "id": "TB-89dc4834",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "두산그룹 재무제표 분석 시리즈로, 퓨얼셀 사업의 전망이 기대와 달리 부진해졌다는 내용이다.",
+   "same_as": ""
+  }
+ },
+ "TB-4e7634a9": {
+  "cls": {
+   "id": "TB-4e7634a9",
+   "category": "DCM·크레딧",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "HK이노엔이 성장과 재무개선의 선순환으로 신용등급 상향 가능성이 커지고 있다.",
+   "same_as": ""
+  }
+ },
+ "TB-4dd3f922": {
+  "cls": {
+   "id": "TB-4dd3f922",
+   "category": "지분투자",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "GC케어가 인수금융을 상환한 뒤 보유한 GC메디아이 지분을 어떻게 활용할지가 달라졌다.",
+   "same_as": ""
+  }
+ },
+ "TB-592d14a3": {
+  "cls": {
+   "id": "TB-592d14a3",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "ETF 주간 동향으로, 현대차그룹 ETF는 강세였고 중국 반도체 ETF는 부진했다.",
+   "same_as": ""
+  }
+ },
+ "TB-621b8fdd": {
+  "cls": {
+   "id": "TB-621b8fdd",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "두산건설이 '위브' 브랜드 25주년을 맞아 고객 접점을 넓힌다.",
+   "same_as": ""
+  }
+ },
+ "TB-5d6ff7c0": {
+  "cls": {
+   "id": "TB-5d6ff7c0",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "인스페이스가 국내에서 검증한 데이터 기술을 일본, 칠레, 남아공으로 확장한다.",
+   "same_as": ""
+  }
+ },
+ "TB-6d26e29c": {
+  "cls": {
+   "id": "TB-6d26e29c",
+   "category": "M&A",
+   "deal": false,
+   "priority": 2,
+   "ko_summary": "넥슨의 강대현 대표가 5조 원의 가용 자금을 쥐게 된 가운데 M&A에 나설지 주목된다.",
+   "same_as": ""
+  }
+ },
+ "TB-190a1875": {
+  "cls": {
+   "id": "TB-190a1875",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "플리토가 빅테크向 AI 데이터의 내년 공급 물량을 미리 확보했다.",
+   "same_as": ""
+  }
+ },
+ "TB-f652528a": {
+  "cls": {
+   "id": "TB-f652528a",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "뉴타닉스가 다시 침체 국면에 들어서며 클라우드 관련주 랠리에서 소외됐다.",
+   "same_as": ""
+  }
+ },
+ "TB-4b730a10": {
+  "cls": {
+   "id": "TB-4b730a10",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "멜론을 인수한 하우자산운용이 3년 뒤 수탁고 1.5조 원을 목표로 한다고 밝혔다.",
+   "same_as": ""
+  }
+ },
+ "TB-765722c3": {
+  "cls": {
+   "id": "TB-765722c3",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "삼성전자가 협력사를 통해 보안이 뚫려, 관리체계를 확장해야 하는 과제가 생겼다.",
+   "same_as": ""
+  }
+ },
+ "TB-534a8450": {
+  "cls": {
+   "id": "TB-534a8450",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "서기원 체제의 국민은행에서 KB금융지주 겸직 임원이 늘었다.",
+   "same_as": ""
+  }
+ },
+ "TB-e532a3e2": {
+  "cls": {
+   "id": "TB-e532a3e2",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "KT와 한화의 우주사업 수장이 나란히 교체됐다.",
+   "same_as": ""
+  }
+ },
+ "TB-f4796d8c": {
+  "cls": {
+   "id": "TB-f4796d8c",
+   "category": "기타",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "SK하이닉스가 HBM4E 8단 32GB 제품을 업계 최초로 양산한다.",
+   "same_as": ""
+  }
+ },
+ "TB-361516f9": {
+  "cls": {
+   "id": "TB-361516f9",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "12월 28~31일 주요 기업의 IR 일정 목록이다.",
+   "same_as": ""
+  }
+ },
+ "TB-5071dc7b": {
+  "cls": {
+   "id": "TB-5071dc7b",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "헤드라인에 내용이 없어 분류할 수 없는 항목이다.",
+   "same_as": ""
+  }
+ },
+ "TB-dff28a22": {
+  "cls": {
+   "id": "TB-dff28a22",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "효성 조석래 명예회장의 사망 경위에 대한 수사가 진행 중이며 상속 분쟁이 다시 불거질지 주목된다.",
+   "same_as": ""
+  }
+ }
 }
