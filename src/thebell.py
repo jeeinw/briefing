@@ -71,7 +71,7 @@ class Headline:
 
 
 COLUMN_RE = re.compile(r"^\s*\[(thebell[^\]]*|더벨)\]\s*", re.I)
-SUFFIX_RE = re.compile(r"(^|\s+)-\s+(더벨|thebell Free|머니투데이|네이버 프리미엄콘텐츠)\s*$")
+SUFFIX_RE = re.compile(r"(^|\s+)-\s+(더벨|thebell Free|thebell\.co\.kr|머니투데이|네이버 프리미엄콘텐츠)\s*$")
 JUNK_RE = re.compile(r"^[A-Za-z &]{0,20}$|^주요 ?공시|^지난주 주요|^더벨$")   # 섹션 페이지·공시 목록 등
 
 
