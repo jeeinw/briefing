@@ -209,16 +209,6 @@
    "same_as": ""
   }
  },
- "TB-5071dc7b": {
-  "cls": {
-   "id": "TB-5071dc7b",
-   "category": "기타",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "헤드라인에 내용이 없어 분류할 수 없는 항목이다.",
-   "same_as": ""
-  }
- },
  "TB-dff28a22": {
   "cls": {
    "id": "TB-dff28a22",
@@ -226,6 +216,178 @@
    "deal": false,
    "priority": 1,
    "ko_summary": "효성 조석래 명예회장의 사망 경위에 대한 수사가 진행 중이며 상속 분쟁이 다시 불거질지 주목된다.",
+   "same_as": ""
+  }
+ },
+ "TB-83193a2c": {
+  "cls": {
+   "id": "TB-83193a2c",
+   "category": "기타",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "폴라리스AI파마가 큐리오사와 협력해 차세대 약물전달 소재 분야를 공략한다.",
+   "same_as": ""
+  }
+ },
+ "TB-1c072b83": {
+  "cls": {
+   "id": "TB-1c072b83",
+   "category": "PE·VC",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "한국벤처투자의 상생협력 모펀드 출자사업에 7곳이 지원했다.",
+   "same_as": ""
+  }
+ },
+ "TB-32ac2914": {
+  "cls": {
+   "id": "TB-32ac2914",
+   "category": "PE·VC",
+   "deal": true,
+   "priority": 2,
+   "ko_summary": "썬테크가 전략적·재무적 투자자로부터 90억원을 유치했고 기업가치는 300억원대로 평가됐다.",
+   "same_as": ""
+  },
+  "research": {
+   "summary": "코넥스 상장사 썬테크(217320)의 제3자배정 유상증자 건으로 보인다. 헤드라인의 90억원 총액과 300억대 몸값은 공개 자료에서 직접 확인하지 못했다. 공시에서는 2026년 10~12월에 유상증자가 여러 건 확인된다. 11/30 결정 54.9997억원(운영 24.9988억+타법인 30.001억, 납입일 12/8), 12/16 결정 30억원(NH-IBK 코넥스 스케일업 신기술투자조합 대상 상환전환우선주 226,184주, 주당 13,265원, 12/24 납입 완료)이 있다. 12/2에는 최대주주 이선휴 대상 4.9995억원 보통주 증자가 납입됐다. 조달금은 주로 종속회사 위드피에스 증자 참여에 쓰인다. 12/16 건 외 투자자 명단은 확인하지 못해 SI·FI 구성은 미확인이다.",
+   "deal_type": "신주발행(유상증자)",
+   "status": "거래종결",
+   "target": {
+    "name": "썬테크",
+    "industry": "전동기·발전기 및 전기 변환·공급·제어장치 제조업(방산 발전기)",
+    "listed": true,
+    "ticker": "217320"
+   },
+   "buyer": "엔에이치-아이비케이에스코넥스 스케일업 신기술투자조합(12/16 건 확인분). 나머지 투자자(SI·FI)는 미확인",
+   "seller": null,
+   "amount_eok": 90,
+   "stake_pct": null,
+   "consideration": "신주",
+   "price_per_share_krw": 13265,
+   "stated_valuation": {
+    "equity_100_eok": null,
+    "ev_eok": null,
+    "post_money_eok": null,
+    "pre_money_eok": null
+   },
+   "financials": null,
+   "prior_round": null,
+   "peers": [],
+   "key_points": [
+    "12/16 결정: 30억원(30.0033억원), 상환전환우선주 226,184주를 NH-IBK 신기술투자조합에 배정, 주당 13,265원, 12/24 납입 완료",
+    "11/30 결정: 54.9997억원 제3자배정(운영 24.9988억+타법인 취득 30.001억), 납입일 12/8, 발행가 13,265원",
+    "12/2 납입: 최대주주 이선휴 대상 보통주 37,690주(4.9995억원)",
+    "조달금은 종속회사 위드피에스(방산 발전기) 유상증자 참여에 사용(12/16 건 30.0033억원, 취득 후 지분 96.40%)",
+    "10/26 결정: 14.9993억원 제3자배정(9명 대상, 출자전환 포함)"
+   ],
+   "notes": [
+    "90억원 총액과 '몸값 300억대'는 더벨 헤드라인 수치이며 DART·타 언론에서 직접 확인하지 못했다. 공시 건별 금액을 합산하지 않았다.",
+    "공시 발행가 13,265원은 확인되나 이를 기준으로 한 기업가치 발표는 찾지 못해 밸류에이션은 null로 남겼다.",
+    "12/16 건 RCPS 전환가액 13,265원, 전환청구기간 2027.12.25~2036.12.24.",
+    "썬테크 자기자본 34.83억원은 위드피에스 취득 공시에 나오지만 기준 연도가 불명확해 financials에 넣지 않았다. 디지털투데이 기사의 매출 2,626억·순이익 400억 표기는 단위 오류로 보여 제외했다."
+   ],
+   "confidence": "낮음",
+   "sources": [
+    {
+     "title": "썬테크, 타법인 증권취득자금 30억33만원 규모 제3자배정 유상증자 결정 (디지털투데이)",
+     "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=723203"
+    },
+    {
+     "title": "썬테크, 운영·타법인증권취득자금 54억9997만원 규모 제3자배정 유상증자 결정 (디지털투데이)",
+     "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=719371"
+    },
+    {
+     "title": "썬테크, 제3자배정 유상증자 30억 원 발행 완료 (파이낸스투데이)",
+     "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=411405"
+    },
+    {
+     "title": "썬테크, 종속회사 위드피에스 주식 30억33만원 취득 결정 (디지털투데이)",
+     "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=723224"
+    },
+    {
+     "title": "썬테크, 제3자배정 유상증자 4억 원 납입 완료 (파이낸스투데이)",
+     "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=402820"
+    }
+   ]
+  }
+ },
+ "TB-516f67d8": {
+  "cls": {
+   "id": "TB-516f67d8",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "SG의 조달청 아스콘 공급계약 규모가 1145억원으로 늘었다.",
+   "same_as": ""
+  }
+ },
+ "TB-cda97304": {
+  "cls": {
+   "id": "TB-cda97304",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "태성이 JWMT로부터 2mm 고두께 글래스기판 에칭기를 수주했다.",
+   "same_as": ""
+  }
+ },
+ "TB-61468783": {
+  "cls": {
+   "id": "TB-61468783",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "SGA솔루션즈가 국가 사이버안보 강화 공로로 대통령표창을 받았다.",
+   "same_as": ""
+  }
+ },
+ "TB-76a4ea0c": {
+  "cls": {
+   "id": "TB-76a4ea0c",
+   "category": "IPO",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "하나증권 하우스 분석으로, ECM 시장이 재건될 가능성이 확인되며 안정 속에서 반등을 준비하고 있다는 내용이다.",
+   "same_as": ""
+  }
+ },
+ "TB-8485408b": {
+  "cls": {
+   "id": "TB-8485408b",
+   "category": "신주발행",
+   "deal": false,
+   "priority": 2,
+   "ko_summary": "'클릭' 개발사 메멘토AI가 내년에 530억원을 추가 조달하는 것을 목표로 하고 있다.",
+   "same_as": ""
+  }
+ },
+ "TB-934af6b6": {
+  "cls": {
+   "id": "TB-934af6b6",
+   "category": "기타",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "자사주 의무소각 제도 시행 반환점에서 SK는 보유 자사주의 65%를 소각했지만, 17.5조원을 보유한 기업들은 눈치를 보고 있다.",
+   "same_as": ""
+  }
+ },
+ "TB-41ce1906": {
+  "cls": {
+   "id": "TB-41ce1906",
+   "category": "M&A",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "의무공개매수 제도의 '25% 기준'에 허점이 있어 삼성전자와 SK하이닉스도 적용 대상에서 빠진다는 분석이다.",
+   "same_as": ""
+  }
+ },
+ "TB-760d954d": {
+  "cls": {
+   "id": "TB-760d954d",
+   "category": "기타",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "KB금융이 공동펀드를 조성해 생산적금융에서 투자 성과를 넓혔다.",
    "same_as": ""
   }
  }

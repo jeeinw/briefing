@@ -1,6 +1,6 @@
 {
  "run_date": "2026-12-28",
- "generated_at": "2026-12-28 11:04",
+ "generated_at": "2026-12-28 13:02",
  "headline": [
   {
    "name": "코스피",
@@ -2236,6 +2236,197 @@
  "thebell": {
   "headlines": [
    {
+    "id": "TB-83193a2c",
+    "title": "폴라리스AI파마, 큐리오사와 맞손…차세대 약물전달 소재 '공략'",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Jb0xpLVFkbE10akRsbzdxQTNwR1NCT0dETW4wTWJjS21uM3B5UlJPNTUwaTM4cXBhckd6dUhnVk14QU9Hems2aEF3eGhlVTVtWFY0YzItSGk0ajVza3VGZld2dTFWZTM50gFuQVVfeXFMTmM2WlFZZDNoQUdYMDZvTjFFRFhXX05ZUkl4SjRubTA4RUQtMWlwR0J1NUpYOWRqMlJIQW5FRmJXTXpwOFU1WS1hWHJ5bExSdUR1ZVZ0UzZNa3gxNDlGeWplUzlpZlpIejJIZFQwZXc?oc=5",
+    "published": "2026-12-28T11:07+09:00",
+    "outlet": "머니투데이(전재)",
+    "free": true,
+    "column": "",
+    "category": "기타",
+    "deal": false,
+    "ko_summary": "폴라리스AI파마가 큐리오사와 협력해 차세대 약물전달 소재 분야를 공략한다.",
+    "research": null,
+    "card": null,
+    "tags": [
+     "P1"
+    ]
+   },
+   {
+    "id": "TB-1c072b83",
+    "title": "[LP Radar] 한국벤처투자 상생협력 모펀드 출자사업에 7곳 지원",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeVlPRlBsRGFwbzM4NkZGa0xiZ0NYQjBHVE94MWNmLTlYcUhNRzVNWE9oZ3VCM21YWllOZURMb1BhRElyWEFGMEE3aEVJdTlPZHFQY3Nac3AyUnVjZUxwMmtLdjdxMXRDcmQyTExZVW1JREhpbi1PVkctVVo5Xzc2SVRfWXd6V1gxQXVr?oc=5",
+    "published": "2026-12-28T10:37+09:00",
+    "outlet": "더벨",
+    "free": false,
+    "column": "",
+    "category": "PE·VC",
+    "deal": false,
+    "ko_summary": "한국벤처투자의 상생협력 모펀드 출자사업에 7곳이 지원했다.",
+    "research": null,
+    "card": null,
+    "tags": [
+     "P1"
+    ]
+   },
+   {
+    "id": "TB-32ac2914",
+    "title": "썬테크, SI·FI서 90억 유치…몸값 300억대",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWkt3R0RpT24tVmVrVG96QXpFbTJpcHJhNkZxWlh3T2ZzM0d4aVpkSEZKaW9PbUJlT1VpaG9lclg3ZFFoR1NRSU9Pazl1ZS1Dc21UU05yajdBYXNMSlRDRV9FNTg5Z3BmRlBzb1AwWmgtZ1RRSmptRVE0TlNqYklmU19kM055TncxU3Y4?oc=5",
+    "published": "2026-12-28T10:36+09:00",
+    "outlet": "더벨",
+    "free": false,
+    "column": "",
+    "category": "PE·VC",
+    "deal": true,
+    "ko_summary": "썬테크가 전략적·재무적 투자자로부터 90억원을 유치했고 기업가치는 300억원대로 평가됐다.",
+    "research": {
+     "summary": "코넥스 상장사 썬테크(217320)의 제3자배정 유상증자 건으로 보인다. 헤드라인의 90억원 총액과 300억대 몸값은 공개 자료에서 직접 확인하지 못했다. 공시에서는 2026년 10~12월에 유상증자가 여러 건 확인된다. 11/30 결정 54.9997억원(운영 24.9988억+타법인 30.001억, 납입일 12/8), 12/16 결정 30억원(NH-IBK 코넥스 스케일업 신기술투자조합 대상 상환전환우선주 226,184주, 주당 13,265원, 12/24 납입 완료)이 있다. 12/2에는 최대주주 이선휴 대상 4.9995억원 보통주 증자가 납입됐다. 조달금은 주로 종속회사 위드피에스 증자 참여에 쓰인다. 12/16 건 외 투자자 명단은 확인하지 못해 SI·FI 구성은 미확인이다.",
+     "deal_type": "신주발행(유상증자)",
+     "status": "거래종결",
+     "target": {
+      "name": "썬테크",
+      "industry": "전동기·발전기 및 전기 변환·공급·제어장치 제조업(방산 발전기)",
+      "listed": true,
+      "ticker": "217320"
+     },
+     "buyer": "엔에이치-아이비케이에스코넥스 스케일업 신기술투자조합(12/16 건 확인분). 나머지 투자자(SI·FI)는 미확인",
+     "seller": null,
+     "amount_eok": 90,
+     "stake_pct": null,
+     "consideration": "신주",
+     "price_per_share_krw": 13265,
+     "stated_valuation": {
+      "equity_100_eok": null,
+      "ev_eok": null,
+      "post_money_eok": null,
+      "pre_money_eok": null
+     },
+     "financials": null,
+     "prior_round": null,
+     "peers": [],
+     "key_points": [
+      "12/16 결정: 30억원(30.0033억원), 상환전환우선주 226,184주를 NH-IBK 신기술투자조합에 배정, 주당 13,265원, 12/24 납입 완료",
+      "11/30 결정: 54.9997억원 제3자배정(운영 24.9988억+타법인 취득 30.001억), 납입일 12/8, 발행가 13,265원",
+      "12/2 납입: 최대주주 이선휴 대상 보통주 37,690주(4.9995억원)",
+      "조달금은 종속회사 위드피에스(방산 발전기) 유상증자 참여에 사용(12/16 건 30.0033억원, 취득 후 지분 96.40%)",
+      "10/26 결정: 14.9993억원 제3자배정(9명 대상, 출자전환 포함)"
+     ],
+     "notes": [
+      "90억원 총액과 '몸값 300억대'는 더벨 헤드라인 수치이며 DART·타 언론에서 직접 확인하지 못했다. 공시 건별 금액을 합산하지 않았다.",
+      "공시 발행가 13,265원은 확인되나 이를 기준으로 한 기업가치 발표는 찾지 못해 밸류에이션은 null로 남겼다.",
+      "12/16 건 RCPS 전환가액 13,265원, 전환청구기간 2027.12.25~2036.12.24.",
+      "썬테크 자기자본 34.83억원은 위드피에스 취득 공시에 나오지만 기준 연도가 불명확해 financials에 넣지 않았다. 디지털투데이 기사의 매출 2,626억·순이익 400억 표기는 단위 오류로 보여 제외했다."
+     ],
+     "confidence": "낮음",
+     "sources": [
+      {
+       "title": "썬테크, 타법인 증권취득자금 30억33만원 규모 제3자배정 유상증자 결정 (디지털투데이)",
+       "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=723203"
+      },
+      {
+       "title": "썬테크, 운영·타법인증권취득자금 54억9997만원 규모 제3자배정 유상증자 결정 (디지털투데이)",
+       "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=719371"
+      },
+      {
+       "title": "썬테크, 제3자배정 유상증자 30억 원 발행 완료 (파이낸스투데이)",
+       "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=411405"
+      },
+      {
+       "title": "썬테크, 종속회사 위드피에스 주식 30억33만원 취득 결정 (디지털투데이)",
+       "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=723224"
+      },
+      {
+       "title": "썬테크, 제3자배정 유상증자 4억 원 납입 완료 (파이낸스투데이)",
+       "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=402820"
+      }
+     ]
+    },
+    "card": {
+     "id": "TB-32ac2914",
+     "headline": "썬테크, SI·FI서 90억 유치…몸값 300억대",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWkt3R0RpT24tVmVrVG96QXpFbTJpcHJhNkZxWlh3T2ZzM0d4aVpkSEZKaW9PbUJlT1VpaG9lclg3ZFFoR1NRSU9Pazl1ZS1Dc21UU05yajdBYXNMSlRDRV9FNTg5Z3BmRlBzb1AwWmgtZ1RRSmptRVE0TlNqYklmU19kM055TncxU3Y4?oc=5",
+     "published": "2026-12-28T10:36+09:00",
+     "category": "PE·VC",
+     "deal_type": "신주발행(유상증자)",
+     "status": "거래종결",
+     "target": "썬테크",
+     "industry": "전동기·발전기 및 전기 변환·공급·제어장치 제조업(방산 발전기)",
+     "listed": true,
+     "buyer": "엔에이치-아이비케이에스코넥스 스케일업 신기술투자조합(12/16 건 확인분). 나머지 투자자(SI·FI)는 미확인",
+     "seller": "",
+     "summary": "코넥스 상장사 썬테크(217320)의 제3자배정 유상증자 건으로 보인다. 헤드라인의 90억원 총액과 300억대 몸값은 공개 자료에서 직접 확인하지 못했다. 공시에서는 2026년 10~12월에 유상증자가 여러 건 확인된다. 11/30 결정 54.9997억원(운영 24.9988억+타법인 30.001억, 납입일 12/8), 12/16 결정 30억원(NH-IBK 코넥스 스케일업 신기술투자조합 대상 상환전환우선주 226,184주, 주당 13,265원, 12/24 납입 완료)이 있다. 12/2에는 최대주주 이선휴 대상 4.9995억원 보통주 증자가 납입됐다. 조달금은 주로 종속회사 위드피에스 증자 참여에 쓰인다. 12/16 건 외 투자자 명단은 확인하지 못해 SI·FI 구성은 미확인이다.",
+     "key_points": [
+      "12/16 결정: 30억원(30.0033억원), 상환전환우선주 226,184주를 NH-IBK 신기술투자조합에 배정, 주당 13,265원, 12/24 납입 완료",
+      "11/30 결정: 54.9997억원 제3자배정(운영 24.9988억+타법인 취득 30.001억), 납입일 12/8, 발행가 13,265원",
+      "12/2 납입: 최대주주 이선휴 대상 보통주 37,690주(4.9995억원)",
+      "조달금은 종속회사 위드피에스(방산 발전기) 유상증자 참여에 사용(12/16 건 30.0033억원, 취득 후 지분 96.40%)",
+      "10/26 결정: 14.9993억원 제3자배정(9명 대상, 출자전환 포함)"
+     ],
+     "metrics": [
+      {
+       "label": "거래금액",
+       "value": "90억",
+       "kind": "stated",
+       "formula": ""
+      },
+      {
+       "label": "거래단가 vs 현재가",
+       "value": "+2.0%",
+       "kind": "calc",
+       "formula": "13,265원 ÷ 13,000원 − 1"
+      }
+     ],
+     "multiples": [],
+     "fin_year": "",
+     "financials": [],
+     "market": {
+      "name": "썬테크",
+      "ticker": "217320",
+      "base_date": "2026-12-24",
+      "market_cap": "156억",
+      "close": "13,000원",
+      "price_premium": "+2.0%"
+     },
+     "current": null,
+     "notes": [
+      "90억원 총액과 '몸값 300억대'는 더벨 헤드라인 수치이며 DART·타 언론에서 직접 확인하지 못했다. 공시 건별 금액을 합산하지 않았다.",
+      "공시 발행가 13,265원은 확인되나 이를 기준으로 한 기업가치 발표는 찾지 못해 밸류에이션은 null로 남겼다.",
+      "12/16 건 RCPS 전환가액 13,265원, 전환청구기간 2027.12.25~2036.12.24.",
+      "썬테크 자기자본 34.83억원은 위드피에스 취득 공시에 나오지만 기준 연도가 불명확해 financials에 넣지 않았다. 디지털투데이 기사의 매출 2,626억·순이익 400억 표기는 단위 오류로 보여 제외했다."
+     ],
+     "warnings": [],
+     "sources": [
+      {
+       "title": "썬테크, 타법인 증권취득자금 30억33만원 규모 제3자배정 유상증자 결정 (디지털투데이)",
+       "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=723203"
+      },
+      {
+       "title": "썬테크, 운영·타법인증권취득자금 54억9997만원 규모 제3자배정 유상증자 결정 (디지털투데이)",
+       "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=719371"
+      },
+      {
+       "title": "썬테크, 제3자배정 유상증자 30억 원 발행 완료 (파이낸스투데이)",
+       "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=411405"
+      },
+      {
+       "title": "썬테크, 종속회사 위드피에스 주식 30억33만원 취득 결정 (디지털투데이)",
+       "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=723224"
+      },
+      {
+       "title": "썬테크, 제3자배정 유상증자 4억 원 납입 완료 (파이낸스투데이)",
+       "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=402820"
+      }
+     ],
+     "confidence": "낮음",
+     "headline_value": "90억",
+     "headline_label": "거래금액"
+    },
+    "tags": [
+     "P2"
+    ]
+   },
+   {
     "id": "TB-1f604a75",
     "title": "SG, 조달청 아스콘 공급계약 1145억으로 증액",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4X1c3b2E0WGRsX0xZeWV0dE5ncEEtWi1tcmR0WkdQZlN6Vi1wcVNCREVJYkdrYW5DR1F3aWlLUERjTmRma2I0X1BEbkhOOGUtZlVib2pSNFF1UHhYUFpMMFBLRGk2QmpS0gFuQVVfeXFMTkQzb2xoZ09ieEEzRHQzaUplQ0M3X00tSkllX1FSek1WSXJXSm83bHdsRlk3ZXN0b3VkSFd2VUdPVWlNT0FoOWdPZTA2VzVGSzNLaUItbjQ1QVYwYUFJTHZZUGhkYjNyWTYzeGdYdUE?oc=5",
@@ -2287,6 +2478,74 @@
     ]
    },
    {
+    "id": "TB-516f67d8",
+    "title": "[i-point] SG, 조달청 아스콘 공급계약 1145억으로 증액",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX3JJSlFuYUMtRHJqMndoZ3gxd0wxcUk4c0Q1YUJmVzJsWU9FZjVjY1lvbF9lZExqRjNuWTdNNHFBcUVMUTY3T3lEcWRKeHZkbTdORkxIMWpWTDB2V2NaaDVISHRaT1NGRm41aGkwQ0trVTgwZWRyb3YxMEJIcE95NGJfNFVmX3Vha3l3?oc=5",
+    "published": "2026-12-28T10:24+09:00",
+    "outlet": "더벨",
+    "free": false,
+    "column": "",
+    "category": "실적·전략",
+    "deal": false,
+    "ko_summary": "SG의 조달청 아스콘 공급계약 규모가 1145억원으로 늘었다.",
+    "research": null,
+    "card": null,
+    "tags": [
+     "P1"
+    ]
+   },
+   {
+    "id": "TB-cda97304",
+    "title": "[i-point] 태성, JWMT서 2mm 고두께 글래스기판 에칭기 수주",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQTFIUGZtd1VWRUh1dnlxNVAxQnNJaUtsZWFXdHBBVk9weFFhUEdDZUwxbjVpa2NMTE5nbUdEUkh0a3FPbGp5RWt5bHlkTWpCemRLUUdsbzdOcUJibnk1OGt0S0N6NkFKbmFCY0U1SDl6LWlXeHdFOUo1elhiSWh2aW5fQU9reFZj?oc=5",
+    "published": "2026-12-28T10:22+09:00",
+    "outlet": "thebell Free",
+    "free": true,
+    "column": "",
+    "category": "실적·전략",
+    "deal": false,
+    "ko_summary": "태성이 JWMT로부터 2mm 고두께 글래스기판 에칭기를 수주했다.",
+    "research": null,
+    "card": null,
+    "tags": [
+     "P1"
+    ]
+   },
+   {
+    "id": "TB-61468783",
+    "title": "[i-point] SGA솔루션즈, 국가 사이버안보 강화 공로로 대통령표창",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSm05NDdDZ3JfUmxXaDlnRUtobUMwZXdiOHE2a1hERmM4NjBvLTVZUUdrSUVwcUZRRWVHQjdEN0hoQVZxdXQwbUZRWm1vRXd4b25wSkpPRURRblBpVTZJb2p1WUJaUHVVVFFILXpyY1M5bWpORU5wdkZtektMTF93RjkzTy1IVHhI?oc=5",
+    "published": "2026-12-28T10:21+09:00",
+    "outlet": "thebell Free",
+    "free": true,
+    "column": "",
+    "category": "인사·지배구조",
+    "deal": false,
+    "ko_summary": "SGA솔루션즈가 국가 사이버안보 강화 공로로 대통령표창을 받았다.",
+    "research": null,
+    "card": null,
+    "tags": [
+     "P0"
+    ]
+   },
+   {
+    "id": "TB-76a4ea0c",
+    "title": "[하우스 분석 | 하나증권] ECM 재건 가능성 확인, 안정 속 반등 채비",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMWNWZVB2Qm11U29FLUNVLXl2Y3Bwdi1ReHdUaDkxTnh3el9Fc0NKdk9GbGZoR3NrNUJMZjhNQ3BrNDMtU2RGZzBMMk1FbVRMeFJUb3JuLWVKdDNVUmJpUjI0X05ObWhLVHctRGxocEpRNWtCTlBMbnJyQ3k0NllhWWd2LUFtTF9nWXVR?oc=5",
+    "published": "2026-12-28T10:10+09:00",
+    "outlet": "더벨",
+    "free": false,
+    "column": "",
+    "category": "IPO",
+    "deal": false,
+    "ko_summary": "하나증권 하우스 분석으로, ECM 시장이 재건될 가능성이 확인되며 안정 속에서 반등을 준비하고 있다는 내용이다.",
+    "research": null,
+    "card": null,
+    "tags": [
+     "P1"
+    ]
+   },
+   {
     "id": "TB-dab012b3",
     "title": "나우로보틱스, 국산 NPU 산업용 휴머노이드 성과 공개",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtNzJXTUJhbldWYXNjSnRVRzB1eWZMdl9VLXQ2dEFWZzk3UHFkbnJfOFRIVTVxbmtLQ1FnNGtEWE9vclpZbUVqTXl6bnBTSGhzRjdDbC05TGZfY2Y5aXFOZVpoX29pc1Jp0gFuQVVfeXFMTUNiYWpha25CaHBQb0s0d2hFZWRpWjhyS2xoMmRIV2tZSTMySWpJblRnSWMwR2t4clNfU245NXhMTkV1VnNmbU03MHNBckEzQkpkY3ZHWmpOcmJPVUM0YmdLOWRuanZfRGM3TlBjb2c?oc=5",
@@ -2331,6 +2590,74 @@
     "category": "실적·전략",
     "deal": false,
     "ko_summary": "두산그룹 재무제표 분석 시리즈로, 퓨얼셀 사업의 전망이 기대와 달리 부진해졌다는 내용이다.",
+    "research": null,
+    "card": null,
+    "tags": [
+     "P1"
+    ]
+   },
+   {
+    "id": "TB-8485408b",
+    "title": "'클릭 개발사' 메멘토AI, 내년 530억 추가 조달 목표",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmZuUC00VUcxZ3Y5VmxJa3hueTNjaXlaeVZqdkJXV2FUNG9VNVl4c0lxTm5STmNjVTZkRHR0LUVseUdtdUwwbVg4VnJydE9sTVhLam1YVXBleU14NElPN3JJZjJ0UVlQMkVGV2hSQmNHYThqTzZkVlhSWFlSMlRudzFLWWI0d3VQZE1R?oc=5",
+    "published": "2026-12-28T08:53+09:00",
+    "outlet": "더벨",
+    "free": false,
+    "column": "",
+    "category": "신주발행",
+    "deal": false,
+    "ko_summary": "'클릭' 개발사 메멘토AI가 내년에 530억원을 추가 조달하는 것을 목표로 하고 있다.",
+    "research": null,
+    "card": null,
+    "tags": [
+     "P2"
+    ]
+   },
+   {
+    "id": "TB-934af6b6",
+    "title": "[반환점 돈 자사주 의무소각] SK 혼자 65% 소각…17.5조 쥔 기업들은 '눈치보기'",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd1Z4Q3IxaGw5V2ZwYU1xTkhNNkhNaVNVN1ExOE1mXzhGRkVxb2hNWW9QU2Z6NXFWM0NOMnlkOEh5SGZMblRTbFBKYXFWRENRaV9kQVhlREI3dWU1SHhUSkFXaVFJTnFwUUxOWm05XzlVRy02NDdKQXRSSzdIWEdBMDh0dFlrd29obm00?oc=5",
+    "published": "2026-12-28T08:50+09:00",
+    "outlet": "더벨",
+    "free": false,
+    "column": "",
+    "category": "기타",
+    "deal": false,
+    "ko_summary": "자사주 의무소각 제도 시행 반환점에서 SK는 보유 자사주의 65%를 소각했지만, 17.5조원을 보유한 기업들은 눈치를 보고 있다.",
+    "research": null,
+    "card": null,
+    "tags": [
+     "P1"
+    ]
+   },
+   {
+    "id": "TB-41ce1906",
+    "title": "[의무공개매수의 경제학] 삼성전자·SK하이닉스도 빠진다…'25% 기준'의 허점",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdGt6MUJJem9Ea2JjR2ZUTzlHMDRqaGZFMC1yVDdVNEJkZ2hNMTBkRmd4cjY2ZENVOUs5WFMxMm43ajJVZTV1WmtUQ25PTXlPSDRKN3hkcmFOQmRfU05wcEREcUlSRnktU1JLTU00S3hBSGw5bmhhMHd5Nk1jeUlHWk5FakRhVlBBcUJV?oc=5",
+    "published": "2026-12-28T08:49+09:00",
+    "outlet": "더벨",
+    "free": false,
+    "column": "",
+    "category": "M&A",
+    "deal": false,
+    "ko_summary": "의무공개매수 제도의 '25% 기준'에 허점이 있어 삼성전자와 SK하이닉스도 적용 대상에서 빠진다는 분석이다.",
+    "research": null,
+    "card": null,
+    "tags": [
+     "P1"
+    ]
+   },
+   {
+    "id": "TB-760d954d",
+    "title": "[금융권 생산적금융 점검] KB금융, 공동펀드 조성으로 확대된 투자 성과",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOHBzMFlnQ3d0a2R3S2QwaU9GUXN1dmNsNWxqVGJRZDFzcVg4bTB0TFVuT3phVWg3cUFpSEZJV0tDbF8ybkVvUDY0cnFLbXEwQWxhSnkyZlpNVXpBVkUyTl93c3NiV2NFcnN0dXNMX2RQS2QtMkZsQU1NWVZvRGQ2TUcxeUFQNURsMWln?oc=5",
+    "published": "2026-12-28T08:30+09:00",
+    "outlet": "더벨",
+    "free": false,
+    "column": "",
+    "category": "기타",
+    "deal": false,
+    "ko_summary": "KB금융이 공동펀드를 조성해 생산적금융에서 투자 성과를 넓혔다.",
     "research": null,
     "card": null,
     "tags": [
@@ -2527,7 +2854,7 @@
    {
     "id": "TB-e532a3e2",
     "title": "[News Briefing] KT·한화 우주사업 수장 나란히 교체",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOWFRUDBPVndsaHVwWUFtRTlhdWxiNHdFWDlMMEZnVEZqckVTNmlQVkVXRGRDWURvYjQ0MzVKNXBmVVotZFkweHdld2R5NVNpWFc5b29fUkdRc0RuX3l2N2J3SDlXblZQNFpPQWhaWkJyZW5YMWpkUkIxZnlCc0JyaFJfVDlqYjNM?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3VXZkZ3BnU29rRGpOLTVoT2lZRHJrY1JGeHEzUVd1eWZyZDQ0dFEzdlV1Y05TdlphblNxV1dLMFc3ZUU4anVsbVVQN0ZlU01pYlNOSnNSUTZOeC00UmpPLS04TkdPblpfeWVVU0VPdEFoRzZqT09RbFV4Vm85dw?oc=5",
     "published": "2026-12-27T17:02+09:00",
     "outlet": "더벨",
     "free": false,
@@ -2544,7 +2871,7 @@
    {
     "id": "TB-f4796d8c",
     "title": "[News Briefing] SK하이닉스, HBM4E 8단 32GB 업계 첫 양산",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54MC10STRya0ttMy1lUVR1dEJ1RjNsb3F6R1IyRl9HeTVyeVI4bU5XNS1LY19IandFc2ZCSmFkVmo1N2Jfd1E3VnFGMVRPMlFvQllkRE5vVWtaRWt4MVB0RnJzektaNF9rUF9NaXQwNWlkbXFIaTIzTjJJdWZHUQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSktKTk9GR1Q4NlJ5d245ZGc1Q2NOT2xKNmRhdzVlV1EwNzVuU0Z0WUN3NWs4WUFwMXhjMjFRdmEtOHRTT25OcHVfWGlvaHpzUERwb0FyTGVlSlpFQmlRaEp3ZVRhODh4QXpZNHktNXpuYXRuXzJxNXpLbF9wMVhORjk2ZUxtQ19QOWg4?oc=5",
     "published": "2026-12-27T15:08+09:00",
     "outlet": "더벨",
     "free": false,
@@ -2593,23 +2920,6 @@
     ]
    },
    {
-    "id": "TB-5071dc7b",
-    "title": "- thebell.co.kr",
-    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBnclJaYTd0blh2R3JLVUxtQVJDU0xvSzd1WWx0TjJXRlN1dDAyT0p2bUlidWlfeHdGVGpHTVZwc1NELUQ5WVE?oc=5",
-    "published": "2026-12-26T21:03+09:00",
-    "outlet": "더벨",
-    "free": false,
-    "column": "",
-    "category": "기타",
-    "deal": false,
-    "ko_summary": "헤드라인에 내용이 없어 분류할 수 없는 항목이다.",
-    "research": null,
-    "card": null,
-    "tags": [
-     "P0"
-    ]
-   },
-   {
     "id": "TB-dff28a22",
     "title": "효성 조석래 명예회장 사망 경위 수사…상속 분쟁 재점화될까",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TNDVpY1UyT0JGQ1RvTWZRZk1NZDdiRVRHcEVSd0pXSy0tUnVjZmh3M090TXRnN21JeFRydHV0OEZzZHZJc0tDRU9lTE9CUE5BU1JyVDhNMFNlRFRXRGRUNHBYSmE2dXZKOEg3MFB1SmZfM2ZhMDVVNXlmcnk5QQ?oc=5",
@@ -2627,13 +2937,178 @@
     ]
    }
   ],
-  "cards": [],
+  "cards": [
+   {
+    "id": "TB-32ac2914",
+    "headline": "썬테크, SI·FI서 90억 유치…몸값 300억대",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWkt3R0RpT24tVmVrVG96QXpFbTJpcHJhNkZxWlh3T2ZzM0d4aVpkSEZKaW9PbUJlT1VpaG9lclg3ZFFoR1NRSU9Pazl1ZS1Dc21UU05yajdBYXNMSlRDRV9FNTg5Z3BmRlBzb1AwWmgtZ1RRSmptRVE0TlNqYklmU19kM055TncxU3Y4?oc=5",
+    "published": "2026-12-28T10:36+09:00",
+    "category": "PE·VC",
+    "deal_type": "신주발행(유상증자)",
+    "status": "거래종결",
+    "target": "썬테크",
+    "industry": "전동기·발전기 및 전기 변환·공급·제어장치 제조업(방산 발전기)",
+    "listed": true,
+    "buyer": "엔에이치-아이비케이에스코넥스 스케일업 신기술투자조합(12/16 건 확인분). 나머지 투자자(SI·FI)는 미확인",
+    "seller": "",
+    "summary": "코넥스 상장사 썬테크(217320)의 제3자배정 유상증자 건으로 보인다. 헤드라인의 90억원 총액과 300억대 몸값은 공개 자료에서 직접 확인하지 못했다. 공시에서는 2026년 10~12월에 유상증자가 여러 건 확인된다. 11/30 결정 54.9997억원(운영 24.9988억+타법인 30.001억, 납입일 12/8), 12/16 결정 30억원(NH-IBK 코넥스 스케일업 신기술투자조합 대상 상환전환우선주 226,184주, 주당 13,265원, 12/24 납입 완료)이 있다. 12/2에는 최대주주 이선휴 대상 4.9995억원 보통주 증자가 납입됐다. 조달금은 주로 종속회사 위드피에스 증자 참여에 쓰인다. 12/16 건 외 투자자 명단은 확인하지 못해 SI·FI 구성은 미확인이다.",
+    "key_points": [
+     "12/16 결정: 30억원(30.0033억원), 상환전환우선주 226,184주를 NH-IBK 신기술투자조합에 배정, 주당 13,265원, 12/24 납입 완료",
+     "11/30 결정: 54.9997억원 제3자배정(운영 24.9988억+타법인 취득 30.001억), 납입일 12/8, 발행가 13,265원",
+     "12/2 납입: 최대주주 이선휴 대상 보통주 37,690주(4.9995억원)",
+     "조달금은 종속회사 위드피에스(방산 발전기) 유상증자 참여에 사용(12/16 건 30.0033억원, 취득 후 지분 96.40%)",
+     "10/26 결정: 14.9993억원 제3자배정(9명 대상, 출자전환 포함)"
+    ],
+    "metrics": [
+     {
+      "label": "거래금액",
+      "value": "90억",
+      "kind": "stated",
+      "formula": ""
+     },
+     {
+      "label": "거래단가 vs 현재가",
+      "value": "+2.0%",
+      "kind": "calc",
+      "formula": "13,265원 ÷ 13,000원 − 1"
+     }
+    ],
+    "multiples": [],
+    "fin_year": "",
+    "financials": [],
+    "market": {
+     "name": "썬테크",
+     "ticker": "217320",
+     "base_date": "2026-12-24",
+     "market_cap": "156억",
+     "close": "13,000원",
+     "price_premium": "+2.0%"
+    },
+    "current": null,
+    "notes": [
+     "90억원 총액과 '몸값 300억대'는 더벨 헤드라인 수치이며 DART·타 언론에서 직접 확인하지 못했다. 공시 건별 금액을 합산하지 않았다.",
+     "공시 발행가 13,265원은 확인되나 이를 기준으로 한 기업가치 발표는 찾지 못해 밸류에이션은 null로 남겼다.",
+     "12/16 건 RCPS 전환가액 13,265원, 전환청구기간 2027.12.25~2036.12.24.",
+     "썬테크 자기자본 34.83억원은 위드피에스 취득 공시에 나오지만 기준 연도가 불명확해 financials에 넣지 않았다. 디지털투데이 기사의 매출 2,626억·순이익 400억 표기는 단위 오류로 보여 제외했다."
+    ],
+    "warnings": [],
+    "sources": [
+     {
+      "title": "썬테크, 타법인 증권취득자금 30억33만원 규모 제3자배정 유상증자 결정 (디지털투데이)",
+      "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=723203"
+     },
+     {
+      "title": "썬테크, 운영·타법인증권취득자금 54억9997만원 규모 제3자배정 유상증자 결정 (디지털투데이)",
+      "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=719371"
+     },
+     {
+      "title": "썬테크, 제3자배정 유상증자 30억 원 발행 완료 (파이낸스투데이)",
+      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=411405"
+     },
+     {
+      "title": "썬테크, 종속회사 위드피에스 주식 30억33만원 취득 결정 (디지털투데이)",
+      "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=723224"
+     },
+     {
+      "title": "썬테크, 제3자배정 유상증자 4억 원 납입 완료 (파이낸스투데이)",
+      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=402820"
+     }
+    ],
+    "confidence": "낮음",
+    "headline_value": "90억",
+    "headline_label": "거래금액"
+   }
+  ],
   "errors": []
  },
  "news": [
   {
    "code": "BBG",
    "articles": [
+    {
+     "id": "BBG-031d32",
+     "source": "BBG",
+     "source_name": "Bloomberg",
+     "section": "Technology",
+     "title": "AI Supply Chain Firms Crowd Hong Kong’s Year-End IPO Rush",
+     "deck": "Chip suppliers Alkaidsemi Technologies Corp. and XTX Technology Inc. are leading a pack of Hong Kong initial public offerings in the year’s final trading week, capping a blowout year for first-time share sales in the city.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
+     "published": "2026-12-28T12:49+09:00",
+     "ko_title": "",
+     "summary": "",
+     "tags": [],
+     "importance": 0
+    },
+    {
+     "id": "BBG-151e4c",
+     "source": "BBG",
+     "source_name": "Bloomberg",
+     "section": "Markets",
+     "title": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
+     "deck": "Donald Trump signaled he’ll allow legislation that restricts China’s ability to access artificial intelligence chips to become law but won’t sign it, as it’s ‘hostile and insulting’ to China. Bloomberg’s Avril Hong reports. (Source: Bloomberg)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-signals-he-ll-allow-china-chip-curbs-to-become-law-video",
+     "published": "2026-12-28T11:45+09:00",
+     "ko_title": "",
+     "summary": "",
+     "tags": [],
+     "importance": 0
+    },
+    {
+     "id": "BBG-2e6567",
+     "source": "BBG",
+     "source_name": "Bloomberg",
+     "section": "Politics",
+     "title": "Sheinbaum, AMLO Risk Trump Feud by Standing With Cuba",
+     "deck": "Mexico’s leftist leader and her influential predecessor urged US President Donald Trump to avoid a military confrontation with Cuba as the US standoff with the communist-run island threatens to roil North American trade talks.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/sheinbaum-amlo-risk-trump-feud-by-standing-with-cuba",
+     "published": "2026-12-28T11:44+09:00",
+     "ko_title": "",
+     "summary": "",
+     "tags": [],
+     "importance": 0
+    },
+    {
+     "id": "BBG-bf95ed",
+     "source": "BBG",
+     "source_name": "Bloomberg",
+     "section": "Markets",
+     "title": "India Nifty Seeks to Defy History for 11th Straight Year of Gains",
+     "deck": "The gauge has shed more than 3% in December, undoing some of the gains from its stellar November rally.",
+     "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/india-nifty-seeks-to-defy-history-for-11th-straight-year-of-gains",
+     "published": "2026-12-28T11:43+09:00",
+     "ko_title": "",
+     "summary": "",
+     "tags": [],
+     "importance": 0
+    },
+    {
+     "id": "BBG-d58abc",
+     "source": "BBG",
+     "source_name": "Bloomberg",
+     "section": "Technology",
+     "title": "Megaspeed Granted Until February to Process Criminal Charges",
+     "deck": "Singapore on Monday brought criminal charges against Megaspeed International Pte and granted the company’s request for an eight-week extension before the next court hearing.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
+     "published": "2026-12-28T11:29+09:00",
+     "ko_title": "",
+     "summary": "",
+     "tags": [],
+     "importance": 0
+    },
+    {
+     "id": "BBG-f69586",
+     "source": "BBG",
+     "source_name": "Bloomberg",
+     "section": "Economics",
+     "title": "BOJ Flagged Concerns Over Weak Yen During December Meeting",
+     "deck": "The Bank of Japan’s brief record of its latest policy meeting indicated several board members saw the weak yen as a risk factor for rising prices, signaling it was one reason the central bank raised rates.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/boj-flagged-concerns-over-weak-yen-during-december-meeting",
+     "published": "2026-12-28T11:16+09:00",
+     "ko_title": "",
+     "summary": "",
+     "tags": [],
+     "importance": 0
+    },
     {
      "id": "BBG-7d4ae2",
      "source": "BBG",
@@ -2653,8 +3128,8 @@
      "source": "BBG",
      "source_name": "Bloomberg",
      "section": "Markets",
-     "title": "Japan’s Education Minister Quits in Fresh Blow to Takaichi",
-     "deck": "Japan’s scandal-hit education minister submitted his resignation to Prime Minister Sanae Takaichi, he told reporters, becoming the second minister to step down in her year-old administration.",
+     "title": "Japan’s Education Minister Quits Over Fundraising Scandal",
+     "deck": "Japan’s education minister resigned as Prime Minister Sanae Takaichi sought to deflect further fallout from a scandal over his fundraising parties, which had delayed her legislative agenda.",
      "url": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-education-minister-quits-in-fresh-blow-to-takaichi",
      "published": "2026-12-28T09:41+09:00",
      "ko_title": "",
@@ -2681,94 +3156,10 @@
      "source": "BBG",
      "source_name": "Bloomberg",
      "section": "Markets",
-     "title": "Gold Edges Lower as Investors Assess Rising Mideast Tensions",
-     "deck": "Gold edged lower at the start of a holiday-shortened week as investors tracked renewed clashes in the Middle East.",
+     "title": "Gold Drops as Investors Track Impact of Rising Mideast Tensions",
+     "deck": "Gold fell at the start of a holiday-shortened week as the US dollar gained and investors tracked renewed clashes in the Middle East.",
      "url": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
      "published": "2026-12-28T09:06+09:00",
-     "ko_title": "",
-     "summary": "",
-     "tags": [],
-     "importance": 0
-    },
-    {
-     "id": "BBG-54a400",
-     "source": "BBG",
-     "source_name": "Bloomberg",
-     "section": "Economics",
-     "title": "Japan’s Factory Output Ekes Out Gains as AI Concerns Gather",
-     "deck": "Japan’s factory output eked out gains in November, signaling some resilience among manufacturers despite uncertainty over the global artificial intelligence boom and tensions in the Middle East.",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-factory-output-picks-up-despite-ai-mideast-uncertainty",
-     "published": "2026-12-28T08:55+09:00",
-     "ko_title": "",
-     "summary": "",
-     "tags": [],
-     "importance": 0
-    },
-    {
-     "id": "BBG-1f2acd",
-     "source": "BBG",
-     "source_name": "Bloomberg",
-     "section": "Technology",
-     "title": "Maybank Singapore Cyberattack Triggers Unauthorized Transfers",
-     "deck": "Malayan Banking Bhd’s web banking platform in Singapore suffered a cybersecurity incident that saw unauthorized transfers from customer accounts, the latest in a wave of cyber attacks targeting Asian banks.",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-27/maybank-singapore-cyberattack-triggers-unauthorized-transfers",
-     "published": "2026-12-28T08:54+09:00",
-     "ko_title": "",
-     "summary": "",
-     "tags": [],
-     "importance": 0
-    },
-    {
-     "id": "BBG-8f09d4",
-     "source": "BBG",
-     "source_name": "Bloomberg",
-     "section": "Technology",
-     "title": "Policy Support, Easing Yields to Lift Japan Stocks Again in 2027",
-     "deck": "Japanese stocks are expected to extend their rally in 2027, with government policy support and easing upward pressure on bond yields helping drive gains beyond a handful of artificial intelligence-linked shares.",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-27/policy-support-easing-yields-to-lift-japan-stocks-again-in-2027",
-     "published": "2026-12-28T08:44+09:00",
-     "ko_title": "",
-     "summary": "",
-     "tags": [],
-     "importance": 0
-    },
-    {
-     "id": "BBG-3d27ba",
-     "source": "BBG",
-     "source_name": "Bloomberg",
-     "section": "Markets",
-     "title": "Japan’s SBI Leapfrogs Wall Street Giants to No. 2 Spot in IPOs",
-     "deck": "A relatively minor player in the Japan equity deals space is set to become the nation’s second-biggest underwriter of initial public offerings for 2026, beating Wall Street heavyweights like Goldman Sachs Group Inc. and Morgan Stanley, after a tough year for large deals.",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-sbi-leapfrogs-wall-street-giants-to-no-2-spot-in-ipos",
-     "published": "2026-12-28T08:27+09:00",
-     "ko_title": "",
-     "summary": "",
-     "tags": [],
-     "importance": 0
-    },
-    {
-     "id": "BBG-d158b9",
-     "source": "BBG",
-     "source_name": "Bloomberg",
-     "section": "Markets",
-     "title": "Latest Oil Market News and Analysis for Dec. 28",
-     "deck": "Oil fell as the US-Iran war entered its 11th month, with President Donald Trump saying he was focused on the economic impact of the conflict against the Islamic Republic even as tanker attacks continued.",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28",
-     "published": "2026-12-28T08:05+09:00",
-     "ko_title": "",
-     "summary": "",
-     "tags": [],
-     "importance": 0
-    },
-    {
-     "id": "BBG-7c5a66",
-     "source": "BBG",
-     "source_name": "Bloomberg",
-     "section": "Markets",
-     "title": "Malaysia PM Anwar Faces Coalition Turmoil as Zahid Pushes for Early Elections",
-     "deck": "Malaysia is heading into another week of political uncertainty as a breakdown in relations between Prime Minister Anwar Ibrahim and one-time ally Ahmad Zahid Hamidi strains the ruling coalition, with a push to bring forward national elections adding to the pressure.",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-27/malaysia-pm-anwar-faces-coalition-turmoil-as-zahid-pushes-for-early-elections",
-     "published": "2026-12-28T08:00+09:00",
      "ko_title": "",
      "summary": "",
      "tags": [],
@@ -2779,6 +3170,20 @@
   {
    "code": "FT",
    "articles": [
+    {
+     "id": "FT-35c283",
+     "source": "FT",
+     "source_name": "Financial Times",
+     "section": "Markets",
+     "title": "Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market",
+     "deck": "Plummeting price forces margin calls on millions of borrowers and adds to consumer stress in world’s most populous economy",
+     "url": "https://www.ft.com/content/2a4a58d4-2a8e-44d8-a56b-89603085c293",
+     "published": "2026-12-28T11:39+09:00",
+     "ko_title": "",
+     "summary": "",
+     "tags": [],
+     "importance": 0
+    },
     {
      "id": "FT-d8bcd9",
      "source": "FT",
@@ -2872,20 +3277,6 @@
      "deck": "Poland and Moldova report drone crashes in their territory after Finland shoots down suspected Russian cruise missile",
      "url": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42",
      "published": "2026-12-28T02:03+09:00",
-     "ko_title": "",
-     "summary": "",
-     "tags": [],
-     "importance": 0
-    },
-    {
-     "id": "FT-79e68e",
-     "source": "FT",
-     "source_name": "Financial Times",
-     "section": "Markets",
-     "title": "AI debt insurance cost surges to record level",
-     "deck": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
-     "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-     "published": "2026-12-28T02:00+09:00",
      "ko_title": "",
      "summary": "",
      "tags": [],
