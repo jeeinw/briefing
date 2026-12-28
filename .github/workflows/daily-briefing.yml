@@ -33,6 +33,8 @@ jobs:
       TZ: Asia/Seoul
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main          # 대기열에서 늦게 시작해도 최신 main 기준으로 생성
 
       - uses: actions/setup-python@v5
         with:
@@ -73,8 +75,13 @@ jobs:
             echo "No changes to commit"
           else
             git commit -m "briefing: $(date +%Y-%m-%d)"
-            git pull --rebase
-            git push
+            # 다른 실행이 먼저 같은 날짜 파일을 올렸으면, 방금 생성한 결과(최신)를 우선한다
+            for i in 1 2 3; do
+              git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+              git rebase --abort 2>/dev/null || true
+              sleep $((i * 5))
+            done
+            echo "push failed after retries"; exit 1
           fi
 
       - uses: actions/configure-pages@v5
