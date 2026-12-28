@@ -10,6 +10,7 @@ import json
 import os
 from pathlib import Path
 
+from llm import call_tool
 from news import Article
 
 LAST_ERROR: str | None = None   # 페이지에 노출할 마지막 API 오류 (키 값은 포함되지 않음)
@@ -129,20 +130,22 @@ def summarize(sections: list[dict], articles: list[Article], ai_cfg: dict, cache
         "## 전일 시장 지표\n" + _market_snapshot(sections)
         + "\n\n## 기사 목록 (모든 id에 대해 articles 항목을 채울 것)\n" + _article_block(articles)
     )
+    global LAST_ERROR
     try:
-        msg = client.messages.create(
+        result = call_tool(
+            client,
             model=os.getenv("ANTHROPIC_MODEL") or ai_cfg.get("model", "claude-sonnet-5-5"),
             max_tokens=int(ai_cfg.get("max_tokens", 8000)),
-            system=SYSTEM,
-            tools=[TOOL],
-            tool_choice={"type": "tool", "name": TOOL["name"]},
+            system=SYSTEM, tools=[TOOL], tool_name=TOOL["name"],
             messages=[{"role": "user", "content": user}],
         )
-        result = next(b.input for b in msg.content if b.type == "tool_use")
     except Exception as exc:  # noqa: BLE001
-        global LAST_ERROR
         LAST_ERROR = describe_error(exc)
         print(f"AI summary failed: {LAST_ERROR} | {str(exc)[:300]}")
+        return None
+    if not result:
+        LAST_ERROR = "모델이 요약 도구를 호출하지 않음 — 다음 실행에서 재시도"
+        print(f"AI summary failed: {LAST_ERROR}")
         return None
 
     cache.write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")

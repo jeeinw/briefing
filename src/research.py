@@ -15,6 +15,7 @@ import json
 import os
 from pathlib import Path
 
+from llm import call_tool
 from thebell import Headline
 
 CATEGORIES = ["M&A", "신주발행", "메자닌", "지분투자", "IPO", "PE·VC", "DCM·크레딧", "인사·지배구조", "실적·전략", "기타"]
@@ -165,12 +166,13 @@ def classify(heads: list[Headline], cfg: dict, cache: dict) -> None:
     if todo and client:
         lines = "\n".join(f"[{h.id}] {h.published[:16]} {('['+h.column+'] ') if h.column else ''}{h.title}" for h in todo)
         try:
-            msg = client.messages.create(
-                model=_model(cfg), max_tokens=16000, system=CLASSIFY_SYSTEM,
-                tools=[CLASSIFY_TOOL], tool_choice={"type": "tool", "name": "classify_headlines"},
+            out = call_tool(
+                client, model=_model(cfg), max_tokens=16000, system=CLASSIFY_SYSTEM,
+                tools=[CLASSIFY_TOOL], tool_name="classify_headlines",
                 messages=[{"role": "user", "content": "헤드라인 목록 (모든 id에 대해 결과를 낼 것)\n" + lines}],
-            )
-            out = next(b.input for b in msg.content if b.type == "tool_use")
+            ) or {}
+            if not out:
+                ERRORS.append("더벨 분류: 모델이 분류 도구를 호출하지 않음")
             for it in out.get("items", []):
                 cache.setdefault(it["id"], {})["cls"] = it
         except Exception as exc:  # noqa: BLE001
@@ -208,10 +210,8 @@ def _run_research(client, cfg: dict, h: Headline) -> dict | None:
             continue                                   # 서버 측 검색이 길어져 잠시 멈춤 → 이어서 진행
         # 검색은 끝났는데 제출을 안 한 경우: 제출만 강제
         messages.append({"role": "user", "content": "지금까지 찾은 내용으로 record_deal을 호출해 제출하라."})
-        msg = client.messages.create(model=_model(cfg), max_tokens=4000, system=RESEARCH_SYSTEM,
-                                     tools=[RECORD_TOOL], tool_choice={"type": "tool", "name": "record_deal"},
-                                     messages=messages)
-        return next((b.input for b in msg.content if b.type == "tool_use"), None)
+        return call_tool(client, model=_model(cfg), max_tokens=4000, system=RESEARCH_SYSTEM,
+                         tools=[RECORD_TOOL], tool_name="record_deal", messages=messages)
     return None
 
 
