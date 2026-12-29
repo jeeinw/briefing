@@ -209,16 +209,6 @@
    "same_as": ""
   }
  },
- "TB-dff28a22": {
-  "cls": {
-   "id": "TB-dff28a22",
-   "category": "인사·지배구조",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "효성 조석래 명예회장의 사망 경위에 대한 수사가 진행 중이며 상속 분쟁이 다시 불거질지 주목된다.",
-   "same_as": ""
-  }
- },
  "TB-83193a2c": {
   "cls": {
    "id": "TB-83193a2c",
@@ -388,6 +378,980 @@
    "deal": false,
    "priority": 1,
    "ko_summary": "KB금융이 공동펀드를 조성해 생산적금융에서 투자 성과를 넓혔다.",
+   "same_as": ""
+  }
+ },
+ "TB-0bf438d4": {
+  "cls": {
+   "id": "TB-0bf438d4",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "코퍼스코리아가 일본 법인 총괄에 폭스 출신 이준희 사장을 선임했다.",
+   "same_as": ""
+  }
+ },
+ "TB-bbad36ca": {
+  "cls": {
+   "id": "TB-bbad36ca",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "폴라리스오피스가 AI 해킹 대응을 내세워 금융권 계정 보안사업을 확대한다.",
+   "same_as": ""
+  }
+ },
+ "TB-a1254314": {
+  "cls": {
+   "id": "TB-a1254314",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "폴라리스AI가 SK인텔릭스와 웰니스 로봇을 공급한다.",
+   "same_as": ""
+  }
+ },
+ "TB-c66cb3cb": {
+  "cls": {
+   "id": "TB-c66cb3cb",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "에누리 가격비교에 따르면 12월 헬스 거래액이 20.8% 증가했다.",
+   "same_as": ""
+  }
+ },
+ "TB-d1af3aad": {
+  "cls": {
+   "id": "TB-d1af3aad",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "티사이언티픽이 정부 고성능컴퓨팅 지원사업에서 우수사례 1위로 뽑혔다.",
+   "same_as": ""
+  }
+ },
+ "TB-56d83669": {
+  "cls": {
+   "id": "TB-56d83669",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "한싹이 고립·은둔 청년 자립 지원 공로로 강동구청장 표창을 받았다.",
+   "same_as": ""
+  }
+ },
+ "TB-e7f498e9": {
+  "cls": {
+   "id": "TB-e7f498e9",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "케이웨더가 날씨측정기 2000대를 해외에 납품한다.",
+   "same_as": ""
+  }
+ },
+ "TB-b252f3d6": {
+  "cls": {
+   "id": "TB-b252f3d6",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 2,
+   "ko_summary": "SK스퀘어가 모빌리티 사업을 정리하고 반도체 투자사로서의 성격을 뚜렷이 하고 있다.",
+   "same_as": ""
+  }
+ },
+ "TB-4d4feca4": {
+  "cls": {
+   "id": "TB-4d4feca4",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "2027년 OCI 프리뷰로, 미국 태양광 정책의 반사이익을 보는 가운데 반도체소재가 성장을 이끈다는 내용이다.",
+   "same_as": ""
+  }
+ },
+ "TB-6bbbaefe": {
+  "cls": {
+   "id": "TB-6bbbaefe",
+   "category": "PE·VC",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "바인벤처스가 300억원 규모의 공간컴퓨팅 혁신펀드를 결성했다.",
+   "same_as": ""
+  }
+ },
+ "TB-f9654204": {
+  "cls": {
+   "id": "TB-f9654204",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "SJ투자가 설립 17년 만에 각자대표 체제로 전환하고 차민석 대표를 선임했다.",
+   "same_as": ""
+  }
+ },
+ "TB-a6a4e97d": {
+  "cls": {
+   "id": "TB-a6a4e97d",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "나우로보틱스가 AI 혁신 우수기업으로 인천광역시장 표창을 받았다.",
+   "same_as": ""
+  }
+ },
+ "TB-87faeb2f": {
+  "cls": {
+   "id": "TB-87faeb2f",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "나우로보틱스가 AI 혁신 우수기업으로 인천광역시장 표창을 받았다.",
+   "same_as": "TB-a6a4e97d"
+  }
+ },
+ "TB-5c6e2a7a": {
+  "cls": {
+   "id": "TB-5c6e2a7a",
+   "category": "기타",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "국민성장펀드가 기금 13조원으로 22조원의 투자를 끌어냈다는 생산적금융 점검 기사다.",
+   "same_as": ""
+  }
+ },
+ "TB-30cdd10c": {
+  "cls": {
+   "id": "TB-30cdd10c",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "CTA 회장이 60주년 CES를 두고 로봇 상용화에서 한국이 경쟁 우위에 있다고 말했다.",
+   "same_as": ""
+  }
+ },
+ "TB-2c64c769": {
+  "cls": {
+   "id": "TB-2c64c769",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "최명진 인스페이스 대표가 민간 정보 허브를 만들겠다는 구상을 밝힌 인터뷰다.",
+   "same_as": ""
+  }
+ },
+ "TB-5aea6e94": {
+  "cls": {
+   "id": "TB-5aea6e94",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "삼성전자와 SK하이닉스의 HBM4E 경쟁에서 고객 맞춤형이 승부처가 된다는 내용이다.",
+   "same_as": ""
+  }
+ },
+ "TB-d17caff6": {
+  "cls": {
+   "id": "TB-d17caff6",
+   "category": "지분투자",
+   "deal": true,
+   "priority": 2,
+   "ko_summary": "숙박 솔루션 업체 지냄이 105억원의 투자를 유치했다.",
+   "same_as": ""
+  },
+  "research": {
+   "summary": "숙박시설 위탁운영·스마트호텔 솔루션(프론트엑스) 기업 지냄이 105억원 규모 투자를 유치했다는 더벨 헤드라인이 확인된다. 이 금액은 헤드라인 기준이며 회사 보도자료나 타 언론 기사로는 확인하지 못했다. THE VC에는 푸른인베스트먼트가 지냄 Series B에 참여한 것으로 나오지만, 라운드 규모·밸류에이션·지분율·전체 투자자 구성은 공개 자료에서 찾지 못했다. 직전 라운드는 2023년 11월 Series A 135억원이다.",
+   "deal_type": "투자유치(VC/PE)",
+   "status": "불명",
+   "target": "\n<parameter name=\"name\">지냄",
+   "industry": "숙박시설 위탁운영·호스피탈리티 테크(스마트호텔 솔루션 프론트엑스)",
+   "listed": false,
+   "ticker": null,
+   "buyer": "푸른인베스트먼트 등(THE VC 기준 Series B 참여, 전체 투자자 미확인)",
+   "seller": null,
+   "amount_eok": 105,
+   "stake_pct": null,
+   "price_per_share_krw": null,
+   "consideration": null,
+   "stated_valuation": null,
+   "prior_round": "\n<parameter name=\"date\">2023-11",
+   "post_money_eok": null,
+   "note": "Series A 135억원 유치(THE VC). Post-money는 공개되지 않음.",
+   "financials": null,
+   "peers": [],
+   "key_points": [
+    "105억원은 더벨 헤드라인 기준 금액이며 독립 출처로는 미확인",
+    "THE VC 푸른인베스트먼트 페이지에 지냄 Series B 참여가 표시됨(2026-12 기준)",
+    "THE VC 기준 누적 투자 유치액은 약 217억원(금액 비공개 6건 제외)",
+    "프론트엑스 기반 B2B SaaS·가맹 확대 추진(연내 전국 100개 이상 가맹점 목표), 서울평가정보 기술평가 TI-1 획득(2026-06)",
+    "2026-12 부산시와 서부산권 노후숙박시설 현대화 MOU 체결(2030년까지 2천억원 규모 목표)"
+   ],
+   "notes": [
+    "THE VC는 2025년 매출을 100억~300억원 구간으로만 표기해 정확한 재무 수치는 확보하지 못함",
+    "투자 구조(신주/구주)와 밸류에이션은 확인되지 않음",
+    "회사 보도자료나 타 언론의 투자 유치 기사는 검색되지 않음"
+   ],
+   "sources": [
+    {
+     "title": "지냄(숙박시설 위탁운영) - 기업정보 - THE VC",
+     "url": "https://thevc.kr/jienem"
+    },
+    {
+     "title": "푸른인베스트먼트(투자조합) - THE VC",
+     "url": "https://thevc.kr/pureuninvestment"
+    },
+    {
+     "title": "지냄, AI 숙박 운영 플랫폼 ‘프론트엑스’ 고도화 - 스포츠경향",
+     "url": "https://sports.khan.co.kr/article/202607020017003/"
+    },
+    {
+     "title": "지냄, 부산시와 업무협약 체결 - 스포츠경향",
+     "url": "https://sports.khan.co.kr/article/202612180546003/"
+    }
+   ],
+   "confidence": "낮음"
+  }
+ },
+ "TB-58aee9df": {
+  "cls": {
+   "id": "TB-58aee9df",
+   "category": "M&A",
+   "deal": true,
+   "priority": 2,
+   "ko_summary": "CJ가 자회사로 편입한 곳을 두고 다우키움과 공동 경영을 본격화한다는 내용이다.",
+   "same_as": ""
+  },
+  "research": {
+   "summary": "CJ㈜는 중앙일보 주식 3966만3959주(지분율 36.0%)를 취득해 지주회사 자회사로 편입했다고 2026-12-28 공시했다. 취득분은 신주 3708만6640주와 구주 257만7319주로 구성되며 취득금액은 1918억7600만원이다. 이는 다우기술·사람인·CJ·신세계 컨소시엄이 2026-11-05 맺은 5200억원 규모의 제3자배정 유상증자(신주인수계약) 인수의 일부다. 공정위 기업결합 승인(12/22)과 납입(12/24)이 끝났다. 다우키움그룹(다우기술 34.36% + 사람인 12.92% = 47.28%)과 CJ·신세계 측(합산 47.27~47.28%)이 이사 3명씩을 추천하는 공동경영 체제이며, CJ 측 이석준 대표와 다우키움 측 허흥범 대표가 각자대표를 맡는다.",
+   "deal_type": "M&A(경영권)",
+   "status": "거래종결",
+   "target": {
+    "name": "중앙일보",
+    "industry": "신문 제조·판매(언론)",
+    "listed": false,
+    "ticker": null
+   },
+   "buyer": "CJ㈜ (다우기술·사람인·신세계와 컨소시엄 구성, CJ 단독 지분 36.0%)",
+   "seller": "중앙일보(제3자배정 유상증자 발행사), 구주는 기존 주주(중앙홀딩스·홍석현 회장 측 등으로 추정되나 출처에 매도자 특정 없음)",
+   "amount_eok": 1918.76,
+   "stake_pct": 36.0,
+   "consideration": "구주+신주",
+   "price_per_share_krw": 5000,
+   "stated_valuation": null,
+   "prior_round": null,
+   "financials": {
+    "year": null,
+    "revenue_eok": null,
+    "op_income_eok": null,
+    "net_income_eok": null,
+    "ebitda_eok": null,
+    "net_debt_eok": null,
+    "book_equity_eok": 1198
+   },
+   "peers": [],
+   "key_points": [
+    "CJ㈜ 지분 36.0%(3966만3959주): 신주 3708만6640주 + 구주 257만7319주, 지분가액 1918억7600만원(CJ 별도 자산총액의 5.7%)",
+    "컨소시엄 총 5200억원 제3자배정 유상증자: 신주 1억400만1주, 주당 5000원. 분담액은 다우기술 1900억, CJ 1854억, 신세계 731억, 사람인 714억원",
+    "다우키움(다우기술 34.36% + 사람인 12.92% = 47.28%) vs CJ·신세계 합산 약 47.27~47.28%의 균형 지분으로 이사 3명씩 추천",
+    "각자대표: CJ 측 이석준 미디어경쟁력강화추진단장(사업부문·발행인), 다우키움 측 허흥범 키다리스튜디오 대표(경영기획부문)",
+    "중앙일보는 2026년 6월 워크아웃에 들어갔고 인수대금은 채무 상환에 쓰인다. 기존 홍석현 측 지분은 80%대에서 4%대로 희석됐다"
+   ],
+   "notes": [
+    "금액 불일치: 공시 지분가액은 1918.76억원(신주+구주)이고, 보도된 CJ의 신주 투입액은 1854억원이다. 차이는 구주 매입분에서 나온 것으로 보이나 출처에 명시된 구주 매입가는 없다.",
+    "거래 전체 규모는 5200억원이다(다우기술 1900억, CJ 1854억, 신세계 731억, 사람인 714억원). 신세계는 재무적투자자(FI)로 참여했다.",
+    "재무 수치는 중앙일보 최근 사업연도 기준 자산총계 4946억, 부채총계 3748억, 자본총계 1198억원이다(아주경제). 사업연도와 매출·이익은 확인하지 못했다.",
+    "CJ가 2026-11-04 이사회에서 취득을 결정했고, 계약 체결은 11/5, 공정위 승인은 12/22, 납입은 12/24, 자회사 편입 공시는 12/28이다. CJ 티커는 001040이다."
+   ],
+   "sources": [
+    {
+     "title": "CJ, 중앙일보 자회사 편입…1919억원에 지분 36% 확보 (아주경제)",
+     "url": "https://www.ajunews.com/view/20261228181747008"
+    },
+    {
+     "title": "CJ, 중앙일보 지분 36% 취득..자회사 편입 완료 (브레이크뉴스)",
+     "url": "http://www.breaknews.com/1264788"
+    },
+    {
+     "title": "CJ, 중앙일보 자회사로 편입…1919억원에 지분 36% 확보 (데일리한국)",
+     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1439514"
+    },
+    {
+     "title": "CJ, 중앙일보 품었다…1919억원 투자해 자회사 편입 (EBN)",
+     "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1735333"
+    },
+    {
+     "title": "CJ·다우키움, 중앙일보 공동 인수 마무리 (Businesskorea)",
+     "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284772"
+    },
+    {
+     "title": "다우·CJ, 중앙일보에 5200억 투입 '공동경영' (파이낸셜뉴스)",
+     "url": "https://www.fnnews.com/news/202611042114036245"
+    }
+   ],
+   "confidence": "높음"
+  }
+ },
+ "TB-965b78ca": {
+  "cls": {
+   "id": "TB-965b78ca",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "LG이노텍이 로봇용 힘·토크 센서를 독자 개발했다.",
+   "same_as": ""
+  }
+ },
+ "TB-9579fd18": {
+  "cls": {
+   "id": "TB-9579fd18",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 2,
+   "ko_summary": "SK가 AI 플라이휠 전략에 따라 메모리 공급사에서 시스템 설계 업체로 넘어가려 100억달러를 베팅한다는 내용이다.",
+   "same_as": ""
+  }
+ },
+ "TB-2fab1673": {
+  "cls": {
+   "id": "TB-2fab1673",
+   "category": "M&A",
+   "deal": true,
+   "priority": 1,
+   "ko_summary": "하나자산신탁이 케이카 오산센터 매각을 본격적으로 추진한다.",
+   "same_as": ""
+  }
+ },
+ "TB-aaab7702": {
+  "cls": {
+   "id": "TB-aaab7702",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "1주의 가치와 가격을 주제로 한 thebell desk 칼럼이다.",
+   "same_as": ""
+  }
+ },
+ "TB-cb593c22": {
+  "cls": {
+   "id": "TB-cb593c22",
+   "category": "M&A",
+   "deal": true,
+   "priority": 2,
+   "ko_summary": "신한글로벌리츠가 첫 국내 투자처로 케이트윈타워를 낙점했다.",
+   "same_as": ""
+  },
+  "research": {
+   "summary": "신한글로벌액티브리츠(481850)가 자리츠 신한글로벌제1호위탁관리부동산투자회사를 통해 이지스광화문일반사모부동산투자신탁 제592-1호 수익증권(우선주) 150억좌를 150억원에 매입하기로 하고 2026-12-28 공시했다. 양도인은 KB증권(147억원)과 마제스티자산운용(3억원)이며, 기초자산은 광화문 케이트윈타워다. 매입자금은 12월 21일 납입된 자리츠 350억원 제3자배정 유상증자(신한리츠운용 대상) 대금이다. 12/20자 보도에서는 100억원 인수 예정이었으나 최종 공시는 150억원이다.",
+   "deal_type": "구주 지분거래",
+   "status": "계약체결",
+   "target": "\n<parameter name=\"name\">이지스광화문일반사모부동산투자신탁 제592-1호 (케이트윈타워 기초)",
+   "industry": "부동산 펀드(오피스)",
+   "listed": false,
+   "ticker": null,
+   "buyer": "신한글로벌제1호위탁관리부동산투자회사 (신한글로벌액티브리츠 481850 자리츠, 지분 84.45%)",
+   "seller": "KB증권(147억좌), 마제스티자산운용(3억좌)",
+   "amount_eok": 150,
+   "stake_pct": null,
+   "consideration": "구주",
+   "price_per_share_krw": null,
+   "stated_valuation": null,
+   "financials": null,
+   "prior_round": null,
+   "peers": [],
+   "key_points": [
+    "KB증권이 우선주를 총액 인수한 뒤 일부를 신한글로벌액티브리츠 자리츠가 셀다운 받는 구조",
+    "케이트윈타워 에쿼티 총 3,560억원 중 우선주 2,350억원",
+    "목표 우선주 연 배당수익률 약 6.98%, 매각차익 포함 연환산 IRR 10%",
+    "자리츠 350억원 제3자배정 유상증자(신한리츠운용 대상, 납입일 2026-12-21)로 재원 마련",
+    "임대율 100%, 주요 임차인 한국마이크로소프트·우리카드·종로구청, 지하6~지상16층 연면적 83,899㎡"
+   ],
+   "notes": [
+    "케이트윈타워는 2026-11 이지스자산운용이 약 1조500억원에 인수(연합뉴스 보도)",
+    "12/20 딜북 보도는 우선주 100억원 인수 예정, 12/28 공시는 150억원으로 확대",
+    "공시는 종속회사 수권절차 및 시장환경에 따라 변동 가능하며 변동 시 정정공시 예정",
+    "신한글로벌제1호리츠 보통주 475,000주+종류주 1,275,000주를 주당 2만원에 발행(액면 1,000원)"
+   ],
+   "sources": [
+    {
+     "title": "신한글로벌액티브리츠, 수익증권 150억좌 매입…케이트윈타워 기초자산 (파이낸스투데이)",
+     "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=412118"
+    },
+    {
+     "title": "신한글로벌액티브리츠, 광화문 케이트윈 타워에 150억 투자 (서울경제)",
+     "url": "https://m.sedaily.com/article/20131648"
+    },
+    {
+     "title": "[공시모음] 신한글로벌액티브리츠 케이트윈타워 수익증권 150억원 매입 (딜사이트)",
+     "url": "https://dealsite.co.kr/articles/175429"
+    },
+    {
+     "title": "우선주 쇼핑 나선 신한글로벌액티브리츠, 케이트윈타워 투자 (딜북뉴스)",
+     "url": "https://www.dealbook.co.kr/useonju-syoping-naseon-sinhangeulrobeolaegtibeuriceu-keiteuwintaweo-tuja/"
+    },
+    {
+     "title": "신한글로벌액티브리츠, 종속회사 350억 원 유상증자 (파이낸스투데이)",
+     "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=408541"
+    },
+    {
+     "title": "광화문 오피스 케이트윈타워, 1조원에 이지스운용이 인수 (연합뉴스)",
+     "url": "https://www.newstong.co.kr/view3.aspx?seq=14840603"
+    }
+   ],
+   "confidence": "높음"
+  }
+ },
+ "TB-5ec93939": {
+  "cls": {
+   "id": "TB-5ec93939",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "공모주 한 주에 담긴 선심을 다룬 thebell note 칼럼이다.",
+   "same_as": ""
+  }
+ },
+ "TB-ed50cfcb": {
+  "cls": {
+   "id": "TB-ed50cfcb",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "대기업 이사회에서 가장 많이 늘어난 안건은 계열사 계약이라는 분석이다.",
+   "same_as": ""
+  }
+ },
+ "TB-84cb6ef8": {
+  "cls": {
+   "id": "TB-84cb6ef8",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "신한투자증권이 DCM 핵심 보직을 재정비하면서 신디케이션부장에 김진익을 앉혔다.",
+   "same_as": ""
+  }
+ },
+ "TB-95efeb67": {
+  "cls": {
+   "id": "TB-95efeb67",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "신한투자증권이 IPO 3부 체제를 부활시키고 김민정·김민철 부서장을 발탁했다.",
+   "same_as": ""
+  }
+ },
+ "TB-510cd4ab": {
+  "cls": {
+   "id": "TB-510cd4ab",
+   "category": "기타",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "이재용 회장이 반도체 타운홀 미팅으로 새해를 시작한다.",
+   "same_as": ""
+  }
+ },
+ "TB-24953752": {
+  "cls": {
+   "id": "TB-24953752",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "iM금융 차기 리더 시리즈로, 황병우 회장이 연임해 시중금융그룹 위상을 높여야 한다는 내용이다.",
+   "same_as": ""
+  }
+ },
+ "TB-c39eafaa": {
+  "cls": {
+   "id": "TB-c39eafaa",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "한세그룹은 김석환 중심의 2세 경영이 안착했고 삼남매 역할 분담도 마무리됐다.",
+   "same_as": ""
+  }
+ },
+ "TB-a979c667": {
+  "cls": {
+   "id": "TB-a979c667",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "아티스트컴퍼니가 김동래 전 래몽래인 대표를 상대로 한 손해배상 소송에서 최종 승소했다.",
+   "same_as": ""
+  }
+ },
+ "TB-0eb76383": {
+  "cls": {
+   "id": "TB-0eb76383",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "아티스트컴퍼니가 김동래 전 래몽래인 대표를 상대로 한 손해배상 소송에서 최종 승소했다.",
+   "same_as": "TB-a979c667"
+  }
+ },
+ "TB-924c55d2": {
+  "cls": {
+   "id": "TB-924c55d2",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "포스코인터내셔널이 인도네시아 PNG 사업의 수익화를 앞당겨 LNG 투자 부담을 덜게 됐다.",
+   "same_as": ""
+  }
+ },
+ "TB-533b69e7": {
+  "cls": {
+   "id": "TB-533b69e7",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "원더바스 '슬라이스 세럼'이 엘르 뷰티 어워즈를 수상했다.",
+   "same_as": ""
+  }
+ },
+ "TB-0058f748": {
+  "cls": {
+   "id": "TB-0058f748",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "키움증권이 WM 조직을 고객자산과 퇴직연금 2본부 체제로 바꿨다.",
+   "same_as": ""
+  }
+ },
+ "TB-11f44f3d": {
+  "cls": {
+   "id": "TB-11f44f3d",
+   "category": "M&A",
+   "deal": true,
+   "priority": 1,
+   "ko_summary": "제놀루션이 대출을 차환한 뒤 사옥을 매각해 신사업 투자 여력을 넓힌다.",
+   "same_as": ""
+  }
+ },
+ "TB-b9c91be3": {
+  "cls": {
+   "id": "TB-b9c91be3",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "원더바스 '슬라이스 세럼'이 엘르 뷰티 어워즈를 수상했다.",
+   "same_as": "TB-533b69e7"
+  }
+ },
+ "TB-5925475c": {
+  "cls": {
+   "id": "TB-5925475c",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "은행장 승계 공식이 달라진 가운데 차세대 금융 적임자를 두고 혁신과 파격 중 무엇을 택할지 다룬 영상이다.",
+   "same_as": ""
+  }
+ },
+ "TB-6d5b866d": {
+  "cls": {
+   "id": "TB-6d5b866d",
+   "category": "DCM·크레딧",
+   "deal": false,
+   "priority": 2,
+   "ko_summary": "LG에너지솔루션이 수익성 둔화로 내년에도 공모채 발행 규모를 1조원 밑으로 유지할 전망이다.",
+   "same_as": ""
+  }
+ },
+ "TB-1860ac8c": {
+  "cls": {
+   "id": "TB-1860ac8c",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "일본이 독점하던 핵심 소재에 도전하는 아크로멧의 승부수를 다룬 인터뷰 영상이다.",
+   "same_as": ""
+  }
+ },
+ "TB-0e02076a": {
+  "cls": {
+   "id": "TB-0e02076a",
+   "category": "지분투자",
+   "deal": true,
+   "priority": 3,
+   "ko_summary": "LG전자에서 분사한 스펙트라브레인이 기업가치 630억원을 기준으로 130억원을 조달했다.",
+   "same_as": ""
+  },
+  "research": {
+   "summary": "LG전자가 AI 영상분석 플랫폼 EVA 사업을 분사해 2026년 9월 15일 스펙트라브레인 법인을 설립했다. 설립 직후 SBVA·뮤렉스파트너스 등 VC와 사업 파트너 볼트테크·메가존클라우드가 시드 투자자로 참여했다. 지분 구조는 조봉수 CEO 등 창업 멤버가 최대주주, 외부 투자자가 2대 주주, LG전자(19.9%)가 3대 주주다. 130억원 조달과 630억원 몸값은 더벨 헤드라인에만 나오며, 공개 자료로는 확인하지 못했다. 630억원이 프리머니인지 포스트머니인지도 확인되지 않는다.",
+   "deal_type": "투자유치(VC/PE)",
+   "status": "거래종결",
+   "target": "\n<parameter name=\"name\">스펙트라브레인",
+   "industry": "AI 영상분석(피지컬 AI 플랫폼 EVA), 산업안전·보안 관제",
+   "listed": false,
+   "ticker": null,
+   "buyer": "SBVA, 뮤렉스파트너스, 볼트테크, 메가존클라우드 등 (더벨 헤드라인의 130억원 조달 참여자와 동일한지는 미확인)",
+   "seller": null,
+   "amount_eok": 130,
+   "stake_pct": null,
+   "consideration": "신주",
+   "price_per_share_krw": null,
+   "stated_valuation": "\n<parameter name=\"equity_100_eok\">630",
+   "pre_money_eok": null,
+   "post_money_eok": null,
+   "ev_eok": null,
+   "financials": null,
+   "prior_round": null,
+   "peers": [],
+   "key_points": [
+    "2026-09-15 LG전자 EVA 사업 스핀오프로 법인 설립, 조봉수 전 LG전자 상무가 CEO를 맡음",
+    "시드 투자자: SBVA(일본계 VC), 뮤렉스파트너스, 볼트테크, 메가존클라우드",
+    "지분 순위: 창업 멤버(1대), 외부 투자자(2대), LG전자 19.9%(3대)",
+    "조 CEO는 성장 시 LG전자가 재인수할 가능성도 언급",
+    "130억원 조달과 630억원 몸값은 더벨 헤드라인 기준이며 별도 공개 출처로는 미확인"
+   ],
+   "notes": [
+    "630억원이 프리머니인지 포스트머니인지 헤드라인만으로 구분되지 않아 equity_100_eok에만 기재함",
+    "THE VC에는 2026-09-18 시드 1건(투자자 4곳)만 있고 금액은 비공개로 표시됨. 12월 말 헤드라인이 9월 시드 라운드를 다룬 것인지 후속 라운드인지 확인하지 못함",
+    "신주 여부(consideration)는 신설 법인 투자 구조에 따른 추정이며 출처에서 명시되지 않음",
+    "스펙트라브레인은 신설 법인이라 연간 재무 실적이 없음"
+   ],
+   "sources": [
+    {
+     "title": "LG전자서 독립한 스펙트라브레인, 네이버·메가존 업고 사업 확장 (뉴스웨이)",
+     "url": "https://newsway.co.kr/news/view?ud=2026121015495021545"
+    },
+    {
+     "title": "스펙트라브레인(EVA) - 기업정보 (THE VC)",
+     "url": "https://thevc.kr/spectrabrain"
+    },
+    {
+     "title": "스펙트라브레인 투자자 (THE VC)",
+     "url": "https://thevc.kr/spectrabrain/fundings"
+    },
+    {
+     "title": "LG전자, 비전AI 사업 분사 추진…'스펙트라브레인' 출범 (서울경제)",
+     "url": "https://www.sedaily.com/article/20091520"
+    },
+    {
+     "title": "LG전자, EVA 사업 연내 분사 추진 (FETV)",
+     "url": "https://www.fetv.co.kr/news/articleView.html?idxno=310288"
+    }
+   ],
+   "confidence": "낮음"
+  }
+ },
+ "TB-de9534de": {
+  "cls": {
+   "id": "TB-de9534de",
+   "category": "기타",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "한투리얼에셋 밀라노펀드가 반대매수청구 미지급금 문제로 골머리를 앓고 있다.",
+   "same_as": ""
+  }
+ },
+ "TB-4002da35": {
+  "cls": {
+   "id": "TB-4002da35",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "한국금융지주의 보험업 플랜B로, 흑자 전환과 그룹 협업을 맡을 카디프생명 경영진을 짚은 기사다.",
+   "same_as": ""
+  }
+ },
+ "TB-be6cddf9": {
+  "cls": {
+   "id": "TB-be6cddf9",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "DL이앤씨가 'e편한세상 센텀 리버루체' 주택전시관을 열었다.",
+   "same_as": ""
+  }
+ },
+ "TB-d6ace8fa": {
+  "cls": {
+   "id": "TB-d6ace8fa",
+   "category": "PE·VC",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "컴퍼니케이가 구다이글로벌에 추가 투자하면서 86억원 규모 펀드를 결성했다.",
+   "same_as": ""
+  }
+ },
+ "TB-824139ab": {
+  "cls": {
+   "id": "TB-824139ab",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "시지메드텍이 임플란트 생산을 내재화하고 인체조직 CDMO 사업에 속도를 낸다.",
+   "same_as": ""
+  }
+ },
+ "TB-c58d9eb8": {
+  "cls": {
+   "id": "TB-c58d9eb8",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "시지메드텍이 임플란트 생산을 내재화하고 인체조직 CDMO 사업에 속도를 낸다.",
+   "same_as": "TB-824139ab"
+  }
+ },
+ "TB-7445c0ee": {
+  "cls": {
+   "id": "TB-7445c0ee",
+   "category": "PE·VC",
+   "deal": true,
+   "priority": 2,
+   "ko_summary": "IMM PE가 LP와 공감대를 이룬 가운데 에이블씨엔씨 매각 속도를 조절한다.",
+   "same_as": ""
+  },
+  "research": {
+   "summary": "최대주주 IMM PE(SPC 리프앤바인, 지분 61.52%)는 2022년 9월 크레디트스위스를 주관사로 에이블씨엔씨 매각에 나섰지만 불발됐고, 2023년 상시 매각으로 전환했다. 2024년 7월에는 지분 매각을 고려하지 않는다고 공시했다. 2025년 7월에는 삼정KPMG를 주관사로 어퓨 분리 매각을 추진했으나, 2026년 6월경 보도에 따르면 어퓨 매각이 중단돼 IMM PE가 회사 전체의 몸값을 다시 설정해야 하는 상황이다. 12/28자 더벨 헤드라인(매각 속도 조절, LP와 공감대)의 본문은 열람하지 않았고, 공개 자료에서 확정된 매각 가격·매수자·일정은 확인되지 않았다.",
+   "deal_type": "M&A(경영권)",
+   "status": "검토·추진",
+   "target": "\n<parameter name=\"name\">에이블씨엔씨",
+   "industry": "화장품(미샤·어퓨 브랜드)",
+   "listed": true,
+   "ticker": "078520",
+   "seller": "IMM PE (SPC 리프앤바인, 로즈골드3호 블라인드펀드)",
+   "buyer": null,
+   "stake_pct": 61.52,
+   "amount_eok": null,
+   "consideration": "구주",
+   "price_per_share_krw": null,
+   "stated_valuation": null,
+   "financials": "\n<parameter name=\"year\">2025",
+   "revenue_eok": 2420,
+   "op_income_eok": 177,
+   "net_income_eok": 137,
+   "ebitda_eok": null,
+   "net_debt_eok": null,
+   "book_equity_eok": null,
+   "prior_round": "\n<parameter name=\"date\">2017-04",
+   "post_money_eok": null,
+   "note": "IMM PE가 서영필 전 회장 지분 25.5%를 1882억원에 인수한 뒤 공개매수·유상증자를 거쳐 지분 61.52%를 확보했다. 투입 자금은 보도마다 약 3900억~4200억원으로 다르다.",
+   "key_points": [
+    "IMM PE는 2017년 인수 이후 약 10년째 지분 61.52%를 보유 중이다. 투입 자금은 약 4000억원이고 인수금융은 보도마다 1200억~1630억원으로 다르다.",
+    "2022년 9월 매각 추진 → 2023년 6월 상시 매각 전환 → 2024년 7월 지분 매각 미고려 공시 → 2025년 7월 어퓨 분리 매각 추진(삼정KPMG) → 2026년 중반 어퓨 매각 중단 보도.",
+    "2025년 연결 실적은 매출 2420억원, 영업이익 177억원(잠정공시)이다. 해외 매출 비중이 68%이고 4년 연속 흑자다.",
+    "2022년 9월 당시 시가총액은 약 1565억원이었고, 2025년 7월 한경 보도 기준으로는 약 2400억원이었다.",
+    "2023년 330억원 중간배당 등 배당으로 투자금을 일부 회수해 왔다."
+   ],
+   "notes": [
+    "더벨 본문은 열람하지 않았고, '속도 조절'과 'LP 공감대'는 헤드라인 표현만 확인했다. 공개 자료로는 2026년 12월 시점의 구체적 매각 조건을 확인하지 못했다.",
+    "2025년 영업이익은 잠정공시 177억원이고, 주총 보도·3자 집계는 180억원이다. 순이익은 잠정공시 약 137억원, 3자 집계는 141억원으로 차이가 있다. 면세 부문은 중단사업으로 재분류됐다.",
+    "지분율은 일부 보도에서 59.2%(2022년 9월 MT 보도)로도 나오며, 다수 보도는 61.52%다.",
+    "어퓨 분리 매각 중단은 2026년 6월경 비즈니스포스트 보도(게재일 기준 추정)에서 확인했고, 공식 공시는 확인하지 못했다."
+   ],
+   "sources": [
+    {
+     "title": "비즈니스포스트 - 에이블씨엔씨 인수한 사모펀드 투자금 회수에 하세월, 미샤 '글로벌 흥행' 증명이 열쇠",
+     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=439375"
+    },
+    {
+     "title": "한국경제 - IMM PE, K뷰티 1세대 미샤서 어퓨 분리 매각 추진",
+     "url": "https://www.hankyung.com/article/202507186220r"
+    },
+    {
+     "title": "이투데이 - 에이블씨엔씨, 작년 영업익 177억원 전년比 2.7%↓",
+     "url": "https://www.etoday.co.kr/news/view/2555831"
+    },
+    {
+     "title": "디지털투데이(네이트) - 에이블씨엔씨 2025년 4분기 실적 공시",
+     "url": "https://news.nate.com/view/20260211n40106"
+    },
+    {
+     "title": "시사위크 - IMM PE, 에이블씨엔씨 2년 만에 매각 추진 철회",
+     "url": "https://www.sisaweek.com/news/articleView.html?idxno=216328"
+    },
+    {
+     "title": "머니투데이 - IMM PE, 중저가 화장품 브랜드 '미샤' 매각 나서",
+     "url": "https://www.mt.co.kr/stock/2022/09/15/2022091521431869765"
+    }
+   ],
+   "confidence": "낮음"
+  }
+ },
+ "TB-e4c14f67": {
+  "cls": {
+   "id": "TB-e4c14f67",
+   "category": "지분투자",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "에이이에스텍이 수소 가스터빈 시장 공략을 위해 시리즈A 투자 유치를 추진한다.",
+   "same_as": ""
+  }
+ },
+ "TB-89828369": {
+  "cls": {
+   "id": "TB-89828369",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "코스닥에 승강제가 도입되면 성장주 시장이 어떻게 바뀔지 짚은 기사다.",
+   "same_as": ""
+  }
+ },
+ "TB-058e71eb": {
+  "cls": {
+   "id": "TB-058e71eb",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "한국종합기술이 연료전지 사업을 EPC에서 운영까지 확장한다.",
+   "same_as": ""
+  }
+ },
+ "TB-54d75e6c": {
+  "cls": {
+   "id": "TB-54d75e6c",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "보험사의 해약환급금준비금 적립 부담이 줄어든다.",
+   "same_as": ""
+  }
+ },
+ "TB-1ac8b1f8": {
+  "cls": {
+   "id": "TB-1ac8b1f8",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "CJ프레시웨이 '식봄'의 통합배송 고객이 1년 새 92% 늘었다.",
+   "same_as": ""
+  }
+ },
+ "TB-48d70241": {
+  "cls": {
+   "id": "TB-48d70241",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "DL이앤씨가 원가관리 체계를 일원화하려고 구매조직을 본부에서 분리한다.",
+   "same_as": ""
+  }
+ },
+ "TB-4ef681d5": {
+  "cls": {
+   "id": "TB-4ef681d5",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "카카오가 보안 성과를 보상에 반영하고 CEO와 이사회가 이중으로 감독한다.",
+   "same_as": ""
+  }
+ },
+ "TB-24b5cd9c": {
+  "cls": {
+   "id": "TB-24b5cd9c",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "플리토의 AI 통번역 '보글 스테이지'가 3년간 1350건 도입됐다.",
+   "same_as": ""
+  }
+ },
+ "TB-10297f30": {
+  "cls": {
+   "id": "TB-10297f30",
+   "category": "IPO",
+   "deal": false,
+   "priority": 2,
+   "ko_summary": "태양광 플랫폼 기업 엔라이튼이 내년 1분기 상장 예비심사를 청구할 예정이다.",
+   "same_as": ""
+  }
+ },
+ "TB-f24593c9": {
+  "cls": {
+   "id": "TB-f24593c9",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "폴라리스AI파마가 큐리오사와 손잡고 차세대 약물전달 소재 사업을 공략한다.",
+   "same_as": ""
+  }
+ },
+ "TB-a0a64cf3": {
+  "cls": {
+   "id": "TB-a0a64cf3",
+   "category": "M&A",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "매각이 표류하는 KDB생명에서 정상화를 맡은 김병철 대표는 본업 경쟁력 회복이 관건이다.",
+   "same_as": ""
+  }
+ },
+ "TB-87734337": {
+  "cls": {
+   "id": "TB-87734337",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "신한운용이 SOL AI전력TOP2플러스 ETF로 'TOP2 ETF' 라인업을 전력기기로 넓힌다.",
+   "same_as": ""
+  }
+ },
+ "TB-2114e42c": {
+  "cls": {
+   "id": "TB-2114e42c",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "삼성물산이 8년간 키운 태양광 개발사업을 직접 운영으로 확장한다.",
+   "same_as": ""
+  }
+ },
+ "TB-144eb299": {
+  "cls": {
+   "id": "TB-144eb299",
+   "category": "기타",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "미국의 대중 반도체 수출통제법이 발효 수순에 들어가면서 SK하이닉스 주가가 하락했다.",
+   "same_as": ""
+  }
+ },
+ "TB-eae52e4a": {
+  "cls": {
+   "id": "TB-eae52e4a",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "카카오스타일이 글로벌 K뷰티 플랫폼 '피어나'를 접는다.",
+   "same_as": ""
+  }
+ },
+ "TB-91d0035d": {
+  "cls": {
+   "id": "TB-91d0035d",
+   "category": "PE·VC",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "더함파트너스가 출자시장에서 두각을 나타내며 설립 6년 만에 운용자산 1조원 클럽 진입을 앞두고 있다.",
+   "same_as": ""
+  }
+ },
+ "TB-3edd063e": {
+  "cls": {
+   "id": "TB-3edd063e",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "더벨 제조 산업 섹션 페이지로, 기사 내용은 확인되지 않는다.",
+   "same_as": ""
+  }
+ },
+ "TB-fa7d4c49": {
+  "cls": {
+   "id": "TB-fa7d4c49",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "나우로보틱스가 국산 NPU를 적용한 산업용 휴머노이드 성과를 공개했다.",
    "same_as": ""
   }
  }
