@@ -1,14 +1,4 @@
 {
- "TB-cd98e786": {
-  "cls": {
-   "id": "TB-cd98e786",
-   "category": "M&A",
-   "deal": false,
-   "priority": 2,
-   "ko_summary": "엔씨켐을 키운 삼양홀딩스가 반도체 소재 분야 M&A에 다시 나섰다.",
-   "same_as": ""
-  }
- },
  "TB-1f604a75": {
   "cls": {
    "id": "TB-1f604a75",
@@ -176,36 +166,6 @@
    "deal": false,
    "priority": 1,
    "ko_summary": "서기원 체제의 국민은행에서 KB금융지주 겸직 임원이 늘었다.",
-   "same_as": ""
-  }
- },
- "TB-e532a3e2": {
-  "cls": {
-   "id": "TB-e532a3e2",
-   "category": "인사·지배구조",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "KT와 한화의 우주사업 수장이 나란히 교체됐다.",
-   "same_as": ""
-  }
- },
- "TB-f4796d8c": {
-  "cls": {
-   "id": "TB-f4796d8c",
-   "category": "기타",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "SK하이닉스가 HBM4E 8단 32GB 제품을 업계 최초로 양산한다.",
-   "same_as": ""
-  }
- },
- "TB-361516f9": {
-  "cls": {
-   "id": "TB-361516f9",
-   "category": "기타",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "12월 28~31일 주요 기업의 IR 일정 목록이다.",
    "same_as": ""
   }
  },
@@ -1185,16 +1145,6 @@
    "same_as": ""
   }
  },
- "TB-89828369": {
-  "cls": {
-   "id": "TB-89828369",
-   "category": "기타",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "코스닥에 승강제가 도입되면 성장주 시장이 어떻게 바뀔지 짚은 기사다.",
-   "same_as": ""
-  }
- },
  "TB-058e71eb": {
   "cls": {
    "id": "TB-058e71eb",
@@ -1332,26 +1282,6 @@
    "deal": false,
    "priority": 1,
    "ko_summary": "더함파트너스가 출자시장에서 두각을 나타내며 설립 6년 만에 운용자산 1조원 클럽 진입을 앞두고 있다.",
-   "same_as": ""
-  }
- },
- "TB-3edd063e": {
-  "cls": {
-   "id": "TB-3edd063e",
-   "category": "기타",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "더벨 제조 산업 섹션 페이지로, 기사 내용은 확인되지 않는다.",
-   "same_as": ""
-  }
- },
- "TB-fa7d4c49": {
-  "cls": {
-   "id": "TB-fa7d4c49",
-   "category": "기타",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "나우로보틱스가 국산 NPU를 적용한 산업용 휴머노이드 성과를 공개했다.",
    "same_as": ""
   }
  },
@@ -2159,26 +2089,6 @@
    "same_as": ""
   }
  },
- "TB-ebf93ffd": {
-  "cls": {
-   "id": "TB-ebf93ffd",
-   "category": "기타",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "센스톤이 OT 보안 국제표준 IEC 62443-4-1·4-2 인증을 획득했다.",
-   "same_as": "TB-e6e0e98f"
-  }
- },
- "TB-5e9c59d4": {
-  "cls": {
-   "id": "TB-5e9c59d4",
-   "category": "실적·전략",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "태성이 고려아연과 개발한 복합동박이 산업용 드론 배터리에 적용됐다.",
-   "same_as": "TB-36dbe0a9"
-  }
- },
  "TB-f9141f0f": {
   "cls": {
    "id": "TB-f9141f0f",
@@ -2796,13 +2706,881 @@
    "same_as": ""
   }
  },
- "TB-c2dfa6f0": {
+ "TB-1c2886fa": {
   "cls": {
-   "id": "TB-c2dfa6f0",
+   "id": "TB-1c2886fa",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "에피소드컴퍼니와 휴먼에이가 AI 영상 제작 솔루션을 선보였다.",
+   "same_as": ""
+  }
+ },
+ "TB-1855eba3": {
+  "cls": {
+   "id": "TB-1855eba3",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "에피소드컴퍼니와 휴먼에이가 AI 영상 제작 솔루션을 선보였다(i-point 게재).",
+   "same_as": "TB-1c2886fa"
+  }
+ },
+ "TB-ed377948": {
+  "cls": {
+   "id": "TB-ed377948",
+   "category": "PE·VC",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "성장금융 혁신성장펀드 GP에 자산운용사 9곳이 선정돼 쏠림 현상이 나타났다.",
+   "same_as": ""
+  }
+ },
+ "TB-d8bf9cb0": {
+  "cls": {
+   "id": "TB-d8bf9cb0",
+   "category": "지분투자",
+   "deal": true,
+   "priority": 1,
+   "ko_summary": "성호전자 최대주주가 52억원 규모의 지분을 추가로 매입했다.",
+   "same_as": ""
+  }
+ },
+ "TB-22f74a40": {
+  "cls": {
+   "id": "TB-22f74a40",
+   "category": "M&A",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "M&A가 끝난 뒤에도 남는 계약상 후속 과제가 이사회의 몫으로 돌아왔다는 기획 기사다.",
+   "same_as": ""
+  }
+ },
+ "TB-083cf772": {
+  "cls": {
+   "id": "TB-083cf772",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "자사주 의무소각 반환점 시점에서 SK는 자사주 비중을 4%대로 줄였지만 롯데지주는 23.7%를 그대로 보유하고 있다.",
+   "same_as": ""
+  }
+ },
+ "TB-3d94b450": {
+  "cls": {
+   "id": "TB-3d94b450",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "동국제강이 이치광 대표를 선임했고, 오너 4세 장선익의 합류가 예고됐다.",
+   "same_as": ""
+  }
+ },
+ "TB-e2661935": {
+  "cls": {
+   "id": "TB-e2661935",
+   "category": "DCM·크레딧",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "롯데의 단기성 차입금이 21조원에 달하며 내년 상반기에 만기가 집중돼 있다.",
+   "same_as": ""
+  }
+ },
+ "TB-86b6ddd4": {
+  "cls": {
+   "id": "TB-86b6ddd4",
    "category": "인사·지배구조",
    "deal": false,
    "priority": 0,
-   "ko_summary": "두산로보틱스가 미국법인 CFO에 전략통인 이상공을 선임했다.",
+   "ko_summary": "강대오 신한펀드 대표 내정자가 신한금융의 차세대 경영진으로 도약하고 있다.",
+   "same_as": ""
+  }
+ },
+ "TB-03fed030": {
+  "cls": {
+   "id": "TB-03fed030",
+   "category": "PE·VC",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "바이오벤처 투자가 B등급 수준으로 떨어졌다는 칼럼이다.",
+   "same_as": ""
+  }
+ },
+ "TB-47a850e1": {
+  "cls": {
+   "id": "TB-47a850e1",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "김성욱 iM캐피탈 대표가 연임했으며, 리빌딩 다음 과제는 효율이라는 인사 기사다.",
+   "same_as": ""
+  }
+ },
+ "TB-a626d582": {
+  "cls": {
+   "id": "TB-a626d582",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "숫자로 드러나지 않는 리스크를 다룬 취재노트다.",
+   "same_as": ""
+  }
+ },
+ "TB-33750e4b": {
+  "cls": {
+   "id": "TB-33750e4b",
+   "category": "PE·VC",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "지앤피인베스트먼트가 1672억원 규모 국민성장펀드를 1차 클로징했다.",
+   "same_as": ""
+  }
+ },
+ "TB-d83db022": {
+  "cls": {
+   "id": "TB-d83db022",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "인체조직 산업이 법 제정 22년 만에 치료·재건에서 미용으로 영역을 넓히고 있다.",
+   "same_as": ""
+  }
+ },
+ "TB-5eda94e9": {
+  "cls": {
+   "id": "TB-5eda94e9",
+   "category": "PE·VC",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "대웅의 신생 CVC가 신약개발부터 디지털 치료까지 헬스케어 전 주기에 투자한다.",
+   "same_as": ""
+  }
+ },
+ "TB-b5836711": {
+  "cls": {
+   "id": "TB-b5836711",
+   "category": "기타",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "SK하이닉스가 노광장비에만 21조원을 투입하며 장비가 순차적으로 공급된다.",
+   "same_as": ""
+  }
+ },
+ "TB-8799e349": {
+  "cls": {
+   "id": "TB-8799e349",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "이연제약이 게르베의 재무를 재정비하며 이를 조영제 협상의 지렛대로 삼으려 한다.",
+   "same_as": ""
+  }
+ },
+ "TB-7e210c78": {
+  "cls": {
+   "id": "TB-7e210c78",
+   "category": "신주발행",
+   "deal": true,
+   "priority": 3,
+   "ko_summary": "보스턴다이내믹스가 1조원 규모 유상증자를 추진한다.",
+   "same_as": ""
+  },
+  "research": {
+   "summary": "한경 단독 보도(12/30)에 따르면 현대차그룹 로봇 계열사 보스턴다이내믹스가 2028년 아틀라스 양산에 필요한 R&D·생산시설 자금을 마련하려고 이르면 2027년 초 1조원대 유상증자를 추진한다. 현대차그룹과 정의선 회장이 3분기 소프트뱅크 잔여 지분을 인수해 100%를 확보한 뒤 처음 하는 증자다. 주요 계열사가 신주를 인수하는 방식이 유력하다. 구체적인 규모와 시기는 이사회 의결로 확정되며, 회사나 현대차그룹의 공식 발표나 공시는 확인되지 않았다.",
+   "deal_type": "신주발행(유상증자)",
+   "status": "검토·추진",
+   "target": "\n<parameter name=\"name\">보스턴다이내믹스",
+   "industry": "로보틱스(휴머노이드·4족보행 로봇)",
+   "listed": false,
+   "ticker": null,
+   "buyer": "HMG글로벌(현대차·기아·현대모비스), 정의선 회장, 현대글로비스 등 기존 주주(유력, 미확정)",
+   "seller": null,
+   "amount_eok": 10000,
+   "consideration": "신주",
+   "stake_pct": null,
+   "price_per_share_krw": null,
+   "stated_valuation": null,
+   "financials": "\n<parameter name=\"year\">2025",
+   "revenue_eok": null,
+   "op_income_eok": null,
+   "ebitda_eok": null,
+   "net_income_eok": -5284,
+   "book_equity_eok": null,
+   "net_debt_eok": null,
+   "prior_round": "\n<parameter name=\"date\">2026-05~2026-08",
+   "post_money_eok": null,
+   "note": "작년 8월과 올해 5~6월 두 차례 납입된 증자 대금은 합계 약 1조2230억원으로 추산된다(한경). 증자 후 기업가치는 공식 공개된 바 없다.",
+   "key_points": [
+    "규모는 1조원대로 전망되며, 정확한 금액은 확정되지 않았다. 표의 amount_eok 10000은 '1조'를 그대로 기록한 값이다.",
+    "시기는 이르면 2027년 초이며, 구체적인 규모와 시기는 이사회 의결로 확정된다.",
+    "2026년 3분기 누적 매출은 1360억원, 순손실은 6266억원이다. 2025년 연간 순손실 5284억원을 9개월 만에 넘어섰다.",
+    "자본총계는 2026년 6월 말 5680억원에서 9월 말 2748억원으로 줄었다.",
+    "현재 주주는 HMG글로벌 62.5%, 정의선 회장 25%, 현대글로비스 12.5%다. 그룹 내부에서는 외부 투자자 참여 가능성을 낮게 본다. 구글·엔비디아의 제3자 배정 참여 관측도 있었다."
+   ],
+   "peers": [],
+   "notes": [
+    "2025년 연간 매출은 확인하지 못해 null로 두었다. 순손실 5284억원은 한경 보도 기준이다. 일부 매체는 2024년 순손실을 4405억원으로 보도했다.",
+    "자본총계 2748억원은 2026년 9월 말 기준이어서 연간 재무 항목에는 넣지 않았다.",
+    "영문 매체는 '1조원 이상(약 7.5억 달러)'으로 보도했다. 한국신용신문은 시기를 '2027년 초'로 표기했는데, 이는 한경 보도의 '내년 초'와 같은 뜻이다.",
+    "투자자별 인수 지분율과 발행가는 공개되지 않았다. 지분율에 따라 참여하면 1조원 증자 시 정 회장은 약 2500억원이 필요하다(인베스트조선)."
+   ],
+   "sources": [
+    {
+     "title": "[단독] 보스턴다이내믹스, 1조 유상증자 추진 (한국경제)",
+     "url": "https://www.hankyung.com/article/2026123019101"
+    },
+    {
+     "title": "현대차 보스턴다이내믹스 1조원 증자로 2028년 아틀라스 양산 (한국신용신문)",
+     "url": "https://www.creditnews.kr/news/articleView.html?idxno=34402"
+    },
+    {
+     "title": "이젠 연례행사가 된 '현대차' 보스턴다이내믹스의 증자 (인베스트조선)",
+     "url": "https://www.investchosun.com/site/data/html_dir/2026/11/19/2026111980136.html"
+    },
+    {
+     "title": "Hyundai Weighs $750 Million Boston Dynamics Funding for Atlas: Report",
+     "url": "https://eletric-vehicles.com/humanoid-robots/boston-dynamics/hyundai-weighs-750-million-boston-dynamics-funding-for-atlas-report/"
+    }
+   ],
+   "confidence": "중간"
+  }
+ },
+ "TB-0d58b1c8": {
+  "cls": {
+   "id": "TB-0d58b1c8",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "한국펀드평가의 '모두의펀드'가 내달 공식 개시된다.",
+   "same_as": ""
+  }
+ },
+ "TB-91a33e51": {
+  "cls": {
+   "id": "TB-91a33e51",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "닷이 훈맹정음 100주년 특별전에 '닷 패드'를 전시한다(i-point).",
+   "same_as": ""
+  }
+ },
+ "TB-1e750232": {
+  "cls": {
+   "id": "TB-1e750232",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "삼성SDI가 북미 완성차 합작을 마무리하고 ESS 독자노선을 택한다.",
+   "same_as": ""
+  }
+ },
+ "TB-6e07dfc5": {
+  "cls": {
+   "id": "TB-6e07dfc5",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "HL D&I한라가 재무·건축·개발 부문 임원을 나란히 승진시켰다.",
+   "same_as": ""
+  }
+ },
+ "TB-e74721cc": {
+  "cls": {
+   "id": "TB-e74721cc",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "포스코 차기 회장 후보군이 32명에서 33명으로 늘었고 이번에는 현직도 경쟁에 뛰어든다.",
+   "same_as": ""
+  }
+ },
+ "TB-8a27097c": {
+  "cls": {
+   "id": "TB-8a27097c",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "하이퍼엑셀이 태국에서 해외 실증에 나서며 고객사 확보를 시작한다.",
+   "same_as": ""
+  }
+ },
+ "TB-3af1d948": {
+  "cls": {
+   "id": "TB-3af1d948",
+   "category": "M&A",
+   "deal": true,
+   "priority": 3,
+   "ko_summary": "위메이드 매각이 또 지연되면서 잔금 4839억원의 납입이 해를 넘기게 됐다.",
+   "same_as": ""
+  },
+  "research": {
+   "summary": "위메이드 창업자 박관호 의장이 보유 지분 전량(1,335만738주, 39.33%)을 네오펄스(NeoPulse)에 주당 6만8,910원, 총 9,200억원에 매각하는 SPA를 2026년 6월 30일 체결했다. 계약금 920억원(10%)은 계약일에, 신설된 중도금 3,441억원(37.4%)은 12월 29일에 지급되어 누적 4,361억원이 납입됐다. 잔금 4,839억원(52.6%)과 최대주주 변경 예정일은 양수인의 금융 관련 절차 때문에 12월 30일에서 2027년 1월 8일로 두 번째 연기됐다. 이미 선임안이 통과된 신임 이사 6명의 효력도 거래 종결 시점으로 미뤄졌고, 위메이드는 일정이 추가로 바뀔 수 있다고 공시했다.",
+   "deal_type": "M&A(경영권)",
+   "status": "계약체결",
+   "target": "\n<parameter name=\"name\">위메이드",
+   "industry": "게임",
+   "listed": true,
+   "ticker": 112040,
+   "buyer": "네오펄스(NeoPulse Co., Ltd.)",
+   "seller": "박관호 위메이드 의장",
+   "amount_eok": 9200,
+   "stake_pct": 39.33,
+   "price_per_share_krw": 68910,
+   "consideration": "구주",
+   "stated_valuation": null,
+   "financials": null,
+   "peers": [],
+   "prior_round": null,
+   "key_points": [
+    "주당 양수도가 6만8,910원은 계약 체결일 종가 1만9,330원의 약 3.6배로, 경영권 프리미엄이 반영됐다.",
+    "대금 구조는 계약금 920억원, 중도금 3,441억원(12/29 납입), 잔금 4,839억원(2027/1/8 예정) 순이다.",
+    "잔금 지급일이 10/30에서 12/30으로, 다시 2027/1/8로 두 차례 연기됐다. 1차는 중국 ODI 승인 등 선행조건 충족 지연, 2차는 양수인의 금융 관련 절차 때문이다.",
+    "잔금 지급이 끝나면 네오펄스는 기존 보유분 0.92%를 합쳐 40.25%로 최대주주가 된다.",
+    "12/30 임시주총에서 신임 이사 6명(사내이사 4명, 독립이사 2명) 선임안이 가결됐다. 선임 효력은 거래 종결 이후 발생한다."
+   ],
+   "notes": [
+    "구주 거래라 매각 대금은 위메이드가 아닌 박관호 의장에게 귀속된다.",
+    "보도에 따르면 네오펄스의 자본금은 약 9억원, 2025년 말 자산총계는 약 248억원으로 인수대금 대비 규모가 작아 잔금 조달이 변수로 꼽혔다.",
+    "일부 보도(디지털투데이)에는 기존 잔금이 8,280억원, 뉴데일리에는 8,260억원으로 적혀 있다. 최초 공시와 다수 보도는 8,280억원이다.",
+    "금액은 모두 원화이며 외화 환산은 없다."
+   ],
+   "sources": [
+    {
+     "title": "위메이드 매각 잔금 내년 1월로 또 연기 (더게임스데일리)",
+     "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408841"
+    },
+    {
+     "title": "위메이드 매각 또 연기…‘4839억원’ 잔금 지급 내년으로 (헤럴드경제)",
+     "url": "https://biz.heraldcorp.com/article/10984417"
+    },
+    {
+     "title": "위메이드 최대주주 변경, 새해 1월 8일로 순연 (ZDNet Korea)",
+     "url": "https://zdnet.co.kr/view/?no=20261230163631"
+    },
+    {
+     "title": "9200억 위메이드 매각, 해 넘긴다 (뉴스1)",
+     "url": "https://www.news1.kr/it-science/game-review/6403472"
+    },
+    {
+     "title": "위메이드 경영권, 중국계 네오펄스로…박관호 지분 39.33% 9200억 원 매각 (이슈온)",
+     "url": "https://www.issueon.co.kr/news/articleView.html?idxno=13777"
+    },
+    {
+     "title": "위메이드 경영권, 네오펄스로…박관호, 9200억원 규모 지분 매각 (디지털데일리)",
+     "url": "https://www.ddaily.co.kr/page/view/2026063016502448605"
+    }
+   ],
+   "confidence": "높음"
+  }
+ },
+ "TB-7bb1e7f1": {
+  "cls": {
+   "id": "TB-7bb1e7f1",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "윤윤수 미스토홀딩스 명예회장이 별세했다.",
+   "same_as": ""
+  }
+ },
+ "TB-c36bd7be": {
+  "cls": {
+   "id": "TB-c36bd7be",
+   "category": "DCM·크레딧",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "브이엠운용이 하이일드펀드를 신규 설정했다.",
+   "same_as": ""
+  }
+ },
+ "TB-64ba1ed2": {
+  "cls": {
+   "id": "TB-64ba1ed2",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "삼성바이오로직스가 영업이익 15% 성과급과 관련한 비용 리스크를 해소했다.",
+   "same_as": ""
+  }
+ },
+ "TB-ded3181b": {
+  "cls": {
+   "id": "TB-ded3181b",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "닷이 훈맹정음 100주년 특별전에 '닷 패드'를 전시한다.",
+   "same_as": "TB-91a33e51"
+  }
+ },
+ "TB-6a3ae5ef": {
+  "cls": {
+   "id": "TB-6a3ae5ef",
+   "category": "DCM·크레딧",
+   "deal": false,
+   "priority": 2,
+   "ko_summary": "롯데렌탈 채권에 대한 조기상환 청구가 현실화되면서 연초 상환 일정이 변수가 됐다.",
+   "same_as": ""
+  }
+ },
+ "TB-888182b6": {
+  "cls": {
+   "id": "TB-888182b6",
+   "category": "M&A",
+   "deal": false,
+   "priority": 2,
+   "ko_summary": "네이버·두나무 빅딜이 지분 결합 대신 사업제휴 방식으로 바뀌며 디지털자산 시너지가 재설계된다.",
+   "same_as": ""
+  }
+ },
+ "TB-2ca3a8ca": {
+  "cls": {
+   "id": "TB-2ca3a8ca",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "SK텔레콤 '에이닷올'의 답변 출처 신뢰성 논란이 일었다.",
+   "same_as": ""
+  }
+ },
+ "TB-e422d224": {
+  "cls": {
+   "id": "TB-e422d224",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "한세그룹 김석환 부회장이 예스24 적자전환 속에 교육 부문 결합을 승부수로 던졌다.",
+   "same_as": ""
+  }
+ },
+ "TB-4b4b0287": {
+  "cls": {
+   "id": "TB-4b4b0287",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "새마을금고가 기업금융 핵심 인력을 유임하며 안정에 무게를 뒀다.",
+   "same_as": ""
+  }
+ },
+ "TB-ea989899": {
+  "cls": {
+   "id": "TB-ea989899",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "시지메드텍이 선제적 투자 성과가 가시화되며 수익성 개선을 목표로 한다.",
+   "same_as": ""
+  }
+ },
+ "TB-a638e18c": {
+  "cls": {
+   "id": "TB-a638e18c",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "동물대체시험법 기대감 속에 국내 유일의 국제 표준 바이오솔루션 기업이 부각되고 있다.",
+   "same_as": ""
+  }
+ },
+ "TB-de451136": {
+  "cls": {
+   "id": "TB-de451136",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "이나인페이의 타발송금 실적이 9개월 만에 지난해 연간 실적을 넘어섰다.",
+   "same_as": ""
+  }
+ },
+ "TB-90b5358b": {
+  "cls": {
+   "id": "TB-90b5358b",
+   "category": "M&A",
+   "deal": false,
+   "priority": 2,
+   "ko_summary": "렉스필드CC 매각이 라미드그룹과의 협상 지지부진으로 해를 넘기게 됐다.",
+   "same_as": ""
+  }
+ },
+ "TB-7c00c467": {
+  "cls": {
+   "id": "TB-7c00c467",
+   "category": "기타",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "코스닥 재설계가 기금운용정책까지 손댈지를 짚은 기사다.",
+   "same_as": ""
+  }
+ },
+ "TB-98aa7a71": {
+  "cls": {
+   "id": "TB-98aa7a71",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "벡트로보틱스가 슈퍼매틱스와 초전도·AI 소재 설계 플랫폼을 고도화한다.",
+   "same_as": ""
+  }
+ },
+ "TB-ef13fa61": {
+  "cls": {
+   "id": "TB-ef13fa61",
+   "category": "DCM·크레딧",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "대한항공이 조달규모를 확대하면서 크레딧 호재의 수혜가 기대된다는 발행사 분석이다.",
+   "same_as": ""
+  }
+ },
+ "TB-be8c6d18": {
+  "cls": {
+   "id": "TB-be8c6d18",
+   "category": "기타",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "5대 금융의 생산적금융 투자 성과가 양극화돼 신한·KB만 목표를 초과했다.",
+   "same_as": ""
+  }
+ },
+ "TB-8361b0d7": {
+  "cls": {
+   "id": "TB-8361b0d7",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "한컴이 전사 AI 집중을 내세워 포트폴리오를 대대적으로 재정비한다.",
+   "same_as": ""
+  }
+ },
+ "TB-f38b4fb9": {
+  "cls": {
+   "id": "TB-f38b4fb9",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "이봉재 신한저축은행 대표 내정자가 첫 경영 시험대에 오른다.",
+   "same_as": ""
+  }
+ },
+ "TB-43b6fe28": {
+  "cls": {
+   "id": "TB-43b6fe28",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "한컴이 전사 AI 집중을 내세워 포트폴리오를 대대적으로 재정비한다(Company Watch).",
+   "same_as": "TB-8361b0d7"
+  }
+ },
+ "TB-5f16925b": {
+  "cls": {
+   "id": "TB-5f16925b",
+   "category": "M&A",
+   "deal": false,
+   "priority": 2,
+   "ko_summary": "원화 스테이블코인 시장이 열리기 전부터 네이버·두나무 결합에 대한 독점 우려가 제기된다.",
+   "same_as": ""
+  }
+ },
+ "TB-4f817bc7": {
+  "cls": {
+   "id": "TB-4f817bc7",
+   "category": "M&A",
+   "deal": false,
+   "priority": 2,
+   "ko_summary": "하나대체운용이 경기 광주 도척물류센터 인수를 마무리했다.",
+   "same_as": ""
+  }
+ },
+ "TB-d17937aa": {
+  "cls": {
+   "id": "TB-d17937aa",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "한미 오너가 분쟁 중 신동국의 핵심 자금줄인 한양정밀이 한계에 이르렀고, 한양S&C가 나선 배경이 주목된다.",
+   "same_as": ""
+  }
+ },
+ "TB-a85fc51c": {
+  "cls": {
+   "id": "TB-a85fc51c",
+   "category": "DCM·크레딧",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "기술평가 제도 개편이 임박해 평가기관들이 준비 기간 부족을 우려한다.",
+   "same_as": ""
+  }
+ },
+ "TB-8e036916": {
+  "cls": {
+   "id": "TB-8e036916",
+   "category": "PE·VC",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "모태펀드의 공동투자 수수료 차감률이 50%에서 100%로 상향돼 내년 시행된다.",
+   "same_as": ""
+  }
+ },
+ "TB-4e4ec2bc": {
+  "cls": {
+   "id": "TB-4e4ec2bc",
+   "category": "PE·VC",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "신생 VC 다성벤처스가 창업가 DNA를 바탕으로 후속 투자 공백을 메우려 한다.",
+   "same_as": ""
+  }
+ },
+ "TB-31f6b718": {
+  "cls": {
+   "id": "TB-31f6b718",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "노타가 삼성전자 수주를 연달아 따내 반복 매출 기반을 강화했다.",
+   "same_as": ""
+  }
+ },
+ "TB-aee05aa3": {
+  "cls": {
+   "id": "TB-aee05aa3",
+   "category": "M&A",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "네이버·두나무 빅딜 관련해 전관 영입과 이사회 재편에도 제동이 걸려 규제 대응이 각자도생으로 이뤄진다.",
+   "same_as": ""
+  }
+ },
+ "TB-c4808f87": {
+  "cls": {
+   "id": "TB-c4808f87",
+   "category": "M&A",
+   "deal": false,
+   "priority": 2,
+   "ko_summary": "우리기술투자는 총자산의 84%가 두나무 지분이어서 장기전을 준비한다.",
+   "same_as": ""
+  }
+ },
+ "TB-add5ab99": {
+  "cls": {
+   "id": "TB-add5ab99",
+   "category": "M&A",
+   "deal": false,
+   "priority": 2,
+   "ko_summary": "김형년 부회장이 일선 후퇴가 아닌 사직이라고 밝히며 공정위 판단에 대한 언급은 신중했다.",
+   "same_as": ""
+  }
+ },
+ "TB-2a8fff84": {
+  "cls": {
+   "id": "TB-2a8fff84",
+   "category": "M&A",
+   "deal": false,
+   "priority": 2,
+   "ko_summary": "공정위가 네이버·두나무 결합을 불허한 네 가지 이유를 정리한 기사다.",
+   "same_as": ""
+  }
+ },
+ "TB-04dbdeb3": {
+  "cls": {
+   "id": "TB-04dbdeb3",
+   "category": "지분투자",
+   "deal": true,
+   "priority": 2,
+   "ko_summary": "IPO를 추진하는 한국야나세가 300억원 규모 투자유치에 나섰다.",
+   "same_as": ""
+  }
+ },
+ "TB-056e3cde": {
+  "cls": {
+   "id": "TB-056e3cde",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "오스코텍이 최대주주 제안을 수용하는 쪽으로 기울고 있고, 현 경영진 거취는 주주 판단에 맡겨진다.",
+   "same_as": ""
+  }
+ },
+ "TB-19a7fb91": {
+  "cls": {
+   "id": "TB-19a7fb91",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "동양생명 문희창 CFO가 킥스 200%를 돌파한 뒤 합병이라는 시험대에 서 있다.",
+   "same_as": ""
+  }
+ },
+ "TB-cc498e94": {
+  "cls": {
+   "id": "TB-cc498e94",
+   "category": "PE·VC",
+   "deal": true,
+   "priority": 2,
+   "ko_summary": "bnw인베스트먼트가 풍원정밀에 200억원을 투자해 FMM 국산화가 주목받는다.",
+   "same_as": ""
+  }
+ },
+ "TB-4ee50a6e": {
+  "cls": {
+   "id": "TB-4ee50a6e",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "네이버가 4년 새 보안 투자를 88% 늘려 AI 위협 대응을 강화했다.",
+   "same_as": ""
+  }
+ },
+ "TB-f8d465a4": {
+  "cls": {
+   "id": "TB-f8d465a4",
+   "category": "IPO",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "노바셀테크놀로지가 상장예비심사를 철회해 세 번째 상장 도전도 무산됐다.",
+   "same_as": ""
+  }
+ },
+ "TB-a253cf2f": {
+  "cls": {
+   "id": "TB-a253cf2f",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "신탁사들이 도시정비 사업으로 향한다는 취재노트다.",
+   "same_as": ""
+  }
+ },
+ "TB-33a7fc6c": {
+  "cls": {
+   "id": "TB-33a7fc6c",
+   "category": "DCM·크레딧",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "정유 4사의 회사채 잔액이 2조원 줄어 자금줄이 달라졌다.",
+   "same_as": ""
+  }
+ },
+ "TB-2dc6c469": {
+  "cls": {
+   "id": "TB-2dc6c469",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "동아에스티가 슈가논 6종 체제를 갖췄고 자체 신약 매출 확대가 변수다.",
+   "same_as": ""
+  }
+ },
+ "TB-8c49e83c": {
+  "cls": {
+   "id": "TB-8c49e83c",
+   "category": "IPO",
+   "deal": true,
+   "priority": 2,
+   "ko_summary": "바이다 상장 당일 유통 가능 물량이 35%에 달해 기관 확약과 초기 수급이 관건이다.",
+   "same_as": ""
+  }
+ },
+ "TB-8e026abd": {
+  "cls": {
+   "id": "TB-8e026abd",
+   "category": "IPO",
+   "deal": false,
+   "priority": 2,
+   "ko_summary": "바이다 IPO에서 NH투자증권이 자발적 풋백옵션을 부여하고 의무보유도 연장했다.",
+   "same_as": ""
+  }
+ },
+ "TB-43cec7e7": {
+  "cls": {
+   "id": "TB-43cec7e7",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "CTA 회장이 60주년 CES에서 로봇 상용화는 한국이 경쟁 우위에 있다고 말했다.",
+   "same_as": ""
+  }
+ },
+ "TB-ae0f4ce3": {
+  "cls": {
+   "id": "TB-ae0f4ce3",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "신도리코의 14년 장기주주인 신영운용이 주주 행동에 나섰다.",
+   "same_as": ""
+  }
+ },
+ "TB-b2cb8421": {
+  "cls": {
+   "id": "TB-b2cb8421",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "공공기관 이전의 의미를 다룬 취재노트다.",
+   "same_as": ""
+  }
+ },
+ "TB-a23033d3": {
+  "cls": {
+   "id": "TB-a23033d3",
+   "category": "IPO",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "희망 공모가가 어떻게 몸값이 되는지를 다룬 취재노트다.",
+   "same_as": ""
+  }
+ },
+ "TB-135c1de3": {
+  "cls": {
+   "id": "TB-135c1de3",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "배터리 분야에 쏟아부은 41조원을 짚은 취재노트다.",
+   "same_as": ""
+  }
+ },
+ "TB-8e8b1048": {
+  "cls": {
+   "id": "TB-8e8b1048",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "한화증권이 토큰화 MMF 전담 TFT를 꾸렸다.",
+   "same_as": ""
+  }
+ },
+ "TB-96fcfd7b": {
+  "cls": {
+   "id": "TB-96fcfd7b",
+   "category": "기타",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "코스닥 '1부 리그' 시대가 열리며 승강제가 성장주 시장을 바꿀 전망이다.",
+   "same_as": ""
+  }
+ },
+ "TB-a5282b63": {
+  "cls": {
+   "id": "TB-a5282b63",
+   "category": "M&A",
+   "deal": false,
+   "priority": 2,
+   "ko_summary": "대동 인수전에 인도 타페와 미국 플래티넘에쿼티가 참여했다.",
+   "same_as": ""
+  }
+ },
+ "TB-1381341d": {
+  "cls": {
+   "id": "TB-1381341d",
+   "category": "M&A",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "브랜드501 거래가 연내 종결을 앞두고 있고, SK오션플랜트는 금융위 승인을 기다리고 있다.",
    "same_as": ""
   }
  }
