@@ -1,144 +1,4 @@
 {
- "TB-1f604a75": {
-  "cls": {
-   "id": "TB-1f604a75",
-   "category": "실적·전략",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "SG가 조달청과 맺은 아스콘 공급계약 금액이 1145억 원으로 늘었다.",
-   "same_as": ""
-  }
- },
- "TB-61c946fd": {
-  "cls": {
-   "id": "TB-61c946fd",
-   "category": "기타",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "SGA솔루션즈가 국가 사이버안보 강화에 기여한 공로로 대통령표창을 받았다.",
-   "same_as": ""
-  }
- },
- "TB-fe93d45c": {
-  "cls": {
-   "id": "TB-fe93d45c",
-   "category": "실적·전략",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "태성이 JWMT로부터 2mm 고두께 글래스기판용 에칭기를 수주했다.",
-   "same_as": ""
-  }
- },
- "TB-dab012b3": {
-  "cls": {
-   "id": "TB-dab012b3",
-   "category": "기타",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "나우로보틱스가 국산 NPU를 적용한 산업용 휴머노이드의 성과를 공개했다.",
-   "same_as": ""
-  }
- },
- "TB-cac49e55": {
-  "cls": {
-   "id": "TB-cac49e55",
-   "category": "PE·VC",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "MYSC가 연 167억 원을 투자 집행했고 절반 이상이 비수도권 기업에 투자됐다.",
-   "same_as": ""
-  }
- },
- "TB-89dc4834": {
-  "cls": {
-   "id": "TB-89dc4834",
-   "category": "실적·전략",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "두산그룹 재무제표 분석 시리즈로, 퓨얼셀 사업의 전망이 기대와 달리 부진해졌다는 내용이다.",
-   "same_as": ""
-  }
- },
- "TB-4e7634a9": {
-  "cls": {
-   "id": "TB-4e7634a9",
-   "category": "DCM·크레딧",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "HK이노엔이 성장과 재무개선의 선순환으로 신용등급 상향 가능성이 커지고 있다.",
-   "same_as": ""
-  }
- },
- "TB-4dd3f922": {
-  "cls": {
-   "id": "TB-4dd3f922",
-   "category": "지분투자",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "GC케어가 인수금융을 상환한 뒤 보유한 GC메디아이 지분을 어떻게 활용할지가 달라졌다.",
-   "same_as": ""
-  }
- },
- "TB-592d14a3": {
-  "cls": {
-   "id": "TB-592d14a3",
-   "category": "기타",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "ETF 주간 동향으로, 현대차그룹 ETF는 강세였고 중국 반도체 ETF는 부진했다.",
-   "same_as": ""
-  }
- },
- "TB-621b8fdd": {
-  "cls": {
-   "id": "TB-621b8fdd",
-   "category": "실적·전략",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "두산건설이 '위브' 브랜드 25주년을 맞아 고객 접점을 넓힌다.",
-   "same_as": ""
-  }
- },
- "TB-5d6ff7c0": {
-  "cls": {
-   "id": "TB-5d6ff7c0",
-   "category": "실적·전략",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "인스페이스가 국내에서 검증한 데이터 기술을 일본, 칠레, 남아공으로 확장한다.",
-   "same_as": ""
-  }
- },
- "TB-6d26e29c": {
-  "cls": {
-   "id": "TB-6d26e29c",
-   "category": "M&A",
-   "deal": false,
-   "priority": 2,
-   "ko_summary": "넥슨의 강대현 대표가 5조 원의 가용 자금을 쥐게 된 가운데 M&A에 나설지 주목된다.",
-   "same_as": ""
-  }
- },
- "TB-190a1875": {
-  "cls": {
-   "id": "TB-190a1875",
-   "category": "실적·전략",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "플리토가 빅테크向 AI 데이터의 내년 공급 물량을 미리 확보했다.",
-   "same_as": ""
-  }
- },
- "TB-f652528a": {
-  "cls": {
-   "id": "TB-f652528a",
-   "category": "실적·전략",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "뉴타닉스가 다시 침체 국면에 들어서며 클라우드 관련주 랠리에서 소외됐다.",
-   "same_as": ""
-  }
- },
  "TB-4b730a10": {
   "cls": {
    "id": "TB-4b730a10",
@@ -149,168 +9,6 @@
    "same_as": ""
   }
  },
- "TB-765722c3": {
-  "cls": {
-   "id": "TB-765722c3",
-   "category": "기타",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "삼성전자가 협력사를 통해 보안이 뚫려, 관리체계를 확장해야 하는 과제가 생겼다.",
-   "same_as": ""
-  }
- },
- "TB-534a8450": {
-  "cls": {
-   "id": "TB-534a8450",
-   "category": "인사·지배구조",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "서기원 체제의 국민은행에서 KB금융지주 겸직 임원이 늘었다.",
-   "same_as": ""
-  }
- },
- "TB-83193a2c": {
-  "cls": {
-   "id": "TB-83193a2c",
-   "category": "기타",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "폴라리스AI파마가 큐리오사와 협력해 차세대 약물전달 소재 분야를 공략한다.",
-   "same_as": ""
-  }
- },
- "TB-1c072b83": {
-  "cls": {
-   "id": "TB-1c072b83",
-   "category": "PE·VC",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "한국벤처투자의 상생협력 모펀드 출자사업에 7곳이 지원했다.",
-   "same_as": ""
-  }
- },
- "TB-32ac2914": {
-  "cls": {
-   "id": "TB-32ac2914",
-   "category": "PE·VC",
-   "deal": true,
-   "priority": 2,
-   "ko_summary": "썬테크가 전략적·재무적 투자자로부터 90억원을 유치했고 기업가치는 300억원대로 평가됐다.",
-   "same_as": ""
-  },
-  "research": {
-   "summary": "코넥스 상장사 썬테크(217320)의 제3자배정 유상증자 건으로 보인다. 헤드라인의 90억원 총액과 300억대 몸값은 공개 자료에서 직접 확인하지 못했다. 공시에서는 2026년 10~12월에 유상증자가 여러 건 확인된다. 11/30 결정 54.9997억원(운영 24.9988억+타법인 30.001억, 납입일 12/8), 12/16 결정 30억원(NH-IBK 코넥스 스케일업 신기술투자조합 대상 상환전환우선주 226,184주, 주당 13,265원, 12/24 납입 완료)이 있다. 12/2에는 최대주주 이선휴 대상 4.9995억원 보통주 증자가 납입됐다. 조달금은 주로 종속회사 위드피에스 증자 참여에 쓰인다. 12/16 건 외 투자자 명단은 확인하지 못해 SI·FI 구성은 미확인이다.",
-   "deal_type": "신주발행(유상증자)",
-   "status": "거래종결",
-   "target": {
-    "name": "썬테크",
-    "industry": "전동기·발전기 및 전기 변환·공급·제어장치 제조업(방산 발전기)",
-    "listed": true,
-    "ticker": "217320"
-   },
-   "buyer": "엔에이치-아이비케이에스코넥스 스케일업 신기술투자조합(12/16 건 확인분). 나머지 투자자(SI·FI)는 미확인",
-   "seller": null,
-   "amount_eok": 90,
-   "stake_pct": null,
-   "consideration": "신주",
-   "price_per_share_krw": 13265,
-   "stated_valuation": {
-    "equity_100_eok": null,
-    "ev_eok": null,
-    "post_money_eok": null,
-    "pre_money_eok": null
-   },
-   "financials": null,
-   "prior_round": null,
-   "peers": [],
-   "key_points": [
-    "12/16 결정: 30억원(30.0033억원), 상환전환우선주 226,184주를 NH-IBK 신기술투자조합에 배정, 주당 13,265원, 12/24 납입 완료",
-    "11/30 결정: 54.9997억원 제3자배정(운영 24.9988억+타법인 취득 30.001억), 납입일 12/8, 발행가 13,265원",
-    "12/2 납입: 최대주주 이선휴 대상 보통주 37,690주(4.9995억원)",
-    "조달금은 종속회사 위드피에스(방산 발전기) 유상증자 참여에 사용(12/16 건 30.0033억원, 취득 후 지분 96.40%)",
-    "10/26 결정: 14.9993억원 제3자배정(9명 대상, 출자전환 포함)"
-   ],
-   "notes": [
-    "90억원 총액과 '몸값 300억대'는 더벨 헤드라인 수치이며 DART·타 언론에서 직접 확인하지 못했다. 공시 건별 금액을 합산하지 않았다.",
-    "공시 발행가 13,265원은 확인되나 이를 기준으로 한 기업가치 발표는 찾지 못해 밸류에이션은 null로 남겼다.",
-    "12/16 건 RCPS 전환가액 13,265원, 전환청구기간 2027.12.25~2036.12.24.",
-    "썬테크 자기자본 34.83억원은 위드피에스 취득 공시에 나오지만 기준 연도가 불명확해 financials에 넣지 않았다. 디지털투데이 기사의 매출 2,626억·순이익 400억 표기는 단위 오류로 보여 제외했다."
-   ],
-   "confidence": "낮음",
-   "sources": [
-    {
-     "title": "썬테크, 타법인 증권취득자금 30억33만원 규모 제3자배정 유상증자 결정 (디지털투데이)",
-     "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=723203"
-    },
-    {
-     "title": "썬테크, 운영·타법인증권취득자금 54억9997만원 규모 제3자배정 유상증자 결정 (디지털투데이)",
-     "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=719371"
-    },
-    {
-     "title": "썬테크, 제3자배정 유상증자 30억 원 발행 완료 (파이낸스투데이)",
-     "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=411405"
-    },
-    {
-     "title": "썬테크, 종속회사 위드피에스 주식 30억33만원 취득 결정 (디지털투데이)",
-     "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=723224"
-    },
-    {
-     "title": "썬테크, 제3자배정 유상증자 4억 원 납입 완료 (파이낸스투데이)",
-     "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=402820"
-    }
-   ]
-  }
- },
- "TB-516f67d8": {
-  "cls": {
-   "id": "TB-516f67d8",
-   "category": "실적·전략",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "SG의 조달청 아스콘 공급계약 규모가 1145억원으로 늘었다.",
-   "same_as": ""
-  }
- },
- "TB-cda97304": {
-  "cls": {
-   "id": "TB-cda97304",
-   "category": "실적·전략",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "태성이 JWMT로부터 2mm 고두께 글래스기판 에칭기를 수주했다.",
-   "same_as": ""
-  }
- },
- "TB-61468783": {
-  "cls": {
-   "id": "TB-61468783",
-   "category": "인사·지배구조",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "SGA솔루션즈가 국가 사이버안보 강화 공로로 대통령표창을 받았다.",
-   "same_as": ""
-  }
- },
- "TB-76a4ea0c": {
-  "cls": {
-   "id": "TB-76a4ea0c",
-   "category": "IPO",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "하나증권 하우스 분석으로, ECM 시장이 재건될 가능성이 확인되며 안정 속에서 반등을 준비하고 있다는 내용이다.",
-   "same_as": ""
-  }
- },
- "TB-8485408b": {
-  "cls": {
-   "id": "TB-8485408b",
-   "category": "신주발행",
-   "deal": false,
-   "priority": 2,
-   "ko_summary": "'클릭' 개발사 메멘토AI가 내년에 530억원을 추가 조달하는 것을 목표로 하고 있다.",
-   "same_as": ""
-  }
- },
  "TB-934af6b6": {
   "cls": {
    "id": "TB-934af6b6",
@@ -318,26 +16,6 @@
    "deal": false,
    "priority": 1,
    "ko_summary": "자사주 의무소각 제도 시행 반환점에서 SK는 보유 자사주의 65%를 소각했지만, 17.5조원을 보유한 기업들은 눈치를 보고 있다.",
-   "same_as": ""
-  }
- },
- "TB-41ce1906": {
-  "cls": {
-   "id": "TB-41ce1906",
-   "category": "M&A",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "의무공개매수 제도의 '25% 기준'에 허점이 있어 삼성전자와 SK하이닉스도 적용 대상에서 빠진다는 분석이다.",
-   "same_as": ""
-  }
- },
- "TB-760d954d": {
-  "cls": {
-   "id": "TB-760d954d",
-   "category": "기타",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "KB금융이 공동펀드를 조성해 생산적금융에서 투자 성과를 넓혔다.",
    "same_as": ""
   }
  },
@@ -778,510 +456,6 @@
    "deal": false,
    "priority": 0,
    "ko_summary": "대기업 이사회에서 가장 많이 늘어난 안건은 계열사 계약이라는 분석이다.",
-   "same_as": ""
-  }
- },
- "TB-84cb6ef8": {
-  "cls": {
-   "id": "TB-84cb6ef8",
-   "category": "인사·지배구조",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "신한투자증권이 DCM 핵심 보직을 재정비하면서 신디케이션부장에 김진익을 앉혔다.",
-   "same_as": ""
-  }
- },
- "TB-95efeb67": {
-  "cls": {
-   "id": "TB-95efeb67",
-   "category": "인사·지배구조",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "신한투자증권이 IPO 3부 체제를 부활시키고 김민정·김민철 부서장을 발탁했다.",
-   "same_as": ""
-  }
- },
- "TB-510cd4ab": {
-  "cls": {
-   "id": "TB-510cd4ab",
-   "category": "기타",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "이재용 회장이 반도체 타운홀 미팅으로 새해를 시작한다.",
-   "same_as": ""
-  }
- },
- "TB-24953752": {
-  "cls": {
-   "id": "TB-24953752",
-   "category": "인사·지배구조",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "iM금융 차기 리더 시리즈로, 황병우 회장이 연임해 시중금융그룹 위상을 높여야 한다는 내용이다.",
-   "same_as": ""
-  }
- },
- "TB-c39eafaa": {
-  "cls": {
-   "id": "TB-c39eafaa",
-   "category": "인사·지배구조",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "한세그룹은 김석환 중심의 2세 경영이 안착했고 삼남매 역할 분담도 마무리됐다.",
-   "same_as": ""
-  }
- },
- "TB-a979c667": {
-  "cls": {
-   "id": "TB-a979c667",
-   "category": "기타",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "아티스트컴퍼니가 김동래 전 래몽래인 대표를 상대로 한 손해배상 소송에서 최종 승소했다.",
-   "same_as": ""
-  }
- },
- "TB-0eb76383": {
-  "cls": {
-   "id": "TB-0eb76383",
-   "category": "기타",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "아티스트컴퍼니가 김동래 전 래몽래인 대표를 상대로 한 손해배상 소송에서 최종 승소했다.",
-   "same_as": "TB-a979c667"
-  }
- },
- "TB-924c55d2": {
-  "cls": {
-   "id": "TB-924c55d2",
-   "category": "실적·전략",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "포스코인터내셔널이 인도네시아 PNG 사업의 수익화를 앞당겨 LNG 투자 부담을 덜게 됐다.",
-   "same_as": ""
-  }
- },
- "TB-533b69e7": {
-  "cls": {
-   "id": "TB-533b69e7",
-   "category": "기타",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "원더바스 '슬라이스 세럼'이 엘르 뷰티 어워즈를 수상했다.",
-   "same_as": ""
-  }
- },
- "TB-0058f748": {
-  "cls": {
-   "id": "TB-0058f748",
-   "category": "인사·지배구조",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "키움증권이 WM 조직을 고객자산과 퇴직연금 2본부 체제로 바꿨다.",
-   "same_as": ""
-  }
- },
- "TB-11f44f3d": {
-  "cls": {
-   "id": "TB-11f44f3d",
-   "category": "M&A",
-   "deal": true,
-   "priority": 1,
-   "ko_summary": "제놀루션이 대출을 차환한 뒤 사옥을 매각해 신사업 투자 여력을 넓힌다.",
-   "same_as": ""
-  }
- },
- "TB-b9c91be3": {
-  "cls": {
-   "id": "TB-b9c91be3",
-   "category": "기타",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "원더바스 '슬라이스 세럼'이 엘르 뷰티 어워즈를 수상했다.",
-   "same_as": "TB-533b69e7"
-  }
- },
- "TB-5925475c": {
-  "cls": {
-   "id": "TB-5925475c",
-   "category": "인사·지배구조",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "은행장 승계 공식이 달라진 가운데 차세대 금융 적임자를 두고 혁신과 파격 중 무엇을 택할지 다룬 영상이다.",
-   "same_as": ""
-  }
- },
- "TB-6d5b866d": {
-  "cls": {
-   "id": "TB-6d5b866d",
-   "category": "DCM·크레딧",
-   "deal": false,
-   "priority": 2,
-   "ko_summary": "LG에너지솔루션이 수익성 둔화로 내년에도 공모채 발행 규모를 1조원 밑으로 유지할 전망이다.",
-   "same_as": ""
-  }
- },
- "TB-1860ac8c": {
-  "cls": {
-   "id": "TB-1860ac8c",
-   "category": "기타",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "일본이 독점하던 핵심 소재에 도전하는 아크로멧의 승부수를 다룬 인터뷰 영상이다.",
-   "same_as": ""
-  }
- },
- "TB-0e02076a": {
-  "cls": {
-   "id": "TB-0e02076a",
-   "category": "지분투자",
-   "deal": true,
-   "priority": 3,
-   "ko_summary": "LG전자에서 분사한 스펙트라브레인이 기업가치 630억원을 기준으로 130억원을 조달했다.",
-   "same_as": ""
-  },
-  "research": {
-   "summary": "LG전자가 AI 영상분석 플랫폼 EVA 사업을 분사해 2026년 9월 15일 스펙트라브레인 법인을 설립했다. 설립 직후 SBVA·뮤렉스파트너스 등 VC와 사업 파트너 볼트테크·메가존클라우드가 시드 투자자로 참여했다. 지분 구조는 조봉수 CEO 등 창업 멤버가 최대주주, 외부 투자자가 2대 주주, LG전자(19.9%)가 3대 주주다. 130억원 조달과 630억원 몸값은 더벨 헤드라인에만 나오며, 공개 자료로는 확인하지 못했다. 630억원이 프리머니인지 포스트머니인지도 확인되지 않는다.",
-   "deal_type": "투자유치(VC/PE)",
-   "status": "거래종결",
-   "target": "\n<parameter name=\"name\">스펙트라브레인",
-   "industry": "AI 영상분석(피지컬 AI 플랫폼 EVA), 산업안전·보안 관제",
-   "listed": false,
-   "ticker": null,
-   "buyer": "SBVA, 뮤렉스파트너스, 볼트테크, 메가존클라우드 등 (더벨 헤드라인의 130억원 조달 참여자와 동일한지는 미확인)",
-   "seller": null,
-   "amount_eok": 130,
-   "stake_pct": null,
-   "consideration": "신주",
-   "price_per_share_krw": null,
-   "stated_valuation": "\n<parameter name=\"equity_100_eok\">630",
-   "pre_money_eok": null,
-   "post_money_eok": null,
-   "ev_eok": null,
-   "financials": null,
-   "prior_round": null,
-   "peers": [],
-   "key_points": [
-    "2026-09-15 LG전자 EVA 사업 스핀오프로 법인 설립, 조봉수 전 LG전자 상무가 CEO를 맡음",
-    "시드 투자자: SBVA(일본계 VC), 뮤렉스파트너스, 볼트테크, 메가존클라우드",
-    "지분 순위: 창업 멤버(1대), 외부 투자자(2대), LG전자 19.9%(3대)",
-    "조 CEO는 성장 시 LG전자가 재인수할 가능성도 언급",
-    "130억원 조달과 630억원 몸값은 더벨 헤드라인 기준이며 별도 공개 출처로는 미확인"
-   ],
-   "notes": [
-    "630억원이 프리머니인지 포스트머니인지 헤드라인만으로 구분되지 않아 equity_100_eok에만 기재함",
-    "THE VC에는 2026-09-18 시드 1건(투자자 4곳)만 있고 금액은 비공개로 표시됨. 12월 말 헤드라인이 9월 시드 라운드를 다룬 것인지 후속 라운드인지 확인하지 못함",
-    "신주 여부(consideration)는 신설 법인 투자 구조에 따른 추정이며 출처에서 명시되지 않음",
-    "스펙트라브레인은 신설 법인이라 연간 재무 실적이 없음"
-   ],
-   "sources": [
-    {
-     "title": "LG전자서 독립한 스펙트라브레인, 네이버·메가존 업고 사업 확장 (뉴스웨이)",
-     "url": "https://newsway.co.kr/news/view?ud=2026121015495021545"
-    },
-    {
-     "title": "스펙트라브레인(EVA) - 기업정보 (THE VC)",
-     "url": "https://thevc.kr/spectrabrain"
-    },
-    {
-     "title": "스펙트라브레인 투자자 (THE VC)",
-     "url": "https://thevc.kr/spectrabrain/fundings"
-    },
-    {
-     "title": "LG전자, 비전AI 사업 분사 추진…'스펙트라브레인' 출범 (서울경제)",
-     "url": "https://www.sedaily.com/article/20091520"
-    },
-    {
-     "title": "LG전자, EVA 사업 연내 분사 추진 (FETV)",
-     "url": "https://www.fetv.co.kr/news/articleView.html?idxno=310288"
-    }
-   ],
-   "confidence": "낮음"
-  }
- },
- "TB-de9534de": {
-  "cls": {
-   "id": "TB-de9534de",
-   "category": "기타",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "한투리얼에셋 밀라노펀드가 반대매수청구 미지급금 문제로 골머리를 앓고 있다.",
-   "same_as": ""
-  }
- },
- "TB-4002da35": {
-  "cls": {
-   "id": "TB-4002da35",
-   "category": "인사·지배구조",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "한국금융지주의 보험업 플랜B로, 흑자 전환과 그룹 협업을 맡을 카디프생명 경영진을 짚은 기사다.",
-   "same_as": ""
-  }
- },
- "TB-be6cddf9": {
-  "cls": {
-   "id": "TB-be6cddf9",
-   "category": "기타",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "DL이앤씨가 'e편한세상 센텀 리버루체' 주택전시관을 열었다.",
-   "same_as": ""
-  }
- },
- "TB-d6ace8fa": {
-  "cls": {
-   "id": "TB-d6ace8fa",
-   "category": "PE·VC",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "컴퍼니케이가 구다이글로벌에 추가 투자하면서 86억원 규모 펀드를 결성했다.",
-   "same_as": ""
-  }
- },
- "TB-824139ab": {
-  "cls": {
-   "id": "TB-824139ab",
-   "category": "실적·전략",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "시지메드텍이 임플란트 생산을 내재화하고 인체조직 CDMO 사업에 속도를 낸다.",
-   "same_as": ""
-  }
- },
- "TB-c58d9eb8": {
-  "cls": {
-   "id": "TB-c58d9eb8",
-   "category": "실적·전략",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "시지메드텍이 임플란트 생산을 내재화하고 인체조직 CDMO 사업에 속도를 낸다.",
-   "same_as": "TB-824139ab"
-  }
- },
- "TB-7445c0ee": {
-  "cls": {
-   "id": "TB-7445c0ee",
-   "category": "PE·VC",
-   "deal": true,
-   "priority": 2,
-   "ko_summary": "IMM PE가 LP와 공감대를 이룬 가운데 에이블씨엔씨 매각 속도를 조절한다.",
-   "same_as": ""
-  },
-  "research": {
-   "summary": "최대주주 IMM PE(SPC 리프앤바인, 지분 61.52%)는 2022년 9월 크레디트스위스를 주관사로 에이블씨엔씨 매각에 나섰지만 불발됐고, 2023년 상시 매각으로 전환했다. 2024년 7월에는 지분 매각을 고려하지 않는다고 공시했다. 2025년 7월에는 삼정KPMG를 주관사로 어퓨 분리 매각을 추진했으나, 2026년 6월경 보도에 따르면 어퓨 매각이 중단돼 IMM PE가 회사 전체의 몸값을 다시 설정해야 하는 상황이다. 12/28자 더벨 헤드라인(매각 속도 조절, LP와 공감대)의 본문은 열람하지 않았고, 공개 자료에서 확정된 매각 가격·매수자·일정은 확인되지 않았다.",
-   "deal_type": "M&A(경영권)",
-   "status": "검토·추진",
-   "target": "\n<parameter name=\"name\">에이블씨엔씨",
-   "industry": "화장품(미샤·어퓨 브랜드)",
-   "listed": true,
-   "ticker": "078520",
-   "seller": "IMM PE (SPC 리프앤바인, 로즈골드3호 블라인드펀드)",
-   "buyer": null,
-   "stake_pct": 61.52,
-   "amount_eok": null,
-   "consideration": "구주",
-   "price_per_share_krw": null,
-   "stated_valuation": null,
-   "financials": "\n<parameter name=\"year\">2025",
-   "revenue_eok": 2420,
-   "op_income_eok": 177,
-   "net_income_eok": 137,
-   "ebitda_eok": null,
-   "net_debt_eok": null,
-   "book_equity_eok": null,
-   "prior_round": "\n<parameter name=\"date\">2017-04",
-   "post_money_eok": null,
-   "note": "IMM PE가 서영필 전 회장 지분 25.5%를 1882억원에 인수한 뒤 공개매수·유상증자를 거쳐 지분 61.52%를 확보했다. 투입 자금은 보도마다 약 3900억~4200억원으로 다르다.",
-   "key_points": [
-    "IMM PE는 2017년 인수 이후 약 10년째 지분 61.52%를 보유 중이다. 투입 자금은 약 4000억원이고 인수금융은 보도마다 1200억~1630억원으로 다르다.",
-    "2022년 9월 매각 추진 → 2023년 6월 상시 매각 전환 → 2024년 7월 지분 매각 미고려 공시 → 2025년 7월 어퓨 분리 매각 추진(삼정KPMG) → 2026년 중반 어퓨 매각 중단 보도.",
-    "2025년 연결 실적은 매출 2420억원, 영업이익 177억원(잠정공시)이다. 해외 매출 비중이 68%이고 4년 연속 흑자다.",
-    "2022년 9월 당시 시가총액은 약 1565억원이었고, 2025년 7월 한경 보도 기준으로는 약 2400억원이었다.",
-    "2023년 330억원 중간배당 등 배당으로 투자금을 일부 회수해 왔다."
-   ],
-   "notes": [
-    "더벨 본문은 열람하지 않았고, '속도 조절'과 'LP 공감대'는 헤드라인 표현만 확인했다. 공개 자료로는 2026년 12월 시점의 구체적 매각 조건을 확인하지 못했다.",
-    "2025년 영업이익은 잠정공시 177억원이고, 주총 보도·3자 집계는 180억원이다. 순이익은 잠정공시 약 137억원, 3자 집계는 141억원으로 차이가 있다. 면세 부문은 중단사업으로 재분류됐다.",
-    "지분율은 일부 보도에서 59.2%(2022년 9월 MT 보도)로도 나오며, 다수 보도는 61.52%다.",
-    "어퓨 분리 매각 중단은 2026년 6월경 비즈니스포스트 보도(게재일 기준 추정)에서 확인했고, 공식 공시는 확인하지 못했다."
-   ],
-   "sources": [
-    {
-     "title": "비즈니스포스트 - 에이블씨엔씨 인수한 사모펀드 투자금 회수에 하세월, 미샤 '글로벌 흥행' 증명이 열쇠",
-     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=439375"
-    },
-    {
-     "title": "한국경제 - IMM PE, K뷰티 1세대 미샤서 어퓨 분리 매각 추진",
-     "url": "https://www.hankyung.com/article/202507186220r"
-    },
-    {
-     "title": "이투데이 - 에이블씨엔씨, 작년 영업익 177억원 전년比 2.7%↓",
-     "url": "https://www.etoday.co.kr/news/view/2555831"
-    },
-    {
-     "title": "디지털투데이(네이트) - 에이블씨엔씨 2025년 4분기 실적 공시",
-     "url": "https://news.nate.com/view/20260211n40106"
-    },
-    {
-     "title": "시사위크 - IMM PE, 에이블씨엔씨 2년 만에 매각 추진 철회",
-     "url": "https://www.sisaweek.com/news/articleView.html?idxno=216328"
-    },
-    {
-     "title": "머니투데이 - IMM PE, 중저가 화장품 브랜드 '미샤' 매각 나서",
-     "url": "https://www.mt.co.kr/stock/2022/09/15/2022091521431869765"
-    }
-   ],
-   "confidence": "낮음"
-  }
- },
- "TB-e4c14f67": {
-  "cls": {
-   "id": "TB-e4c14f67",
-   "category": "지분투자",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "에이이에스텍이 수소 가스터빈 시장 공략을 위해 시리즈A 투자 유치를 추진한다.",
-   "same_as": ""
-  }
- },
- "TB-058e71eb": {
-  "cls": {
-   "id": "TB-058e71eb",
-   "category": "실적·전략",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "한국종합기술이 연료전지 사업을 EPC에서 운영까지 확장한다.",
-   "same_as": ""
-  }
- },
- "TB-54d75e6c": {
-  "cls": {
-   "id": "TB-54d75e6c",
-   "category": "기타",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "보험사의 해약환급금준비금 적립 부담이 줄어든다.",
-   "same_as": ""
-  }
- },
- "TB-1ac8b1f8": {
-  "cls": {
-   "id": "TB-1ac8b1f8",
-   "category": "실적·전략",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "CJ프레시웨이 '식봄'의 통합배송 고객이 1년 새 92% 늘었다.",
-   "same_as": ""
-  }
- },
- "TB-48d70241": {
-  "cls": {
-   "id": "TB-48d70241",
-   "category": "실적·전략",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "DL이앤씨가 원가관리 체계를 일원화하려고 구매조직을 본부에서 분리한다.",
-   "same_as": ""
-  }
- },
- "TB-4ef681d5": {
-  "cls": {
-   "id": "TB-4ef681d5",
-   "category": "인사·지배구조",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "카카오가 보안 성과를 보상에 반영하고 CEO와 이사회가 이중으로 감독한다.",
-   "same_as": ""
-  }
- },
- "TB-24b5cd9c": {
-  "cls": {
-   "id": "TB-24b5cd9c",
-   "category": "실적·전략",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "플리토의 AI 통번역 '보글 스테이지'가 3년간 1350건 도입됐다.",
-   "same_as": ""
-  }
- },
- "TB-10297f30": {
-  "cls": {
-   "id": "TB-10297f30",
-   "category": "IPO",
-   "deal": false,
-   "priority": 2,
-   "ko_summary": "태양광 플랫폼 기업 엔라이튼이 내년 1분기 상장 예비심사를 청구할 예정이다.",
-   "same_as": ""
-  }
- },
- "TB-f24593c9": {
-  "cls": {
-   "id": "TB-f24593c9",
-   "category": "기타",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "폴라리스AI파마가 큐리오사와 손잡고 차세대 약물전달 소재 사업을 공략한다.",
-   "same_as": ""
-  }
- },
- "TB-a0a64cf3": {
-  "cls": {
-   "id": "TB-a0a64cf3",
-   "category": "M&A",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "매각이 표류하는 KDB생명에서 정상화를 맡은 김병철 대표는 본업 경쟁력 회복이 관건이다.",
-   "same_as": ""
-  }
- },
- "TB-87734337": {
-  "cls": {
-   "id": "TB-87734337",
-   "category": "기타",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "신한운용이 SOL AI전력TOP2플러스 ETF로 'TOP2 ETF' 라인업을 전력기기로 넓힌다.",
-   "same_as": ""
-  }
- },
- "TB-2114e42c": {
-  "cls": {
-   "id": "TB-2114e42c",
-   "category": "실적·전략",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "삼성물산이 8년간 키운 태양광 개발사업을 직접 운영으로 확장한다.",
-   "same_as": ""
-  }
- },
- "TB-144eb299": {
-  "cls": {
-   "id": "TB-144eb299",
-   "category": "기타",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "미국의 대중 반도체 수출통제법이 발효 수순에 들어가면서 SK하이닉스 주가가 하락했다.",
-   "same_as": ""
-  }
- },
- "TB-eae52e4a": {
-  "cls": {
-   "id": "TB-eae52e4a",
-   "category": "실적·전략",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "카카오스타일이 글로벌 K뷰티 플랫폼 '피어나'를 접는다.",
-   "same_as": ""
-  }
- },
- "TB-91d0035d": {
-  "cls": {
-   "id": "TB-91d0035d",
-   "category": "PE·VC",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "더함파트너스가 출자시장에서 두각을 나타내며 설립 6년 만에 운용자산 1조원 클럽 진입을 앞두고 있다.",
    "same_as": ""
   }
  },
@@ -2087,6 +1261,72 @@
    "priority": 2,
    "ko_summary": "엘티씨의 새 주인이 된 창원기전이 엘에스이에 대한 지배력을 강화했다.",
    "same_as": ""
+  },
+  "research": {
+   "summary": "창원기전이 2026년 12월 29일 엘티씨(코스닥) 최대주주 최호성 대표의 보유 지분 26.07%(275만4217주)를 약 2,000억원(주당 72,616원)에 양수하는 경영권 포함 SPA를 체결했다. 계약금 200억원은 계약일에 지급했고, 잔금 1,800억원은 2027년 2월 5일 거래종결 때 지급한다. 종결 때 최 대표는 사임하고 창원기전 지정 인사가 이사회 과반을 구성한다. 창원기전은 특수관계인 포함 엘에스이 지분 46.01%를 이미 갖고 있다. 여기에 엘티씨가 보유한 엘에스이 46.83%와 엘티씨에이엠 47.95%가 더해져 엘에스이 직·간접 지배 지분이 92.84%가 된다.",
+   "deal_type": "M&A(경영권)",
+   "status": "계약체결",
+   "target": "\n<parameter name=\"name\">엘티씨",
+   "ticker": 170920,
+   "listed": true,
+   "industry": "반도체·디스플레이 공정 소재 (자회사: 세정장비 엘에스이, 반도체 소재 엘티씨에이엠)",
+   "buyer": "창원기전",
+   "seller": "최호성 (엘티씨 창업주·최대주주·대표이사)",
+   "stake_pct": 26.07,
+   "amount_eok": 2000,
+   "consideration": "구주",
+   "price_per_share_krw": 72616,
+   "stated_valuation": "\n<parameter name=\"equity_100_eok\">null",
+   "ev_eok": null,
+   "post_money_eok": null,
+   "pre_money_eok": null,
+   "financials": "\n<parameter name=\"year\">2025",
+   "revenue_eok": 3104,
+   "op_income_eok": 296,
+   "net_income_eok": null,
+   "book_equity_eok": null,
+   "ebitda_eok": null,
+   "net_debt_eok": null,
+   "key_points": [
+    "계약금 200억원은 2026-12-29 지급, 잔금 1,800억원은 2027-02-05 지급과 동시에 주식이 이전된다.",
+    "디일렉과 블로터는 공시 전일(12/28) 종가 대비 경영권 프리미엄이 약 82%라고 보도했다. 디일렉은 엘티씨 시가총액을 약 4,200억원으로 전했다.",
+    "창원기전은 2026년 상반기에 엘에스이의 기존 FI 지분 46.01%를 먼저 확보했다(블로터 보도). 종결되면 엘에스이 직·간접 지배 지분은 92.84%가 되고, 중복상장 논란이 해소될 것으로 평가된다.",
+    "종결일 임시주총에서 창원기전 지정인을 이사·감사로 선임하고, 이후 이사회에서 창원기전 측 인사를 대표이사로 선임할 예정이다.",
+    "일반주주는 경영권 프리미엄을 공유하지 못한다. 의무공개매수 제도를 담은 자본시장법 개정안은 국회에 계류 중이다(크레딧뉴스). 공시 다음 날인 12/30 엘티씨 주가는 약 8% 하락했다."
+   ],
+   "notes": [
+    "거래대금은 공시상 200,000,221,672원이다. 2,000억원으로 기재했다.",
+    "거래대금·지급일·최대주주 변경 예정일은 당사자 합의로 변경될 수 있다(공시).",
+    "재무는 엘티씨 2025년 연결 기준(매출 3,104억원, 영업이익 296억원)이다. 출처는 회사 보도자료 기사다. 순이익·자본 수치는 2차 집계 사이트에만 있어 기재하지 않았다.",
+    "인수자 창원기전은 2000년 설립된 전기·소방·정보통신 공사업체다. 최대주주는 김귀범 대표(지분 98.13%)다. 블로터는 창원기전 측이 엘에스이 지분 매입분까지 합쳐 총 3,000억원 안팎을 투입했다고 보도했으며, 이 수치는 공시로 확인되지 않았다."
+   ],
+   "sources": [
+    {
+     "title": "엘티씨, 최대주주 최호성 지분 26.07% 창원기전에 2000억22만원 양도 계약 (디지털투데이, 공시 기반)",
+     "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=726073"
+    },
+    {
+     "title": "엘티씨, 최호성 지분 275만주 2,000억 원에 양도…창원기전 최대주주 예정 (파이낸스투데이)",
+     "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=412666"
+    },
+    {
+     "title": "창원기전, 경영권 프리미엄 82% 얹어 엘티씨 2000억원에 인수 (디일렉)",
+     "url": "https://www.thelec.kr/news/articleView.html?idxno=67576"
+    },
+    {
+     "title": "[단독] 창원기전, 엘에스이 지분 먼저 샀다…3000억 반도체 빅딜 (블로터)",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=682950"
+    },
+    {
+     "title": "창원기전, 엘티씨 2000억원에 인수 (이데일리/네이트)",
+     "url": "https://news.nate.com/view/20261229n25940"
+    },
+    {
+     "title": "엘티씨, 2025년 영업익 296억…자회사 성장 업고 사상 최대 실적 (파이낸스스코프)",
+     "url": "https://www.finance-scope.com/article/view/scp202603130010"
+    }
+   ],
+   "confidence": "높음"
   }
  },
  "TB-f9141f0f": {
@@ -2137,6 +1377,67 @@
    "priority": 2,
    "ko_summary": "중국 대주주 지분이 25% 미만인 피노에 재무적투자자(FI)들이 관심을 보이는 이유를 다룬 기사다.",
    "same_as": ""
+  },
+  "research": {
+   "summary": "코스닥 상장사 피노(중국 CNGR 계열이 최대주주)는 미국 OBBBA의 PFE 규제에 대응하려고 FI 대상 상환전환우선주(RCPS) 1830억원을 발행했다. 이와 별도로 189억원 규모 제3자배정 유증을 진행했고, 총 RCPS는 2018억원이다. CNGR 계열 홍콩홍창은 12월 28~30일 피노 보통주 333만3333주(220억원 규모)를 시간외매매로 매각하는 계획을 공시했다. 이 거래가 끝나면 중국계 합산 지분율이 35.56%에서 25% 미만(딜사이트 기준 24.40%)으로 낮아진다. FI는 조합·PEF·SPC 등 12~15곳이며, 기사마다 곳수가 다르다. 조달금은 포항 LFP 양극재 합작법인 설비(1199억원)와 해외법인 지분 취득(631억원)에 쓴다.",
+   "deal_type": "투자유치(VC/PE)",
+   "status": "거래종결",
+   "target": "\n<parameter name=\"name\">피노",
+   "industry": "이차전지 소재(전구체·LFP 양극재)",
+   "listed": true,
+   "ticker": null,
+   "buyer": "재무적투자자(원익투자파트너스, 큐캐피탈파트너스, 어센트PE, KCGI 계열 에프앤오홀딩스, 케이투인베스트먼트 등 12~15곳)",
+   "seller": "CNGR 계열 홍콩홍창(보유 보통주 333만3333주 시간외매각분, 별도 거래)",
+   "amount_eok": 1830,
+   "stake_pct": 21.04,
+   "consideration": "신주",
+   "price_per_share_krw": null,
+   "stated_valuation": null,
+   "financials": null,
+   "peers": [],
+   "prior_round": "\n<parameter name=\"date\">2026-03",
+   "post_money_eok": null,
+   "note": "삼성SDI 등 대상 제3자배정 유상증자 700억원 조달(밸류에이션 미공개)",
+   "key_points": [
+    "미국 OBBBA는 우려국 기업 1곳이 25% 이상, 여러 곳이 합산 40% 이상 지분을 보유한 기업을 PFE로 규정한다. 피노는 이를 피하려 지분을 희석했다.",
+    "RCPS 납입 후 최대주주 줌위홍콩 지분율은 24.82%에서 19.59%로, 중국계 합산은 35.56%에서 28.08%로 낮아진다. 홍콩홍창의 333만주 매각이 더해지면 25% 미만이 된다.",
+    "FI 12곳의 지분을 합치면 21.04%로 줌위홍콩을 넘는다. 하지만 각자 투자했고, 임시주총 의결권 기준일(11월 23일)이 납입일(11월 27일)보다 앞서 이사 선임에 표를 행사하지 못했다.",
+    "FI가 몰린 배경으로 세계 1위 전구체 업체 CNGR의 기술력과 원료 공급망, 이차전지 저점 매수 기회가 꼽힌다. 리픽싱 조항이 없는 조건도 한몫했다. SK증권이 주관했다.",
+    "자금은 씨앤피신소재테크놀로지(포항 LFP, 피노 지분 75%) 설비 구축 1199억원과 해외법인 지분 취득 631억원에 쓴다. 싱가포르 Zhongxin 지분 51%를 약 350억원에, 인니 ABEB 지분 99%를 508억원에 인수하는 딜이 이어졌다."
+   ],
+   "notes": [
+    "stake_pct 21.04%는 블로터가 보도한 FI 12곳의 합산 지분율이다. 1830억원 RCPS 납입 후 기준이며, 발행 후 기준 여부는 출처에서 명확하지 않다.",
+    "RCPS 총액은 2018억원(1830억원 + 제3자배정 189억원 규모)으로 보도됐다. FI 곳수는 블로터 12곳, 딜사이트·뉴스통 15곳으로 엇갈린다.",
+    "홍콩홍창의 333만3333주 매각 규모는 딜사이트가 220억원으로 보도했다. 중국계 합산 지분율 목표는 24.40%(딜사이트)이고, 디지털투데이의 보유 변동 보고는 24.90%로 다르다.",
+    "ticker는 검색 결과에서 확인하지 못해 null로 뒀다. 상태는 납입일(11/27)과 12/28~30 매각 일정, 지분 변동 보고 기사를 근거로 한 판단이다. 거래소 우회상장 심사 관련 보도(거래정지)도 있어 종결 여부는 공시 재확인이 필요하다."
+   ],
+   "sources": [
+    {
+     "title": "피노, 중국계 주주 지분율 줄었지만…대표·의장은 여전히 중국인 (블로터)",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=678518"
+    },
+    {
+     "title": "美 규제가 연 기회…이차전지 저점 노린 VC·PE, 피노에 1830억 투자 (블로터)",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=678517"
+    },
+    {
+     "title": "‘중국 꼬리표’ 피노에 FI 15곳…SK증권, 1830억 RCPS 어떻게 묶었나 (딜사이트)",
+     "url": "https://dealsite.co.kr/articles/172239"
+    },
+    {
+     "title": "中에 쏠린 LFP 공급망…피노, 한국산 양극재로 美 (딜사이트)",
+     "url": "https://dealsite.co.kr/articles/173177"
+    },
+    {
+     "title": "피노 최대주주, 333만주 매각 추진…美 배터리 규제 대응 (파이낸셜뉴스)",
+     "url": "https://www.fnnews.com/news/202611301028469916"
+    },
+    {
+     "title": "피노, 김동환 신임 대표 선임…경영진·지분구조 개편해 美 규제 대응 (파이낸셜뉴스)",
+     "url": "https://www.fnnews.com/news/202612221601192610"
+    }
+   ],
+   "confidence": "중간"
   }
  },
  "TB-d584b739": {
@@ -2643,66 +1944,6 @@
    "deal": false,
    "priority": 1,
    "ko_summary": "동국제강그룹이 신사업 발굴을 위해 CVC 동국홀딩스를 설립했다.",
-   "same_as": ""
-  }
- },
- "TB-84016629": {
-  "cls": {
-   "id": "TB-84016629",
-   "category": "기타",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "회생을 신청한 대동의 회장과 부회장이 법원에 출석했으며 채권단 설득이 과제다.",
-   "same_as": ""
-  }
- },
- "TB-aba3f24f": {
-  "cls": {
-   "id": "TB-aba3f24f",
-   "category": "기타",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "팜젠사이언스가 혁신형 인증은 불발됐지만 준혁신형으로 약가를 방어했다.",
-   "same_as": ""
-  }
- },
- "TB-b6f856f3": {
-  "cls": {
-   "id": "TB-b6f856f3",
-   "category": "실적·전략",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "카카오 스테이블코인 로드맵과 AI가 여는 새로운 결제 시장을 다룬 기사다.",
-   "same_as": ""
-  }
- },
- "TB-adb4a8a7": {
-  "cls": {
-   "id": "TB-adb4a8a7",
-   "category": "DCM·크레딧",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "종근당이 연구단지에 3925억원을 투자한 뒤 2911억원 규모의 차입이 만기를 맞는다.",
-   "same_as": ""
-  }
- },
- "TB-56c76694": {
-  "cls": {
-   "id": "TB-56c76694",
-   "category": "DCM·크레딧",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "LS전선이 호황에도 불어난 4조원대 부채를 관리하고 있다.",
-   "same_as": ""
-  }
- },
- "TB-87cef66a": {
-  "cls": {
-   "id": "TB-87cef66a",
-   "category": "인사·지배구조",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "교보생명 박진호 CFO가 재무를 넘어 디지털자산까지 영역을 넓히고 있다.",
    "same_as": ""
   }
  },
@@ -3392,6 +2633,58 @@
    "priority": 2,
    "ko_summary": "IPO를 추진하는 한국야나세가 300억원 규모 투자유치에 나섰다.",
    "same_as": ""
+  },
+  "research": {
+   "summary": "조선·해양기자재 업체 한국야나세(비상장, 코스닥 IPO 추진, 주관사 키움증권·NH투자증권)가 약 300억원 규모 투자유치(Pre-IPO)에 나선 것으로 보인다. 더브이씨 IR 목록에 라운드 Series B, 목표금액 300억, IR 날짜 2026-12-30으로 올라 있다. 투자자, 지분율, 확정 밸류에이션, 거래 구조(신주·구주)는 공개 자료로 확인되지 않았다. IB업계가 IPO 시 예상하는 몸값은 약 5,000억원이다.",
+   "deal_type": "투자유치(VC/PE)",
+   "status": "검토·추진",
+   "target": "\n<parameter name=\"name\">한국야나세",
+   "industry": "조선·해양기자재(라싱브릿지, 해치커버 등 선박 의장재)",
+   "listed": false,
+   "ticker": null,
+   "amount_eok": 300,
+   "buyer": null,
+   "seller": null,
+   "consideration": null,
+   "stake_pct": null,
+   "price_per_share_krw": null,
+   "stated_valuation": null,
+   "financials": "\n<parameter name=\"year\">2025",
+   "revenue_eok": 729,
+   "op_income_eok": 31,
+   "net_income_eok": -140,
+   "ebitda_eok": null,
+   "net_debt_eok": null,
+   "book_equity_eok": null,
+   "peers": [],
+   "prior_round": null,
+   "key_points": [
+    "더브이씨 IR 중인 기업 목록: 한국야나세, Series B, 목표금액 300억, IR 날짜 2026-12-30",
+    "상장 주관사는 키움증권·NH투자증권이며, 상장예비심사 청구는 2026년 하반기 이후 거론됨",
+    "IB업계 예상 IPO 밸류는 약 5,000억원(투자유치 밸류 아님)",
+    "기존 주주는 우영준 회장 55.5%, 유일블루오션신기술투자조합 43.5%, 이수휘 1% (2025년 말 기준)",
+    "2025년 연결 매출 729억원(전년 대비 -17%), 영업이익 31억원(-64.4%), 순손실 약 140억원"
+   ],
+   "notes": [
+    "2025년 실적은 더스탁 기준 연결 수치다. 사람인은 매출 725억원, 영업이익 30.2억원, 순손실 137.8억원으로 약간 다르다.",
+    "야나두(카카오 계열 에듀테크)의 300억원 투자유치 기사는 별개 회사 건이라 제외했다.",
+    "투자자, 투자 구조, 투자 밸류에이션은 더벨 본문(유료)에만 있을 가능성이 있어 미확인 상태다."
+   ],
+   "sources": [
+    {
+     "title": "한국야나세, 상장 채비…5000억 밸류 조준 (더스탁)",
+     "url": "https://www.the-stock.kr/news/articleView.html?idxno=32711"
+    },
+    {
+     "title": "더브이씨 (THE VC) - IR 중인 기업: 한국야나세",
+     "url": "https://thevc.kr/"
+    },
+    {
+     "title": "(주)한국야나세 2025년 재무정보 (사람인)",
+     "url": "https://m.saramin.co.kr/job-search/company-info-view/finance?csn=aHE1NkNIU3RUbFlkbks1MDJzWUNiZz09"
+    }
+   ],
+   "confidence": "중간"
   }
  },
  "TB-056e3cde": {
@@ -3422,6 +2715,71 @@
    "priority": 2,
    "ko_summary": "bnw인베스트먼트가 풍원정밀에 200억원을 투자해 FMM 국산화가 주목받는다.",
    "same_as": ""
+  },
+  "research": {
+   "summary": "코스닥 상장사 풍원정밀(371950)이 2026-12-18 이사회에서 비엔더블유살투스제2호 사모투자합자회사(운용사 bnw인베스트먼트)를 대상으로 200억원 규모의 제5회 사모 전환사채(영구채 성격, 자본인정) 발행을 결정했다. 납입은 2026-12-29에 완료됐다. 자금 용도는 FMM 시설투자 80억원, 운영자금 80억원, 채무상환 40억원이다. 전환가액은 3,202원이고 전환 시 발행주식은 624만6,096주(기발행주식 대비 22.14%)다.",
+   "deal_type": "메자닌(CB/BW/EB)",
+   "status": "거래종결",
+   "target": "\n<parameter name=\"name\">풍원정밀",
+   "industry": "OLED용 FMM(파인메탈마스크) 등 디스플레이 부품",
+   "listed": true,
+   "ticker": 371950,
+   "buyer": "비엔더블유살투스제2호 사모투자 합자회사 (업무집행조합원: 비엔더블유인베스트먼트)",
+   "seller": "풍원정밀(발행회사)",
+   "amount_eok": 200,
+   "stake_pct": 22.14,
+   "price_per_share_krw": 3202,
+   "consideration": "사채",
+   "financials": "\n<parameter name=\"year\">2025",
+   "revenue_eok": 323.6,
+   "op_income_eok": -199.3,
+   "net_income_eok": null,
+   "ebitda_eok": null,
+   "net_debt_eok": null,
+   "book_equity_eok": 123,
+   "stated_valuation": null,
+   "prior_round": null,
+   "peers": [],
+   "key_points": [
+    "표면이자율 4.0%, 만기이자율 9.0%, 만기 2056-12-29. 회사가 동일 조건으로 30년씩 횟수 제한 없이 연장할 수 있고, 이자 지급도 연기할 수 있다.",
+    "전환청구기간은 2027-12-29~2056-11-29. 시가하락에 따른 전환가액 조정(리픽싱)과 풋옵션은 없다. 발행사 콜옵션은 발행 3년 후(2029-12-29)부터 행사할 수 있다.",
+    "자금 용도는 FMM 시설투자 80억원(2027.01~2028.12), 운영자금 80억원(원재료 25억원, 일반운영 55억원), 채무상환 40억원(대표이사 등 차입 22억원, 금융기관 차입 18억원)이다.",
+    "2025년 말 연결 자본총계(123억원) 대비 CB 규모는 162.2%다. 대표이사 보유주식 79%가 발행 대상 사모펀드에 담보로 제공됐다는 보도가 있다.",
+    "신규 발행분을 합한 미상환 CB는 255억원이고, 전환 가능 주식은 기발행주식 대비 24.54%다."
+   ],
+   "notes": [
+    "stake_pct 22.14%는 공시상 '기발행 주식총수 대비' 비율이다. 전부 전환 후 발행주식 기준 비중은 약 18.1%로 시사매거진이 계산했으며 별도 확인은 못 했다.",
+    "발행 대상 펀드(비엔더블유살투스제2호)의 출자자는 29명이고 최대 출자자는 한국수출입은행(9.72%)이다. 업무집행조합원 표기는 12/18 공시의 '더블유인베스트먼트'에서 '비엔더블유인베스트먼트'로 정정됐다.",
+    "2025년 연결 재무는 시사매거진이 인용한 공시 수치다(매출 323억6,336만원, 영업손실 199억3,376만원, 자본총계 123억원, 자산총계 803억원). 당기순이익은 확인하지 못했다.",
+    "더벨 본문은 열람하지 않았다. DART 원문도 직접 보지 못했고, 공시를 인용한 언론 보도로 확인했다."
+   ],
+   "sources": [
+    {
+     "title": "풍원정밀, 200억원 규모 사모 전환사채 발행 결정 (디지털투데이)",
+     "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=723926"
+    },
+    {
+     "title": "풍원정밀, 200억 원 전환사채 발행 결정…전환가액 3,202원 (파이낸스투데이)",
+     "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=409272"
+    },
+    {
+     "title": "풍원정밀, 전환사채 대상 법인 비엔더블유인베스트먼트로 정정 (파이낸스투데이)",
+     "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=409630"
+    },
+    {
+     "title": "풍원정밀, 200억 원 규모 전환사채 발행 완료 (파이낸스투데이)",
+     "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=412656"
+    },
+    {
+     "title": "2025년 영업손실 199억 원 낸 풍원정밀, 전환사채로 200억 원 조달 (시사매거진)",
+     "url": "https://www.sisamagazine.co.kr/article/1000000001777"
+    },
+    {
+     "title": "풍원정밀 대표, 200억 조달에 지분 79% 담보 (한국신용신문)",
+     "url": "https://www.creditnews.kr/news/articleView.html?idxno=34182"
+    }
+   ],
+   "confidence": "높음"
   }
  },
  "TB-4ee50a6e": {
@@ -3514,73 +2872,923 @@
    "same_as": ""
   }
  },
- "TB-b2cb8421": {
+ "TB-46741c0e": {
   "cls": {
-   "id": "TB-b2cb8421",
+   "id": "TB-46741c0e",
    "category": "기타",
    "deal": false,
    "priority": 0,
-   "ko_summary": "공공기관 이전의 의미를 다룬 취재노트다.",
+   "ko_summary": "주식 투자 비중은 줄이고 현금성 자산을 늘리라는 투자 조언성 기사다.",
    "same_as": ""
   }
  },
- "TB-a23033d3": {
+ "TB-e0969b45": {
   "cls": {
-   "id": "TB-a23033d3",
-   "category": "IPO",
+   "id": "TB-e0969b45",
+   "category": "인사·지배구조",
    "deal": false,
    "priority": 0,
-   "ko_summary": "희망 공모가가 어떻게 몸값이 되는지를 다룬 취재노트다.",
+   "ko_summary": "우리투자증권이 은행 영업 출신 조병산 전무를 승진시켰으며 시너지에 방점을 둔 인사다.",
    "same_as": ""
   }
  },
- "TB-135c1de3": {
+ "TB-1bdd6359": {
   "cls": {
-   "id": "TB-135c1de3",
-   "category": "기타",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "배터리 분야에 쏟아부은 41조원을 짚은 취재노트다.",
-   "same_as": ""
-  }
- },
- "TB-8e8b1048": {
-  "cls": {
-   "id": "TB-8e8b1048",
-   "category": "기타",
-   "deal": false,
-   "priority": 0,
-   "ko_summary": "한화증권이 토큰화 MMF 전담 TFT를 꾸렸다.",
-   "same_as": ""
-  }
- },
- "TB-96fcfd7b": {
-  "cls": {
-   "id": "TB-96fcfd7b",
-   "category": "기타",
-   "deal": false,
-   "priority": 1,
-   "ko_summary": "코스닥 '1부 리그' 시대가 열리며 승강제가 성장주 시장을 바꿀 전망이다.",
-   "same_as": ""
-  }
- },
- "TB-a5282b63": {
-  "cls": {
-   "id": "TB-a5282b63",
+   "id": "TB-1bdd6359",
    "category": "M&A",
-   "deal": false,
+   "deal": true,
    "priority": 2,
-   "ko_summary": "대동 인수전에 인도 타페와 미국 플래티넘에쿼티가 참여했다.",
+   "ko_summary": "SK네트웍스가 가전 렌털사업도 매각하기로 했다.",
+   "same_as": ""
+  },
+  "research": {
+   "summary": "SK네트웍스가 비핵심 자회사 정리(리밸런싱)의 일환으로 100% 자회사인 가전 렌털업체 SK인텔릭스(옛 SK매직) 매각을 추진 중이다. 서울경제 시그널(12/31)에 따르면 잠재 원매자에게 매각 의사를 전달했고, LG전자 등 복수 원매자가 검토 중이다. 공시나 계약은 확인되지 않은 초기 검토·추진 단계다. 시장 추정 EV는 6000억~7000억원이다.",
+   "deal_type": "M&A(경영권)",
+   "status": "검토·추진",
+   "target": "\n<parameter name=\"name\">SK인텔릭스(옛 SK매직)",
+   "industry": "가전 렌털(정수기·공기청정기 등)",
+   "listed": false,
+   "ticker": null,
+   "seller": "SK네트웍스",
+   "buyer": null,
+   "stake_pct": 100,
+   "consideration": "구주",
+   "amount_eok": null,
+   "price_per_share_krw": null,
+   "stated_valuation": {
+    "equity_100_eok": null,
+    "ev_eok": null,
+    "post_money_eok": null,
+    "pre_money_eok": null
+   },
+   "financials": {
+    "year": "2025",
+    "revenue_eok": 8478,
+    "op_income_eok": 552,
+    "net_income_eok": null,
+    "ebitda_eok": null,
+    "net_debt_eok": null,
+    "book_equity_eok": null
+   },
+   "prior_round": {
+    "date": "2016-11",
+    "post_money_eok": 6100,
+    "note": "SK네트웍스가 글랜우드PE로부터 동양매직(현 SK인텔릭스)을 6100억원에 인수. 글랜우드는 2014년 약 3000억원에 인수했음."
+   },
+   "key_points": [
+    "SK네트웍스가 SK인텔릭스 지분 100%를 보유 중이며 매각 의사를 잠재 원매자에게 전달함",
+    "LG전자 등 복수 원매자가 검토 중 (LG전자는 M&A실에서 검토)",
+    "시장 추정 EV 6000억~7000억원 (서울경제 보도, 추정치)",
+    "2025년 매출 8478억원, 영업이익 552억원(전년 대비 45% 감소); 2026년 3분기 영업이익 42억원(약 75% 감소)",
+    "IB 업계는 청호나이스 매각을 가늠자로 삼았으며, 딜 성사의 관건은 밸류에이션 갭 해소라고 봄"
+   ],
+   "notes": [
+    "EV 6000억~7000억원은 IB 시장의 추정치이며 공식 매각가나 제시가가 아님",
+    "SK인텔릭스 총차입금은 2025년 말 연결 기준 8721억원, 2026년 3분기 9008억원. 순차입금은 출처에 없어 null로 둠",
+    "더벨 원문은 유료라 열람하지 않았고, 같은 날 서울경제 시그널 단독 보도로 교차 확인함. SK네트웍스의 공식 공시·입장은 찾지 못함"
+   ],
+   "peers": [],
+   "sources": [
+    {
+     "title": "[단독] SK네트웍스, 가전 렌털사업도 판다 (서울경제 시그널)",
+     "url": "https://m.sedaily.com/article/20133192"
+    },
+    {
+     "title": "탄탄한 현금 창출력에 성장성 갖춰…렌털업계 지각 변동 (서울경제)",
+     "url": "https://m.sedaily.com/article/20133193"
+    },
+    {
+     "title": "Rental Market Braces for Shake-Up as Cash-Rich Players Draw Bids (Seoul Economic Daily)",
+     "url": "https://en.sedaily.com/market/2026/12/31/cash-rich-rental-firms-lure-pefs-conglomerates-in-korea"
+    }
+   ],
+   "confidence": "중간"
+  }
+ },
+ "TB-94c5377b": {
+  "cls": {
+   "id": "TB-94c5377b",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "일진그룹이 역대급 실적에도 2027년 경영 기조로 '각고면려'를 내세웠다.",
    "same_as": ""
   }
  },
- "TB-1381341d": {
+ "TB-bc182b81": {
   "cls": {
-   "id": "TB-1381341d",
+   "id": "TB-bc182b81",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "엘앤케이바이오가 신공장을 관계사 임대 방식으로 마련했으며 미국 물량 확보가 과제다.",
+   "same_as": ""
+  }
+ },
+ "TB-cbf095de": {
+  "cls": {
+   "id": "TB-cbf095de",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "우리투자증권이 WM 조직을 전면 재편하면서 외부 영입 인력을 주축으로 세웠다.",
+   "same_as": ""
+  }
+ },
+ "TB-bc51b9e3": {
+  "cls": {
+   "id": "TB-bc51b9e3",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "롯데웰푸드가 러시아 영업 경험이 있는 인물을 카자흐스탄 법인에 전진 배치했다.",
+   "same_as": ""
+  }
+ },
+ "TB-b52b1bb8": {
+  "cls": {
+   "id": "TB-b52b1bb8",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "이병래 손해보험협회장이 IFRS17 도입 5년 차 보완 과제를 점검하겠다고 밝혔다.",
+   "same_as": ""
+  }
+ },
+ "TB-f5c21a14": {
+  "cls": {
+   "id": "TB-f5c21a14",
+   "category": "M&A",
+   "deal": true,
+   "priority": 2,
+   "ko_summary": "백상예술대상을 주관하는 HLL중앙의 우선협상대상자로 하이브가 선정됐다.",
+   "same_as": ""
+  },
+  "research": {
+   "summary": "하이브가 중앙그룹 계열사 HLL중앙(백상예술대상·골든디스크어워즈 주관, 엘르 등 잡지 발행) 매각의 우선협상대상자로 선정됐다고 2026-12-31 복수 언론이 IB업계 발로 보도했다. 매각 주관사는 삼정KPMG다. 매각은 100% 모회사 콘텐트리중앙의 회생절차(2026-06-30 개시 결정) 중에 추진됐다. 가격과 거래 구조는 미확정이며, 하이브는 시상식·잡지 사업 중심의 선별 인수를 추진하고 연예 매니지먼트 자회사 써브라임은 제외할 것으로 알려졌다. 본계약 체결 후 회생법원 허가가 필요하다. 하이브는 확인해줄 내용이 없다는 입장이다.",
+   "deal_type": "M&A(경영권)",
+   "status": "우선협상",
+   "target": "\n<parameter name=\"name\">HLL중앙(에이치엘엘중앙)",
+   "industry": "시상식 주관·잡지 발행·미디어/콘텐츠",
+   "listed": false,
+   "ticker": null,
+   "buyer": "하이브",
+   "seller": "콘텐트리중앙 (HLL중앙 지분 100% 보유, 회생절차 중)",
+   "amount_eok": null,
+   "stake_pct": null,
+   "consideration": null,
+   "price_per_share_krw": null,
+   "stated_valuation": null,
+   "financials": null,
+   "peers": [],
+   "prior_round": null,
+   "key_points": [
+    "2026-12-31 IB업계 발로 하이브가 HLL중앙 매각 우선협상대상자로 선정됐다는 보도가 나왔다(삼정KPMG 주관).",
+    "경쟁 후보로 디지털 매거진 운영사 아이즈가 거론됐고, 신세계는 본실사 후 이탈했다고 뉴시스가 전했다.",
+    "하이브는 시상식·잡지 부문 중심의 선별 인수를 추진하고, HLL중앙이 69.28%를 보유한 써브라임(매니지먼트)은 제외할 전망이다.",
+    "잡지 합작사 허스트중앙(HLL중앙 지분 50.1%)은 주주 간 계약상 허스트의 동의 여부가 변수다.",
+    "본계약 체결 후 회생법원 허가가 필요하다. 매각가와 거래 구조는 미확정이다."
+   ],
+   "notes": [
+    "뉴시스는 '시장에서 거론되는 매각가는 500억원 안팎'이라고 전했다. 공식 확인이 없고 구조도 미확정이라 amount_eok에는 기입하지 않았다.",
+    "HLL중앙 2026년 3분기 매출은 321억원(전년 동기 230억원)이고, 3분기 누적 순이익은 24억원, 3분기 말 자본총계는 511억원이다. 모두 연간 실적이 아니어서 financials에는 넣지 않았다.",
+    "사업부문 선별 인수(써브라임 제외) 방식이라 실제 거래 대상 지분율과 구조는 확정되지 않았다. 주식 양수도인지 영업양수도인지도 알 수 없어 stake_pct와 consideration은 null로 뒀다.",
+    "DART/KIND에서 본 딜의 공시는 확인하지 못했다. 콘텐트리중앙은 HLL중앙의 지분 투자 유치, 전략적 제휴, 사업부문 매각 등을 검토 중이나 확정된 내용은 없다고 공시했다는 보도가 있다."
+   ],
+   "sources": [
+    {
+     "title": "하이브, '백상·골든디스크' 인수 유력…HLL중앙 우선협상대상자 선정 (뉴시스)",
+     "url": "https://m.news.nate.com/view/20261231n19789"
+    },
+    {
+     "title": "하이브, '백상·골든디스크까'지 품나…HLL중앙 '우선협상대상자' 선정 (한국경제TV)",
+     "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612310068"
+    },
+    {
+     "title": "하이브, '백상·골디 주관' HLL중앙 품나 (이데일리)",
+     "url": "https://m.news.nate.com/view/20261231n24039"
+    },
+    {
+     "title": "'백상 주관' HLL중앙, 하이브가 품는다",
+     "url": "https://news.nate.com/view/20261231n22084"
+    },
+    {
+     "title": "하이브, HLL중앙 우선협상대상자로 선정 (JKN)",
+     "url": "https://news.jkn.co.kr/post/1215843"
+    },
+    {
+     "title": "하이브, '백상예술대상' 새 주인되나…HLL중앙 매각 우선협상대상자 선정 (마이데일리)",
+     "url": "https://www.mydaily.co.kr/page/view/2026123112371210986"
+    }
+   ],
+   "confidence": "중간"
+  }
+ },
+ "TB-d5eb8feb": {
+  "cls": {
+   "id": "TB-d5eb8feb",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "유니클로 매출이 2조원을 넘었고 탑텐은 내실, 무신사는 외형 확장에 집중했다는 유통 리포트다.",
+   "same_as": ""
+  }
+ },
+ "TB-0285679d": {
+  "cls": {
+   "id": "TB-0285679d",
+   "category": "M&A",
+   "deal": true,
+   "priority": 3,
+   "ko_summary": "삼성바이오로직스의 폴리펩타이드 인수는 거래 종결이 해를 넘기며 경쟁당국 2곳의 승인이 남아 있다.",
+   "same_as": ""
+  },
+  "research": {
+   "summary": "삼성바이오로직스는 2026년 7월 20일 스위스 펩타이드 CDMO 기업 폴리펩타이드그룹(PolyPeptide Group AG)을 약 14.6억 스위스프랑(약 2조7000억원)에 인수하기로 계약했다. 인수는 스위스 SPC인 삼성펩타이드를 통한 전액 현금 공개매수로 진행했다. 공개매수 응모율은 97.98%(잠정)로 최소 조건(66.7%)을 넘었다. 12월 31일 공시에서 주식 취득(결제) 예정일을 2026년 12월 31일에서 2027년 1월 31일로 다시 미뤘다. 10월에 이어 두 번째 연기다. 호주·브라질 승인은 끝났고, 인도와 EU 기업결합 승인이 남아 있다. 회사는 2027년 1분기 내 종결을 예상한다. 종결 후에는 스위스법에 따라 잔여 지분 약 2.02%를 강제매수하고 SIX 상장폐지를 추진할 계획이다.",
+   "deal_type": "M&A(경영권)",
+   "status": "계약체결",
+   "target": "\n<parameter name=\"name\">폴리펩타이드그룹 (PolyPeptide Group AG)",
+   "industry": "펩타이드 CDMO",
+   "listed": true,
+   "ticker": null,
+   "buyer": "삼성바이오로직스(207940), 스위스 SPC 삼성펩타이드(Samsung Peptide AG)를 통해 인수",
+   "seller": "최대주주 Draupnir Holding B.V.(약 55.65%) 및 공개매수 응모 주주",
+   "amount_eok": 27000,
+   "stake_pct": 97.98,
+   "price_per_share_krw": 82000,
+   "consideration": "구주",
+   "stated_valuation": "\n<parameter name=\"equity_100_eok\">27000",
+   "ev_eok": null,
+   "post_money_eok": null,
+   "pre_money_eok": null,
+   "financials": null,
+   "peers": [],
+   "prior_round": null,
+   "key_points": [
+    "공개매수가 주당 44.31스위스프랑(약 8만2000원). 2026년 4월 10일 종가 31.65스위스프랑(루머 전 마지막 거래일) 대비 40% 프리미엄",
+    "공개매수 응모율 97.98%(잠정). 최소 조건 66.7%와 강제매수 요건 90%를 모두 충족",
+    "12월 31일 공시로 취득 예정일을 2027년 1월 31일로 변경. 호주·브라질 승인 완료, 인도·EU 승인 대기",
+    "회사는 2027년 1분기 내 종결 예상. 승인 후 10거래일 이내 대금 지급 계획",
+    "종결 후 잔여 지분 2.02%를 강제매수하고 SIX 상장폐지 추진"
+   ],
+   "notes": [
+    "공개매수가 44.31CHF는 원문 통화 기준이고 약 8만2000원은 언론의 환산치. 총액 14.6억CHF(약 2.7조원)는 대상 주식 3301만6411주 전량 응모 시 기준",
+    "stake_pct 97.98%는 공개매수 응모 잠정 결과이며 잔여 2.02%는 종결 후 강제매수 예정. 10월 중간결과(약 87.9%)는 추가 응모기간 이전 수치",
+    "대상사 FY2025 실적(원문 EUR): 매출 3억8930만유로, EBITDA 4680만유로, EBIT 870만유로, 당기순손실 2120만유로. 환율이 출처에 없어 억원 환산은 하지 않았고 financials는 null",
+    "폴리펩타이드는 스위스 SIX 상장사(티커 PPGN)라 6자리 한국 종목코드 없음. 삼성바이오로직스 코드는 207940. 종결 후 삼성물산 종속회사 공시도 같은 취득일로 정정"
+   ],
+   "confidence": "높음",
+   "sources": [
+    {
+     "title": "삼성바이오로직스, 폴리펩타이드그룹 인수 내년 1월로 연기 (한국경제)",
+     "url": "https://www.hankyung.com/article/202612313518i"
+    },
+    {
+     "title": "삼성바이오, 폴리펩타이드 2.7조 인수 막바지…규제 승인 2곳 남았다 (더트래커)",
+     "url": "https://thetracker.co.kr/View.aspx?No=4378292"
+    },
+    {
+     "title": "삼성바이오로직스, 펩타이드 CDMO 인수 해 넘겨 (아주경제)",
+     "url": "https://m.news.nate.com/view/20261231n21762"
+    },
+    {
+     "title": "삼성바이오로직스, 폴리펩타이드 기업 인수 '청신호' (팜뉴스)",
+     "url": "https://www.pharmnews.com/news/articleView.html?idxno=307541"
+    },
+    {
+     "title": "삼성바이오로직스 공개매수 착수 (이데일리)",
+     "url": "https://pharm.edaily.co.kr/News/Read?newsId=03257046645552896"
+    },
+    {
+     "title": "PolyPeptide FY2025 Media release",
+     "url": "https://www.polypeptide.com/wp-content/uploads/2022/09/PolyPeptide_FY-2025_Media-release.pdf"
+    }
+   ]
+  }
+ },
+ "TB-07f04274": {
+  "cls": {
+   "id": "TB-07f04274",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "우리운용이 17명을 승진시켰으며 주식·글로벌·대체 부문이 고루 포함됐다.",
+   "same_as": ""
+  }
+ },
+ "TB-80ae1448": {
+  "cls": {
+   "id": "TB-80ae1448",
+   "category": "M&A",
+   "deal": true,
+   "priority": 3,
+   "ko_summary": "네이버·두나무 빅딜 국면에서 카카오가 불확실성을 피해 2조원 규모로 선제적으로 엑시트했다.",
+   "same_as": ""
+  },
+  "research": {
+   "summary": "카카오인베스트먼트와 카카오벤처스 등 카카오 계열은 2026년 5월 두나무 구주 14.45%를 총 2조2138억원에 매각했다. 매수자는 하나은행(6.55%, 1조33억원), 한화투자증권(3.90%, 5978억원), 삼성증권·삼성SDS·삼성카드(4.00%, 6128억원)이고 전액 현금이다. 세 건 모두 네이버파이낸셜과 두나무가 정한 주식교환 가액과 같은 주당 43만9252원이다. 이 가격 기준 두나무 기업가치는 약 15.1조원이다. 네이버파이낸셜-두나무 포괄적 주식교환은 2026.12.30 공정위가 기업결합을 금지해 무산됐다. 그 뒤 두나무 장외가가 급락해 매수자들은 평가손실을 입었다. 카카오는 불확실성을 피해 선제적으로 엑시트한 셈이다.",
+   "deal_type": "구주 지분거래",
+   "status": "거래종결",
+   "target": "\n<parameter name=\"name\">두나무",
+   "listed": false,
+   "ticker": null,
+   "industry": "가상자산 거래소(업비트) 운영",
+   "buyer": "하나은행(6.55%), 한화투자증권(3.90%), 삼성증권·삼성SDS·삼성카드(4.00%)",
+   "seller": "카카오인베스트먼트, 카카오벤처스 등 카카오 계열(카카오 청년창업펀드 등 포함)",
+   "amount_eok": 22138,
+   "stake_pct": 14.45,
+   "consideration": "구주",
+   "price_per_share_krw": 439252,
+   "stated_valuation": "\n<parameter name=\"equity_100_eok\">151000",
+   "ev_eok": null,
+   "post_money_eok": null,
+   "pre_money_eok": null,
+   "financials": null,
+   "prior_round": "\n<parameter name=\"date\">2022",
+   "note": "카카오인베스트먼트가 2022년 총 5780억원을 투입해 두나무 지분을 대거 인수했다(서울경제). 카카오는 2013년 카카오벤처스를 통해 2억원, 2015년 카카오가 직접 33억원을 투자했다.",
+   "key_points": [
+    "2026.5.15 하나은행 6.55%를 1조33억원에, 5.20 한화투자증권 3.90%를 5978억원에, 5.28 삼성 3사 4.00%를 6128억원에 취득하기로 공시했다. 취득 예정일은 6월 15일과 19일이다.",
+    "세 건의 주당 가격은 모두 43만9252원이다. 네이버파이낸셜과 두나무의 주식교환 가액과 같다. 이 가격 기준 두나무 기업가치는 약 15.1조원이다.",
+    "이 거래로 카카오인베스트먼트의 두나무 지분은 10.58%에서 0.13%로 줄었다. 카카오 측 주식매수청구권 행사에 따른 합병 무산 우려도 해소됐다.",
+    "카카오 공시상 처분 목적은 미래 투자재원 확보다.",
+    "2026.12.30 공정위가 네이버파이낸셜의 두나무 기업결합을 금지했다. 두나무 장외가는 11만4000원까지 떨어져 매수가 대비 약 74% 낮다."
+   ],
+   "notes": [
+    "금액 표기가 기사마다 조금씩 다르다. 하나은행 건은 1조33억원(공시)과 1조325억원(일부 기사)이 있으나 공시 기준 1조33억원을 썼다.",
+    "총액 2조2138억원은 이투데이의 DART 분석 기준이다. 서울경제는 합산 2조2139억원으로 보도했고, 삼성카드·삼성SDS 몫 1%를 포함한 삼성 3사 금액은 6128억원이다.",
+    "삼성 3사 4.00% 중 삼성증권은 2.00%(3064억원)다. 삼성 물량에는 카카오벤처스와 카카오 관련 펀드 보유분도 섞여 있다.",
+    "두나무의 최근 연간 실적은 확인하지 못했다. 서울경제는 2026년 3분기 매출 1517억원, 영업손실 35억원을 보도했다."
+   ],
+   "peers": [],
+   "sources": [
+    {
+     "title": "카카오가 판 두나무 2조2000억…절반은 은행이 담았다 (이투데이)",
+     "url": "https://www.etoday.co.kr/news/view/2625425"
+    },
+    {
+     "title": "카카오가 판 두나무 지분, 삼성·하나·한화가 같은 값에 샀다 (e-focus)",
+     "url": "https://www.e-focus.co.kr/news/articleView.html?idxno=3002375"
+    },
+    {
+     "title": "두나무 몸값 15조→4조 수직낙하…합병 불허에 (서울경제)",
+     "url": "https://m.sedaily.com/article/20132694"
+    },
+    {
+     "title": "[넥스블록]삼성증권·SDS·카드, 두나무 지분 4% 취득 (이투데이)",
+     "url": "https://www.etoday.co.kr/news/view/2588555"
+    },
+    {
+     "title": "두나무 주요 주주 재편…네이버파이낸셜 합병 기대감 커져 (ZDNet Korea)",
+     "url": "https://zdnet.co.kr/view/?no=20260521155831"
+    },
+    {
+     "title": "네이버·결합 불발에 거래소 '울상'…카카오·토스 '반사이익' (FETV)",
+     "url": "https://www.fetv.co.kr/news/articleView.html?idxno=316273"
+    }
+   ],
+   "confidence": "높음"
+  }
+ },
+ "TB-46d756c1": {
+  "cls": {
+   "id": "TB-46d756c1",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "미래에셋생명의 이익잉여금이 94%까지 찼으며 해약환급금준비금 문제의 해법이 관건이라는 기사다.",
+   "same_as": ""
+  }
+ },
+ "TB-31b92b5c": {
+  "cls": {
+   "id": "TB-31b92b5c",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "시지메드텍이 리젠 허브의 의료기기 제조소를 추가했다.",
+   "same_as": ""
+  }
+ },
+ "TB-7684adc9": {
+  "cls": {
+   "id": "TB-7684adc9",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "시지메드텍이 리젠 허브의 의료기기 제조소를 추가했다.",
+   "same_as": "TB-31b92b5c"
+  }
+ },
+ "TB-5c75bd40": {
+  "cls": {
+   "id": "TB-5c75bd40",
+   "category": "DCM·크레딧",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "2026년 리그테이블에서 NH투자증권이 인수금융 2년 연속 1위, 우리은행이 은행권 1위를 차지했다.",
+   "same_as": ""
+  }
+ },
+ "TB-43f73927": {
+  "cls": {
+   "id": "TB-43f73927",
    "category": "M&A",
    "deal": false,
    "priority": 1,
-   "ko_summary": "브랜드501 거래가 연내 종결을 앞두고 있고, SK오션플랜트는 금융위 승인을 기다리고 있다.",
+   "ko_summary": "2026년 M&A 거래액이 100조원 시대를 열며 2년 연속 최고치를 경신했다.",
+   "same_as": ""
+  }
+ },
+ "TB-8487e4fb": {
+  "cls": {
+   "id": "TB-8487e4fb",
+   "category": "DCM·크레딧",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "MBS 주관 선두가 다시 바뀌어 메리츠증권이 10년 만에 1위에 올랐다.",
+   "same_as": ""
+  }
+ },
+ "TB-4fc09d44": {
+  "cls": {
+   "id": "TB-4fc09d44",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "대형 패션기업 수익성이 회복됐으나 4분기 소비 둔화가 변수라는 유통 리포트다.",
+   "same_as": ""
+  }
+ },
+ "TB-a059b967": {
+  "cls": {
+   "id": "TB-a059b967",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "다올운용이 롱숏 사모재간접 상품을 내년 라인업에 추가할 계획이다.",
+   "same_as": ""
+  }
+ },
+ "TB-2de9c024": {
+  "cls": {
+   "id": "TB-2de9c024",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "인체조직 산업에서 안전성 확보라는 공통 목표 아래 업체별 검증 절차가 서로 다르다는 기사다.",
+   "same_as": ""
+  }
+ },
+ "TB-01cee4ec": {
+  "cls": {
+   "id": "TB-01cee4ec",
+   "category": "DCM·크레딧",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "금리 인상 영향으로 공모채 시장이 3년 만에 200조원 아래로 줄었다.",
+   "same_as": ""
+  }
+ },
+ "TB-6b6d9549": {
+  "cls": {
+   "id": "TB-6b6d9549",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "김용태 GA협회장이 보험판매전문회사 관련 정책 협력을 강화하겠다고 밝혔다.",
+   "same_as": ""
+  }
+ },
+ "TB-b6dc4c9a": {
+  "cls": {
+   "id": "TB-b6dc4c9a",
+   "category": "DCM·크레딧",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "KB증권이 자산유동화 부문에서 6년 연속 1위를 차지했다.",
+   "same_as": ""
+  }
+ },
+ "TB-f73dea8e": {
+  "cls": {
+   "id": "TB-f73dea8e",
+   "category": "PE·VC",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "사학연금이 해외에 이어 국내 크레딧 투자 기회를 모색하고 있다.",
+   "same_as": ""
+  }
+ },
+ "TB-9c2c68a7": {
+  "cls": {
+   "id": "TB-9c2c68a7",
+   "category": "DCM·크레딧",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "공모 한국물 발행이 처음 600억달러를 넘었으며 내년에는 수급이 시험대에 오른다는 기사다.",
+   "same_as": ""
+  }
+ },
+ "TB-8dd7011e": {
+  "cls": {
+   "id": "TB-8dd7011e",
+   "category": "DCM·크레딧",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "NH증권이 여전채 주관 6연패를 했고 신한투자증권은 3위로 올랐다.",
+   "same_as": ""
+  }
+ },
+ "TB-d02745ae": {
+  "cls": {
+   "id": "TB-d02745ae",
+   "category": "DCM·크레딧",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "HSBC가 한국물 주관 2연패를 했으며 이종통화 비중에 따라 순위가 갈렸다.",
+   "same_as": ""
+  }
+ },
+ "TB-24a2cf8a": {
+  "cls": {
+   "id": "TB-24a2cf8a",
+   "category": "DCM·크레딧",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "KB증권이 일반 회사채 주관 1위를 지켰다.",
+   "same_as": ""
+  }
+ },
+ "TB-ca4cbe92": {
+  "cls": {
+   "id": "TB-ca4cbe92",
+   "category": "DCM·크레딧",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "KB증권이 ESG채권 주관 6년 연속 선두를 지켰고 점유율이 30%를 넘었다.",
+   "same_as": ""
+  }
+ },
+ "TB-f9b063d4": {
+  "cls": {
+   "id": "TB-f9b063d4",
+   "category": "DCM·크레딧",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "NH증권이 13년간 이어진 KB증권의 DCM 1위를 꺾고 처음 정상에 올랐다.",
+   "same_as": ""
+  }
+ },
+ "TB-f78eddb0": {
+  "cls": {
+   "id": "TB-f78eddb0",
+   "category": "PE·VC",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "VC 운용자산이 73조원을 넘었고 IMM인베스트먼트는 10조원 문턱, 한국투자파트너스는 처음 5조원에 도달했다.",
+   "same_as": ""
+  }
+ },
+ "TB-56c3502b": {
+  "cls": {
+   "id": "TB-56c3502b",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "양자컴퓨터가 비트코인에 위협이 되는지, 비트코인이 안전한지 다룬 영상이다.",
+   "same_as": ""
+  }
+ },
+ "TB-5e2b0e67": {
+  "cls": {
+   "id": "TB-5e2b0e67",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "대통령이 김용범을 택한 이유를 다룬 인물 영상이다.",
+   "same_as": ""
+  }
+ },
+ "TB-6fcda809": {
+  "cls": {
+   "id": "TB-6fcda809",
+   "category": "M&A",
+   "deal": true,
+   "priority": 2,
+   "ko_summary": "김동선의 6000억원 규모 M&A 승부수와 한화M&S의 자금 조달 고민을 다룬 영상이다.",
+   "same_as": ""
+  },
+  "research": {
+   "summary": "헤드라인의 '6000억 M&A'는 특정 거래가 아니라 한화M&S(한화머시너리앤서비스홀딩스)가 2030년까지 계획한 총 4조7000억원 투자 중 M&A에 배정한 재원이다. 나머지는 설비투자 2조1000억원, R&D 2조원이다. 공개 자료에서는 인수 대상, 상대방, 가격이 확인되지 않는다. 한화 측은 2026년 1월 인접시장 진출을 위한 추가 지분 인수를 검토 중이라고 밝혔지만 자금 조달 계획과 투자 분야는 정해지지 않았다고 했다. 한편 김동선 사장은 두 차례 공개매수로 한화M&S 지분율을 5.81%에서 35.43%로 높였고, 투입 자금은 약 2002억원이다. 이는 별개의 지분거래다.",
+   "deal_type": "기타",
+   "status": "검토·추진",
+   "target": "\n<parameter name=\"name\">미확정 (한화M&S M&A 투자 재원 6,000억원, 구체적 인수 대상 미공개)",
+   "industry": null,
+   "listed": null,
+   "ticker": null,
+   "buyer": "한화머시너리앤서비스홀딩스(한화M&S)",
+   "seller": null,
+   "amount_eok": 6000,
+   "stake_pct": null,
+   "consideration": null,
+   "price_per_share_krw": null,
+   "stated_valuation": null,
+   "financials": null,
+   "peers": [],
+   "prior_round": null,
+   "key_points": [
+    "한화M&S는 2030년까지 총 4조7000억원을 투자할 계획이다. 내역은 설비투자 2조1000억원, R&D 2조원, M&A 6000억원이다.",
+    "M&A 6000억원은 구체적 인수 대상이 없는 배정 재원이다. 한화 측은 2026년 1월 기준 자금 조달 계획과 투자 분야, 기업이 결정되지 않았다고 밝혔다.",
+    "분할 전 별도 재무 기준 한화M&S의 부채는 약 200억원, 자본은 약 8600억원으로 부채비율이 2.9%다. 차입 여력은 비교적 충분하다는 분석이 있다.",
+    "핵심 계열사 한화갤러리아는 차입금과 사채가 2025년 말 2772억원에서 2026년 3분기 말 7810억원으로 늘었다. 압구정 명품관 재건축에는 2027~2033년 약 9000억원이 투입될 예정이다. 이 때문에 '자금 딜레마'가 거론된다.",
+    "김동선 사장은 두 차례 공개매수(주당 8000원)로 한화M&S 지분율을 5.81%에서 35.43%로 높여 최대주주가 됐다. 투입액은 총 2002억원이다."
+   ],
+   "notes": [
+    "한화M&S는 코스피 상장사이며 종목코드는 0220W0(영숫자 코드, 6자리 숫자 아님)다. 그래서 ticker 필드는 비워 두었다. 이 종목은 2026-08-25 인적분할 재상장됐다.",
+    "amount_eok 6000은 거래 총액이 아니라 M&A 투자 배정 재원(budget)이다.",
+    "더벨 본문은 열람하지 않았다. 헤드라인의 '6000억 M&A 승부수'가 실제 특정 딜을 가리키는지는 공개 자료로 확인하지 못했다.",
+    "김동선 사장의 한화M&S 공개매수는 별개 거래다. 주당 8000원, 1차 최대 1606만주(19%, 최대 1284.8억원)였고 2차에서 205만964주를 추가 확보했다."
+   ],
+   "sources": [
+    {
+     "title": "[김동선의 뉴한화] M&A 위한 '6000억' 실탄 향방 주목",
+     "url": "https://news.nate.com/view/20260116n29106"
+    },
+    {
+     "title": "[분할 이후 한화] 김동선, '4.7조' 조달 어떻게… (딜사이트)",
+     "url": "https://dealsitetv.com/articles/174245"
+    },
+    {
+     "title": "[MD 포커스] '한화 3남' 김동선의 갤러리아 재편…꼬이는 매각, 불어나는 차입금",
+     "url": "https://www.mydaily.co.kr/page/view/2026120101202285444"
+    },
+    {
+     "title": "김동선, 한화M&S 지분 35%대 확보…독립경영 힘 싣는다 (아시아투데이)",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261202010000885"
+    },
+    {
+     "title": "4.7조 투자 깃발 꽂은 김동선…한화M&S 곳간 들여다보니 (더트래커)",
+     "url": "https://thetracker.co.kr/View.aspx?No=4172019"
+    }
+   ],
+   "confidence": "낮음"
+  }
+ },
+ "TB-82003a90": {
+  "cls": {
+   "id": "TB-82003a90",
+   "category": "PE·VC",
+   "deal": true,
+   "priority": 2,
+   "ko_summary": "H&Q가 파이브가이즈를 인수했으며 첫 외식 투자의 승부처는 일본이라는 기사다.",
+   "same_as": ""
+  },
+  "research": {
+   "summary": "H&Q코리아(H&Q에쿼티파트너스)가 투자목적법인 에프지아시아홀딩스를 통해 한화갤러리아로부터 파이브가이즈 국내 운영사 에프지코리아의 구주 200만3,900주(87.13%)를 약 350억원에 인수했다. 동시에 전환우선주 99만주(172.9억원)를 제3자배정으로 인수한다. 총 투입액은 약 522.9억원이고, 거래 후 H&Q 91%·한화갤러리아 9% 구조다. 100% 기준 지분가치는 약 575억원으로 평가됐다. 신주 대금은 한국 출점과 일본 진출 자금으로 쓰인다. 한화갤러리아는 2026-12-31 보도 기준 종결 절차를 진행했다. 종결 예정일은 12/30~31로 기사마다 다르고, 종결을 직접 확인한 공시는 찾지 못했다.",
+   "deal_type": "M&A(경영권)",
+   "status": "거래종결",
+   "target": "\n<parameter name=\"name\">에프지코리아",
+   "listed": false,
+   "ticker": null,
+   "industry": "외식(프리미엄 버거 '파이브가이즈' 국내 운영)",
+   "buyer": "H&Q코리아(H&Q에쿼티파트너스) / SPC 에프지아시아홀딩스",
+   "seller": "한화갤러리아",
+   "amount_eok": 522.9,
+   "stake_pct": 91,
+   "consideration": "구주+신주",
+   "price_per_share_krw": null,
+   "stated_valuation": "\n<parameter name=\"equity_100_eok\">575",
+   "ev_eok": null,
+   "post_money_eok": 575,
+   "pre_money_eok": null,
+   "financials": "\n<parameter name=\"year\">2025",
+   "revenue_eok": 538.37,
+   "op_income_eok": 10.2,
+   "net_income_eok": 2.49,
+   "ebitda_eok": 63,
+   "book_equity_eok": null,
+   "net_debt_eok": null,
+   "prior_round": null,
+   "peers": [],
+   "key_points": [
+    "구주 약 350억원(200만3,900주, 87.13%) + 전환우선주 99만주 172.9억원, 총 약 522.9억원",
+    "거래 후 H&Q 91%, 한화갤러리아 9% 잔류(에프지코리아는 한화갤러리아 종속회사에서 제외)",
+    "100% 기준 지분가치 약 575억원(신주 반영), 신주 제외 기존 가치 약 400억원으로 2025년 EBITDA 약 63억원의 6배 수준(증권경제신문·한경 보도)",
+    "H&Q는 동반매도청구권(드래그얼롱), 한화갤러리아는 공동매각참여권(태그얼롱)을 확보",
+    "신주 대금은 한국 사업 확장과 일본 진출 자금으로 사용. 선행조건은 미국 본사와의 신규 가맹계약 체결"
+   ],
+   "notes": [
+    "매각 초기 거론 가치는 600억~700억원(일부 보도는 1,000억원 안팎)이었으나 2025년 실적 부진으로 하락",
+    "한화갤러리아가 에프지코리아에 투입한 총액은 240억원(더구루 보도). 2025년 영업이익 약 10.2억원(전년 33.7억원), 순이익 2.49억원(전년 20.5억원)",
+    "거래 종결: 2026-12-31 핀포인트뉴스 보도는 한화갤러리아가 이날 거래를 종결한다고 전했다. 종결 예정일은 12/30(공시·다수 언론)과 12/31(헤럴드 12/23자)로 엇갈리며, 종결 사실을 직접 확인한 공시는 찾지 못함",
+    "SPA는 2026-12-15 체결(헤럴드 보도). 에프지코리아는 2025년 1월 설립한 일본 법인 에프지재팬을 100% 보유(한국M&A경제)"
+   ],
+   "sources": [
+    {
+     "title": "한화갤러리아 파이브가이즈 운영사 지분 350억에 매각 (비즈니스포스트)",
+     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454229"
+    },
+    {
+     "title": "H&Q, 한화갤러리아서 파이브가이즈 경영권 인수…523억 투입 (서울경제)",
+     "url": "https://m.sedaily.com/article/20125300"
+    },
+    {
+     "title": "350억에 손 턴 한화갤러리아···파이브가이즈, 1년 5개월 만에 새 주인 (증권경제신문)",
+     "url": "https://www.koreastocknews.com/news/articleView.html?idxno=122820"
+    },
+    {
+     "title": "김동선이 들여온 파이브가이즈, 한화 떠나 H&Q 품으로 (인사이트)",
+     "url": "https://www.insight.co.kr/news/585723"
+    },
+    {
+     "title": "한화 김동선 첫 야심작 판다…파이브가이즈 350억에 매각 (한국경제)",
+     "url": "https://www.hankyung.com/article/2026121026391"
+    },
+    {
+     "title": "한화갤러리아, 김동선 주도 외식사업 재편 (핀포인트뉴스)",
+     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519189"
+    }
+   ],
+   "confidence": "높음"
+  }
+ },
+ "TB-ef37d283": {
+  "cls": {
+   "id": "TB-ef37d283",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "아메리칸항공이 쿠바행 운항을 멈췄고 공습 이후 주가도 하락했다.",
+   "same_as": ""
+  }
+ },
+ "TB-fafc050b": {
+  "cls": {
+   "id": "TB-fafc050b",
+   "category": "M&A",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "새 주인을 찾던 브랜디가 회생 1년여 만에 청산 위기에 놓였다.",
+   "same_as": ""
+  }
+ },
+ "TB-33dd7ebb": {
+  "cls": {
+   "id": "TB-33dd7ebb",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "최태원은 찬성, 정지선은 미행사로 오너들의 표결 방식이 갈렸다는 기사다.",
+   "same_as": ""
+  }
+ },
+ "TB-601f3ade": {
+  "cls": {
+   "id": "TB-601f3ade",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "KCC 회장 3인은 대표이사를 맡고 정재림 상무는 미등기 임원으로 남았다.",
+   "same_as": ""
+  }
+ },
+ "TB-ad48cc2a": {
+  "cls": {
+   "id": "TB-ad48cc2a",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "운전자본 부담을 다룬 기사로 보이나 헤드라인만으로는 내용을 알기 어렵다.",
+   "same_as": ""
+  }
+ },
+ "TB-3edd063e": {
+  "cls": {
+   "id": "TB-3edd063e",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "제조 산업 섹션 페이지 제목으로 구체적 내용이 없다.",
+   "same_as": ""
+  }
+ },
+ "TB-b36356f0": {
+  "cls": {
+   "id": "TB-b36356f0",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "KB증권이 PB 조직 성과급 확대를 검토하고 있으며 임단협 2라운드가 진행 중이다.",
+   "same_as": ""
+  }
+ },
+ "TB-3df9b17f": {
+  "cls": {
+   "id": "TB-3df9b17f",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 1,
+   "ko_summary": "엔비티가 기업가치 제고 계획을 발표하며 주주환원율 30%를 제시했다.",
+   "same_as": ""
+  }
+ },
+ "TB-7a2c430f": {
+  "cls": {
+   "id": "TB-7a2c430f",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "동물대체시험법 기대감으로 국내 유일의 국제 표준을 가진 바이오솔루션이 부각됐다.",
+   "same_as": ""
+  }
+ },
+ "TB-cac17b87": {
+  "cls": {
+   "id": "TB-cac17b87",
+   "category": "지분투자",
+   "deal": true,
+   "priority": 1,
+   "ko_summary": "성호전자 최대주주가 52억원 규모의 지분을 추가로 매입했다.",
+   "same_as": ""
+  }
+ },
+ "TB-faf6974d": {
+  "cls": {
+   "id": "TB-faf6974d",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "대신증권이 주주환원 고배당은 테마가 아니라 자본시장 흐름이라고 설명한 인터뷰다.",
+   "same_as": ""
+  }
+ },
+ "TB-32402f73": {
+  "cls": {
+   "id": "TB-32402f73",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "하이라이트브랜즈의 원가 부담이 커져 영업이익률이 3년 연속 하락했다.",
+   "same_as": ""
+  }
+ },
+ "TB-524d8848": {
+  "cls": {
+   "id": "TB-524d8848",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "신한투자증권이 법인·국제영업·PBS 부문 수장을 모두 교체했다.",
+   "same_as": ""
+  }
+ },
+ "TB-a07ff59f": {
+  "cls": {
+   "id": "TB-a07ff59f",
+   "category": "인사·지배구조",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "신한투자증권이 정상혁 체제 출범을 앞두고 미래사업지원실 진용을 구축했다.",
+   "same_as": ""
+  }
+ },
+ "TB-7e052a04": {
+  "cls": {
+   "id": "TB-7e052a04",
+   "category": "M&A",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "CJ제일제당이 M&A실을 폐지한 일이 던지는 질문을 다룬 칼럼이다.",
+   "same_as": ""
+  }
+ },
+ "TB-95290d33": {
+  "cls": {
+   "id": "TB-95290d33",
+   "category": "실적·전략",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "미래에셋증권 이강혁 CFO가 주주환원과 자본 관리를 고민하고 있다.",
+   "same_as": ""
+  }
+ },
+ "TB-3929f20c": {
+  "cls": {
+   "id": "TB-3929f20c",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "정의선 회장의 '마더팩토리' 구상을 다룬 칼럼이다.",
+   "same_as": ""
+  }
+ },
+ "TB-686dc63d": {
+  "cls": {
+   "id": "TB-686dc63d",
+   "category": "기타",
+   "deal": false,
+   "priority": 0,
+   "ko_summary": "'코스닥 상장사'라는 말의 무게를 다룬 칼럼이다.",
    "same_as": ""
   }
  }
